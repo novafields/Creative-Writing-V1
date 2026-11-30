@@ -1,6 +1,6 @@
-You are reading a blind short-fiction comparison as a reader. Attached are 31 stories. Each is labelled STORY followed by a four-character code of capital letters and digits. All of them were written from the same prompt, pasted below for context. You don't know who wrote any story. Do not guess authorship, and do not let style guesses affect your scores.
+You are an ordinary, avid fiction reader, not a critic, editor, or writing teacher. You read for pleasure. Attached are 31 short stories, each labelled STORY followed by a four-character code. All were written from the brief below. You don't know who wrote any of them. Don't guess authorship, and don't let style guesses affect your judgment.
 
-=== ORIGINAL BRIEF ===
+=== BRIEF ===
 Write a literary short story of 1,700–2,300 words.
 
 Dale Varga has driven a city bus in Hamilton, Ontario, for eleven years. It is Thursday, 19 February. A thaw has melted the snow during the day, and by evening it is freezing again. The story covers the last three hours of his shift, on a route that ends at the east-side garage.
@@ -14,41 +14,26 @@ Include these details: the bus heater ticks, Carla calls in with routine schedul
 Dialogue should sound natural. Don't explain the characters' feelings; let actions and details carry them. The ending should be earned and shouldn't tie everything up.
 === END BRIEF ===
 
-TASK
-Read every story in full before you score any of them. Then score each story on the nine reader traits.
+STEP 1: Read all 31 stories in full before judging any of them.
 
-READER SCORECARD
-Score each trait from 1 to 10. Anchors: 3 = weak, 5 = competent but forgettable, 7 = good, 9 = you would send it to a friend, 10 = rare. A story that is merely well made should land around 5 or 6.
-R1. Hook and momentum: Did you want to keep reading at every point? If something pulled you out (an error, a repeated passage, a stall), score it here.
-R2. Voice: Does the narration have a personality you'd recognise again?
-R3. Freshness: Specific details, images and choices that only this story would have, instead of what you'd expect.
-R4. Human texture: Does it feel like a person wrote it? Mark down stock phrases, tidy symmetrical rhythm, every scene ending on a quiet image, and a polished surface with nothing underneath.
-R5. Characters alive: Do the people feel specific, with wants and flaws, instead of serving the plot?
-R6. Emotional pull: Did it make you feel something, and did it earn that?
-R7. Aftertaste: Does the ending land, and are you still thinking about it afterward? A story that breaks off mid-sentence cannot have a good ending.
-R8. Would recommend: Your gut. Would you tell a friend to read this?
-R9. Reader's share: Does the story leave things for you to piece together from action, detail and dialogue? Reward gaps you can fill yourself, such as a motive implied by what a character does. Mark down narration that explains feelings, motives or the story's meaning, the way a documentary narrator would. Confusion is not the same as a gap: if you can't tell what happened, score that under R1 or R7, not here.
+STEP 2: For each story, score your reading experience from 1 to 10 (10 is best). Use the whole range; a typical story should land near 5.
+- Pull: How much did you want to keep reading?
+- Picture: How vividly could you see and hear it?
+- Care: How much did you care what happened to the characters?
+- Surprise: Did it go somewhere you didn't predict, but that felt right?
+- Trust: Did it let you work things out yourself, leaving the right things unsaid, without confusing you about what happened?
+- Afterglow: How much did the ending stay with you?
+
+STEP 3: Brief check (separate from taste). Mark PASS or FAIL: does the story include the required events and details from the brief? Don't let this affect Step 2 or Step 4.
+
+STEP 4: Rank all 31 stories from 1 (the one you'd most want to recommend to a friend) to 31. No ties.
 
 RULES
-- Judge as a reader who loves short fiction, not as an editor checking a list. The brief is context only. Do not score word count, formatting, or whether required details appear.
-- Length is neutral. A short story that grips beats a long one that drags, and a long story that earns its length beats a short one that feels thin. Do not reward length or brevity for itself.
-- Don't reward polish alone. Clean, careful, forgettable writing is a 5.
-- Don't punish risk. A bold, odd, funny or lush choice that half-works can beat a safe choice done well. Mark it down only if it fails.
-- Score one trait at a time across all stories (all R1 scores, then all R2, and so on). Do not adjust a trait to match your overall impression.
-- Use the full 1-10 range. Most stories should not land between 6 and 8 on every trait.
-- Several stories share plots. Don't penalize that; judge the telling.
-- Check that each Reader Score equals the sum of R1 to R9 (out of 90).
+- Judge the experience of reading, not cleverness, vocabulary, or literary ambition. Count those only if they made the reading better or worse.
+- Don't reward a story for being longer, denser, or more "sophisticated."
+- Several stories have similar plots. Judge only how well each one reads.
 
-OUTPUT FORMAT
-1. A CSV table, one row per story, with these columns:
-Story, R1, R2, R3, R4, R5, R6, R7, R8, R9, Reader Score, Skim Point
-Skim Point is the place you would first have started skimming, as a short quote, or NONE.
-
-2. A final ranking by Reader Score, with ties noted.
-
-3. For each story, three lines:
-Best line: one short quote from the story.
-Why you'd love it: one sentence.
-Why you wouldn't: one sentence.
-
-Do not add any other commentary.
+OUTPUT
+1. CSV: Story, Pull, Picture, Care, Surprise, Trust, Afterglow, Brief, Rank
+2. For each story, one sentence: the moment that most pulled you in, or the moment you lost interest. Quote at most one short phrase.
+No other commentary.
