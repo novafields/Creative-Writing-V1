@@ -6,7 +6,7 @@
 | Model | [Meta Wonder](../../Stories/11-meta-wonder.txt) |
 | Blind letter | O |
 | Total | 383 / 440 |
-| Rank with this judge | 11 of 22 |
+| Rank with this judge | 10 of 22 |
 
 ## Trait scores
 

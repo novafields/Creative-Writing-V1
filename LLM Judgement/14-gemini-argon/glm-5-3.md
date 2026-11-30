@@ -6,7 +6,7 @@
 | Model | [Gemini Argon](../../Stories/14-gemini-argon.txt) |
 | Blind letter | F |
 | Total | 380 / 440 |
-| Rank with this judge | 12 of 22 |
+| Rank with this judge | 11 of 22 |
 
 ## Trait scores
 

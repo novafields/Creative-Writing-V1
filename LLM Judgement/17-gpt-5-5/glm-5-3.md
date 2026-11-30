@@ -6,7 +6,7 @@
 | Model | [GPT 5.5](../../Stories/17-gpt-5-5.txt) |
 | Blind letter | P |
 | Total | 377 / 440 |
-| Rank with this judge | 13 of 22 |
+| Rank with this judge | 12 of 22 |
 
 ## Trait scores
 

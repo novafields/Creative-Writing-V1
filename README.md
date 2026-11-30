@@ -27,7 +27,7 @@ This is the prompt every model received, word for word. It is also in [brief.md]
 ## Method
 
 - **One brief, one shot.** Every model got the same brief, word for word, with no edits. It is reproduced below.
-- **Five blind judges.** Each judge scored all 22 stories on 22 traits (dialogue, subtext, pacing, POV, brief adherence, cliché avoidance and so on). Each trait is out of 20, so a total is out of 440. Model names were removed. The traits are adapted from the rubric used in [EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html). The full prompt and rubric are in [judge_prompt.md](judge_prompt.md) and [rubric.md](rubric.md). Qwen 4 Max was added as a fifth judge after the first four, using the same judge prompt; its full evaluation is in [source/qwen-4-max_evaluation.md](source/qwen-4-max_evaluation.md).
+- **Five blind judges.** Each judge scored every story except any it wrote, on 22 traits (dialogue, subtext, pacing, POV, brief adherence, cliché avoidance and so on). Each trait is out of 20, so a total is out of 440. Model names were removed. The traits are adapted from the rubric used in [EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html). The full prompt and rubric are in [judge_prompt.md](judge_prompt.md) and [rubric.md](rubric.md). Qwen 4 Max was added as a fifth judge after the first four, using the same judge prompt; its full evaluation is in [source/qwen-4-max_evaluation.md](source/qwen-4-max_evaluation.md).
 - **Checked.** Every judge's arithmetic was checked against its own trait scores, and every quote the judges used was checked against its story. Errors were sent back for correction. `scripts/build.py` repeats these checks on every build.
 
 ## What Dale does at the garage
@@ -78,7 +78,7 @@ Click a model to read its story. Each category is the median of the five judges'
 | 5 | [Fable 5.1](Stories/05-fable-5-1.txt) | 17 | 18 | 18 | 18 | 17 | 18 | 18 | 17 | 18 | 18 | 18 | 17 | 17 | 18 | 19 | 18 | 17 | 18 | 17 | 18 | 17 | 17 | **390** |
 | 6 | [GPT 6.1 Sol](Stories/06-gpt-6-1-sol.txt) | 19 | 18 | 17 | 18 | 17 | 17 | 16 | 17 | 18 | 18 | 18 | 18 | 16 | 18 | 19 | 19 | 18 | 18 | 17 | 18 | 16 | 17 | **388** |
 | 6 | [GPT-6 Astra](Stories/06-gpt-6-astra.txt) | 19 | 18 | 17 | 18 | 18 | 17 | 17 | 16 | 18 | 17 | 18 | 18 | 16 | 18 | 19 | 19 | 18 | 18 | 17 | 17 | 16 | 17 | **388** |
-| 8 | [GLM 5.3](Stories/08-glm-5-3.txt) | 18 | 18 | 18 | 18 | 18 | 17 | 18 | 18 | 18 | 17 | 18 | 17 | 17 | 18 | 19 | 18 | 18 | 18 | 18 | 18 | 18 | 17 | **387** |
+| 8 | [GLM 5.3](Stories/08-glm-5-3.txt) | 17.5 | 18 | 18 | 18 | 18 | 17 | 17.5 | 17.5 | 18 | 17 | 18 | 17 | 17 | 18 | 18 | 18 | 18 | 18 | 18 | 17.5 | 17.5 | 17 | **386** |
 | 9 | [Kimi K3.1 Pro](Stories/09-kimi-k3-1-pro.txt) | 19 | 18 | 17 | 18 | 17 | 17 | 18 | 17 | 18 | 17 | 17 | 17 | 16 | 18 | 18 | 18 | 17 | 17 | 18 | 18 | 17 | 17 | **384** |
 | 10 | [DeepSeek 4.1 Flash](Stories/10-deepseek-4-1-flash.txt) | 17 | 17 | 17 | 18 | 17 | 17 | 17 | 17 | 17 | 18 | 17 | 17 | 17 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 17 | 17 | **383** |
 | 11 | [Meta Wonder](Stories/11-meta-wonder.txt) | 10 | 18 | 18 | 18 | 18 | 17 | 18 | 18 | 16 | 14 | 18 | 17 | 16 | 18 | 18 | 17 | 18 | 18 | 18 | 17 | 17 | 17 | **374** |
@@ -100,7 +100,7 @@ Astra 6.2 came first with all five judges. The full breakdown, including how eac
 
 - **The judges are AI.** They followed the rubric, but they can't tell you whether a story moved a person. Their scores are one reference point.
 - **The judges disagreed, sometimes widely.** Meta Wonder got 412 from one judge and 326 from another; Sonnet 4.5 ranged from 251 to 355. No single score settles anything.
-- **GLM 5.3 was both a judge and a contestant.** Judging blind, it gave its own story [403](LLM%20Judgement/08-glm-5-3/glm-5-3.md), 16 points above that story's five-judge median of 387. Fable 5.2 judged and Fable 5.1 competed, but those are different models.
+- **GLM 5.3 wrote one of the stories, and its own judgment of that story was removed.** Story C is scored by the other four judges, with a median of 386. Fable 5.2 judged and Fable 5.1 competed, but those are different models.
 - **One story per model, one run each.** A second run could reorder the table. Ranks 3 to 5 are 8 points apart (Sonnet 5.5 to Fable 5.1), so the order in the middle is less certain.
 - **One brief.** Literary realism with fixed details. Other genres or looser prompts might come out differently.
 

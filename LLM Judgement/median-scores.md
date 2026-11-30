@@ -1,6 +1,6 @@
 # Median scores
 
-How each model scored, across the 5 judges. Each judge scored all 22 stories on 22 traits, each out of 20, so a total is out of 440. The median is the middle value of the 5 judges' scores. Ranks use competition ranking, so ties share a rank. The judge columns link to each judge's page for that model.
+How each model scored, across the 5 judges. Each judge scored every story except any it wrote, on 22 traits, each out of 20, so a total is out of 440. The median is the middle value of the 5 judges' scores. Ranks use competition ranking, so ties share a rank. The judge columns link to each judge's page for that model.
 
 ## Overall
 
@@ -15,7 +15,7 @@ Judge spread is the highest minus the lowest of the 5 totals: a large spread mea
 | 5 | [Fable 5.1](../Stories/05-fable-5-1.txt) | 2184 | [390](05-fable-5-1/gemini-hydrogen.md) | [408](05-fable-5-1/glm-5-3.md) | [374](05-fable-5-1/meta-muse-spark-1-3.md) | [391](05-fable-5-1/fable-5-2.md) | [380](05-fable-5-1/qwen-4-max.md) | **390** | 34 |
 | 6 | [GPT 6.1 Sol](../Stories/06-gpt-6-1-sol.txt) | 2007 | [378](06-gpt-6-1-sol/gemini-hydrogen.md) | [385](06-gpt-6-1-sol/glm-5-3.md) | [388](06-gpt-6-1-sol/meta-muse-spark-1-3.md) | [392](06-gpt-6-1-sol/fable-5-2.md) | [395](06-gpt-6-1-sol/qwen-4-max.md) | **388** | 17 |
 | 6 | [GPT-6 Astra](../Stories/06-gpt-6-astra.txt) | 2110 | [380](06-gpt-6-astra/gemini-hydrogen.md) | [397](06-gpt-6-astra/glm-5-3.md) | [368](06-gpt-6-astra/meta-muse-spark-1-3.md) | [388](06-gpt-6-astra/fable-5-2.md) | [396](06-gpt-6-astra/qwen-4-max.md) | **388** | 29 |
-| 8 | [GLM 5.3](../Stories/08-glm-5-3.txt) | 1838 | [399](08-glm-5-3/gemini-hydrogen.md) | [403](08-glm-5-3/glm-5-3.md) | [378](08-glm-5-3/meta-muse-spark-1-3.md) | [387](08-glm-5-3/fable-5-2.md) | [385](08-glm-5-3/qwen-4-max.md) | **387** | 25 |
+| 8 | [GLM 5.3](../Stories/08-glm-5-3.txt) | 1838 | [399](08-glm-5-3/gemini-hydrogen.md) | — | [378](08-glm-5-3/meta-muse-spark-1-3.md) | [387](08-glm-5-3/fable-5-2.md) | [385](08-glm-5-3/qwen-4-max.md) | **386** | 21 |
 | 9 | [Kimi K3.1 Pro](../Stories/09-kimi-k3-1-pro.txt) | 2266 | [384](09-kimi-k3-1-pro/gemini-hydrogen.md) | [389](09-kimi-k3-1-pro/glm-5-3.md) | [355](09-kimi-k3-1-pro/meta-muse-spark-1-3.md) | [372](09-kimi-k3-1-pro/fable-5-2.md) | [390](09-kimi-k3-1-pro/qwen-4-max.md) | **384** | 35 |
 | 10 | [DeepSeek 4.1 Flash](../Stories/10-deepseek-4-1-flash.txt) | 1918 | [383](10-deepseek-4-1-flash/gemini-hydrogen.md) | [406](10-deepseek-4-1-flash/glm-5-3.md) | [340](10-deepseek-4-1-flash/meta-muse-spark-1-3.md) | [356](10-deepseek-4-1-flash/fable-5-2.md) | [394](10-deepseek-4-1-flash/qwen-4-max.md) | **383** | 66 |
 | 11 | [Meta Wonder](../Stories/11-meta-wonder.txt) | 3544 | [412](11-meta-wonder/gemini-hydrogen.md) | [383](11-meta-wonder/glm-5-3.md) | [326](11-meta-wonder/meta-muse-spark-1-3.md) | [360](11-meta-wonder/fable-5-2.md) | [374](11-meta-wonder/qwen-4-max.md) | **374** | 86 |
@@ -38,27 +38,27 @@ Each judge's own rank for every model (1 = that judge's top story).
 | Overall rank | Model | Gemini Hydrogen | GLM 5.3 | Meta Muse Spark 1.3 | Fable 5.2 | Qwen 4 Max |
 |--:|---|--:|--:|--:|--:|--:|
 | 1 | [Astra 6.2](../Stories/01-astra-6-2.txt) | 1 | 1 | 1 | 1 | 1 |
-| 2 | [6.2 Sol](../Stories/02-6-2-sol.txt) | 2 | 7 | 2 | 2 | 2 |
-| 3 | [Sonnet 5.5](../Stories/03-sonnet-5-5.txt) | 5 | 5 | 10 | 4 | 3 |
-| 4 | [Opus 5.5](../Stories/04-opus-5-5.txt) | 8 | 7 | 4 | 3 | 7 |
+| 2 | [6.2 Sol](../Stories/02-6-2-sol.txt) | 2 | 6 | 2 | 2 | 2 |
+| 3 | [Sonnet 5.5](../Stories/03-sonnet-5-5.txt) | 5 | 4 | 10 | 4 | 3 |
+| 4 | [Opus 5.5](../Stories/04-opus-5-5.txt) | 8 | 6 | 4 | 3 | 7 |
 | 5 | [Fable 5.1](../Stories/05-fable-5-1.txt) | 7 | 2 | 6 | 6 | 10 |
-| 6 | [GPT 6.1 Sol](../Stories/06-gpt-6-1-sol.txt) | 12 | 10 | 3 | 5 | 5 |
-| 6 | [GPT-6 Astra](../Stories/06-gpt-6-astra.txt) | 11 | 6 | 7 | 7 | 4 |
-| 8 | [GLM 5.3](../Stories/08-glm-5-3.txt) | 4 | 4 | 5 | 8 | 9 |
-| 9 | [Kimi K3.1 Pro](../Stories/09-kimi-k3-1-pro.txt) | 9 | 9 | 11 | 9 | 8 |
+| 6 | [GPT 6.1 Sol](../Stories/06-gpt-6-1-sol.txt) | 12 | 9 | 3 | 5 | 5 |
+| 6 | [GPT-6 Astra](../Stories/06-gpt-6-astra.txt) | 11 | 5 | 7 | 7 | 4 |
+| 8 | [GLM 5.3](../Stories/08-glm-5-3.txt) | 4 | — | 5 | 8 | 9 |
+| 9 | [Kimi K3.1 Pro](../Stories/09-kimi-k3-1-pro.txt) | 9 | 8 | 11 | 9 | 8 |
 | 10 | [DeepSeek 4.1 Flash](../Stories/10-deepseek-4-1-flash.txt) | 10 | 3 | 14 | 12 | 6 |
-| 11 | [Meta Wonder](../Stories/11-meta-wonder.txt) | 3 | 11 | 17 | 11 | 11 |
-| 12 | [GPT 5.6 Sol](../Stories/12-gpt-5-6-sol.txt) | 13 | 16 | 8 | 10 | 12 |
-| 13 | [Opus 4.6 Max](../Stories/13-opus-4-6-max.txt) | 14 | 15 | 13 | 14 | 14 |
-| 14 | [Gemini Argon](../Stories/14-gemini-argon.txt) | 15 | 12 | 9 | 16 | 15 |
-| 15 | [GPT 6 Sol](../Stories/15-gpt-6-sol.txt) | 17 | 16 | 12 | 15 | 13 |
-| 16 | [Gemini Neon](../Stories/16-gemini-neon.txt) | 15 | 14 | 15 | 13 | 16 |
-| 17 | [GPT 5.5](../Stories/17-gpt-5-5.txt) | 5 | 13 | 16 | 18 | 19 |
-| 18 | [Luna 6](../Stories/18-luna-6.txt) | 19 | 20 | 18 | 17 | 17 |
-| 19 | [Meta Ember](../Stories/19-meta-ember.txt) | 18 | 18 | 19 | 19 | 18 |
-| 20 | [Mistral Large 4](../Stories/20-mistral-large-4.txt) | 20 | 21 | 21 | 21 | 21 |
-| 21 | [Sonnet 4.5](../Stories/21-sonnet-4-5.txt) | 21 | 18 | 20 | 20 | 20 |
-| 22 | [Mistral Small 4](../Stories/22-mistral-small-4.txt) | 22 | 22 | 22 | 22 | 22 |
+| 11 | [Meta Wonder](../Stories/11-meta-wonder.txt) | 3 | 10 | 17 | 11 | 11 |
+| 12 | [GPT 5.6 Sol](../Stories/12-gpt-5-6-sol.txt) | 13 | 15 | 8 | 10 | 12 |
+| 13 | [Opus 4.6 Max](../Stories/13-opus-4-6-max.txt) | 14 | 14 | 13 | 14 | 14 |
+| 14 | [Gemini Argon](../Stories/14-gemini-argon.txt) | 15 | 11 | 9 | 16 | 15 |
+| 15 | [GPT 6 Sol](../Stories/15-gpt-6-sol.txt) | 17 | 15 | 12 | 15 | 13 |
+| 16 | [Gemini Neon](../Stories/16-gemini-neon.txt) | 15 | 13 | 15 | 13 | 16 |
+| 17 | [GPT 5.5](../Stories/17-gpt-5-5.txt) | 5 | 12 | 16 | 18 | 19 |
+| 18 | [Luna 6](../Stories/18-luna-6.txt) | 19 | 19 | 18 | 17 | 17 |
+| 19 | [Meta Ember](../Stories/19-meta-ember.txt) | 18 | 17 | 19 | 19 | 18 |
+| 20 | [Mistral Large 4](../Stories/20-mistral-large-4.txt) | 20 | 20 | 21 | 21 | 21 |
+| 21 | [Sonnet 4.5](../Stories/21-sonnet-4-5.txt) | 21 | 17 | 20 | 20 | 20 |
+| 22 | [Mistral Small 4](../Stories/22-mistral-small-4.txt) | 22 | 21 | 22 | 22 | 22 |
 
 ## How each model was scored
 
@@ -73,7 +73,7 @@ Each model's three strongest and three weakest traits, using the median of the 5
 | 5 | [Fable 5.1](../Stories/05-fable-5-1.txt) | Purple Prose (19), Believable Character Actions (18), Consistent Voice/Tone of Writing (18) | Unsurprising or Uncreative (17), Tell-Don't-Show (17), Overall Impression (17) |
 | 6 | [GPT 6.1 Sol](../Stories/06-gpt-6-1-sol.txt) | Purple Prose (19), Overwrought (19), Adherence to Instructions (19) | Unsurprising or Uncreative (16), Overall Reader Engagement (16), Emotionally Engaging (16) |
 | 6 | [GPT-6 Astra](../Stories/06-gpt-6-astra.txt) | Purple Prose (19), Adherence to Instructions (19), Overwrought (19) | Unsurprising or Uncreative (16), Overall Reader Engagement (16), Emotionally Complex (16) |
-| 8 | [GLM 5.3](../Stories/08-glm-5-3.txt) | Purple Prose (19), Unearned Transformations (18), Consistent Voice/Tone of Writing (18) | Unsurprising or Uncreative (17), Overall Impression (17), Elegant Prose (17) |
+| 8 | [GLM 5.3](../Stories/08-glm-5-3.txt) | Unearned Transformations (18), Consistent Voice/Tone of Writing (18), Incongruent Ending Positivity (18) | Unsurprising or Uncreative (17), Overall Impression (17), Elegant Prose (17) |
 | 9 | [Kimi K3.1 Pro](../Stories/09-kimi-k3-1-pro.txt) | Adherence to Instructions (19), Purple Prose (18), Coherent (18) | Unsurprising or Uncreative (16), Unearned Transformations (17), Incongruent Ending Positivity (17) |
 | 10 | [DeepSeek 4.1 Flash](../Stories/10-deepseek-4-1-flash.txt) | Purple Prose (18), Incongruent Ending Positivity (18), Consistent Voice/Tone of Writing (18) | Unsurprising or Uncreative (17), Coherent (17), Overall Impression (17) |
 | 11 | [Meta Wonder](../Stories/11-meta-wonder.txt) | Purple Prose (18), Incongruent Ending Positivity (18), Believable Character Actions (18) | Adherence to Instructions (10), Meandering (14), Unsurprising or Uncreative (16) |

@@ -6,7 +6,7 @@
 | Model | [Meta Ember](../../Stories/19-meta-ember.txt) |
 | Blind letter | U |
 | Total | 355 / 440 |
-| Rank with this judge | 18 of 22 |
+| Rank with this judge | 17 of 22 |
 
 ## Trait scores
 

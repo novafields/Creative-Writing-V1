@@ -6,7 +6,7 @@
 | Model | [Mistral Large 4](../../Stories/20-mistral-large-4.txt) |
 | Blind letter | V |
 | Total | 295 / 440 |
-| Rank with this judge | 21 of 22 |
+| Rank with this judge | 20 of 22 |
 
 ## Trait scores
 

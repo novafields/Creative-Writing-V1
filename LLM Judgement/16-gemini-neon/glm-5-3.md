@@ -6,7 +6,7 @@
 | Model | [Gemini Neon](../../Stories/16-gemini-neon.txt) |
 | Blind letter | K |
 | Total | 373 / 440 |
-| Rank with this judge | 14 of 22 |
+| Rank with this judge | 13 of 22 |
 
 ## Trait scores
 

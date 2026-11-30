@@ -6,7 +6,7 @@
 | Model | [Sonnet 4.5](../../Stories/21-sonnet-4-5.txt) |
 | Blind letter | B |
 | Total | 355 / 440 |
-| Rank with this judge | 18 of 22 |
+| Rank with this judge | 17 of 22 |
 
 ## Trait scores
 

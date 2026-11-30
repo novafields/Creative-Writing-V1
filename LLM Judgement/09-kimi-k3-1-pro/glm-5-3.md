@@ -6,7 +6,7 @@
 | Model | [Kimi K3.1 Pro](../../Stories/09-kimi-k3-1-pro.txt) |
 | Blind letter | I |
 | Total | 389 / 440 |
-| Rank with this judge | 9 of 22 |
+| Rank with this judge | 8 of 22 |
 
 ## Trait scores
 

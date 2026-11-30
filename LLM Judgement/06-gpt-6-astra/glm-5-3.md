@@ -6,7 +6,7 @@
 | Model | [GPT-6 Astra](../../Stories/06-gpt-6-astra.txt) |
 | Blind letter | N |
 | Total | 397 / 440 |
-| Rank with this judge | 6 of 22 |
+| Rank with this judge | 5 of 22 |
 
 ## Trait scores
 

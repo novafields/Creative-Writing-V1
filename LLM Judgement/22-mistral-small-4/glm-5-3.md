@@ -6,7 +6,7 @@
 | Model | [Mistral Small 4](../../Stories/22-mistral-small-4.txt) |
 | Blind letter | E |
 | Total | 274 / 440 |
-| Rank with this judge | 22 of 22 |
+| Rank with this judge | 21 of 22 |
 
 ## Trait scores
 

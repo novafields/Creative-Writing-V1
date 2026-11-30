@@ -48,6 +48,28 @@ EXTRA_JUDGES = [
     ("QWEN 4 MAX", "Qwen 4 Max", SRC / "qwen-4-max_scores.csv", SRC / "qwen-4-max_evaluation.md"),
 ]
 SELF_JUDGE = ("GLM 5.3", "GLM 5.3")  # (judge display name, contestant model name)
+# No model scores its own story. These (judge, model) pairs are removed from every
+# published statistic and page. The raw file in source/ is left as the original output.
+SELF_JUDGMENTS = [("GLM 5.3", "GLM 5.3")]
+
+
+def fmt_num(x):
+    """Medians of an even number of judges can be .5; show whole numbers without .0."""
+    x = float(x)
+    return str(int(x)) if x.is_integer() else f"{x:.1f}"
+
+
+def remove_self_judgments(tables, commentary, key):
+    header_of = {n: h for h, n in JUDGES}
+    rev = {m: L for L, m in key.items()}
+    excluded = set()
+    for judge_name, model in SELF_JUDGMENTS:
+        h, L = header_of[judge_name], rev[model]
+        tables[h].pop(L, None)
+        commentary[h].pop(L, None)
+        excluded.add((h, L))
+    return excluded
+
 
 N_TRAITS = 22
 MAX_TOTAL = 20 * N_TRAITS
@@ -245,7 +267,7 @@ def parse_prompt():
 
 # --------------------------------------------------------------------------- checks
 
-def verify(key, stories, tables, avg_rows, commentary):
+def verify(key, stories, tables, avg_rows, commentary, excluded):
     errors = []
     letters = sorted(key)
     if sorted(stories) != letters:
@@ -254,20 +276,25 @@ def verify(key, stories, tables, avg_rows, commentary):
         if header not in tables:
             errors.append(f"no score table for {header}")
             continue
-        if sorted(tables[header]) != letters:
-            errors.append(f"{header}: score table doesn't have exactly stories A-V")
+        expected = [l for l in letters if (header, l) not in excluded]
+        if sorted(tables[header]) != expected:
+            errors.append(f"{header}: score table doesn't have exactly its expected stories")
         for letter, row in tables[header].items():
             for t, s in enumerate(row["traits"], start=1):
                 if not 0 <= s <= 20:
                     errors.append(f"{header} {letter} T{t}: score {s} outside 0-20")
             if sum(row["traits"]) != row["total"]:
                 errors.append(f"{header} {letter}: traits sum to {sum(row['traits'])}, stated total {row['total']}")
-        if sorted(commentary.get(header, {})) != letters:
+        if sorted(commentary.get(header, {})) != expected:
             errors.append(f"{header}: commentary doesn't have exactly one line per story A-V")
     if sorted(avg_rows) != letters:
         errors.append("average table doesn't have exactly stories A-V")
     if errors:
         raise DataError("\n".join(errors))
+    if excluded:
+        # The source's four-judge averages and ranks include the self-judgments removed
+        # above, so they no longer apply. The per-judge score checks above still ran.
+        return
 
     sums = {}
     for letter in letters:
@@ -347,7 +374,8 @@ def build():
     stories = parse_stories()
     tables, avg_rows, commentary = parse_scores()
     prompt = parse_prompt()
-    verify(key, stories, tables, avg_rows, commentary)
+    excluded = remove_self_judgments(tables, commentary, key)
+    verify(key, stories, tables, avg_rows, commentary, excluded)
     parse_extra_judges(tables, commentary)
     for label, pairs in [("heater", HEATER), ("repossession", REPOSSESSION),
                          ("openings", OPENINGS), ("endings", ENDINGS)]:
@@ -359,9 +387,15 @@ def build():
     n_judges = len(judges)
     # Average and rank across every judge. The original four-judge averages in
     # judgments_scores_final.txt are verified above and kept in data/totals.csv.
-    sums = {l: sum(tables[j["header"]][l]["total"] for j in judges) for l in avg_rows}
-    medians = {l: st.median(tables[j["header"]][l]["total"] for j in judges) for l in avg_rows}
-    means = {l: str((Decimal(sums[l]) / n_judges).quantize(Decimal("0.1"), rounding=ROUND_HALF_EVEN)) for l in sums}
+    def judge_totals(l):
+        return [tables[j["header"]][l]["total"] for j in judges if l in tables[j["header"]]]
+
+    def judge_traits(l, t):
+        return [tables[j["header"]][l]["traits"][t] for j in judges if l in tables[j["header"]]]
+
+    medians = {l: st.median(judge_totals(l)) for l in avg_rows}
+    means = {l: str((Decimal(sum(judge_totals(l))) / len(judge_totals(l))).quantize(Decimal("0.1"), rounding=ROUND_HALF_EVEN))
+             for l in avg_rows}
     final_ranks = competition_ranks(list(medians.items()))
     avg_order = list(avg_rows)
     entries = []
@@ -369,16 +403,14 @@ def build():
         model = key[letter]
         rank = final_ranks[letter]
         stem = f"{rank:02d}-{slugify(model)}"
-        totals = {j["header"]: tables[j["header"]][letter]["total"] for j in judges}
+        totals = {j["header"]: tables[j["header"]][letter]["total"] for j in judges if letter in tables[j["header"]]}
         entries.append({
             "letter": letter, "model": model, "slug": slugify(model), "rank": rank,
-            "median": medians[letter], "average": means[letter], "four_judge_average": avg_rows[letter]["average"],
-            "four_judge_rank": avg_rows[letter]["rank"], "totals": totals,
+            "median": medians[letter], "average": means[letter], "totals": totals,
             "stem": stem, "txt": stem + ".txt",
             "story": stories[letter],
-            "trait_medians": [st.median(tables[j["header"]][letter]["traits"][t] for j in judges)
-                              for t in range(N_TRAITS)],
-            "trait_means": [Decimal(sum(tables[j["header"]][letter]["traits"][t] for j in judges)) / n_judges
+            "trait_medians": [st.median(judge_traits(letter, t)) for t in range(N_TRAITS)],
+            "trait_means": [Decimal(sum(judge_traits(letter, t))) / len(judge_traits(letter, t))
                             for t in range(N_TRAITS)],
             "spread": max(totals.values()) - min(totals.values()),
         })
@@ -386,7 +418,8 @@ def build():
         raise DataError("two models produce the same slug")
     by_model = {e["model"]: e for e in entries}
     judge_ranks = {j["header"]: competition_ranks([(e["letter"], tables[j["header"]][e["letter"]]["total"])
-                                                   for e in entries]) for j in judges}
+                                                   for e in entries if e["letter"] in tables[j["header"]]])
+                   for j in judges}
 
     for d in (ROOT / STORY_DIR, ROOT / JUDGE_DIR, ROOT / "data" / "stories",
               ROOT / "stories", ROOT / "judgments"):  # last two: old layout
@@ -428,11 +461,14 @@ def build():
     for e in entries:
         mdir = ROOT / JUDGE_DIR / e["stem"]
         for j in judges:
+            if e["letter"] not in tables[j["header"]]:
+                continue
             row = tables[j["header"]][e["letter"]]
             trows = [[t["n"], t["name"], "Negative" if t["negative"] else "", row["traits"][t["n"] - 1]]
                      for t in traits]
             trows.append(["", "**Total**", "", f"**{row['total']} / {MAX_TOTAL}**"])
-            siblings = " · ".join(f"[{o['name']}]({o['slug']}.md)" for o in judges if o is not j)
+            siblings = " · ".join(f"[{o['name']}]({o['slug']}.md)" for o in judges
+                                  if o is not j and e["letter"] in tables[o["header"]])
             page = (
                 f"# {j['name']} on {e['model']}\n\n"
                 + md_table(["", ""], [
@@ -457,16 +493,17 @@ def build():
     # ---- average scores: one file explaining how each model scored
     jnames = [j["name"] for j in judges]
     overall = [[e["rank"], f"[{e['model']}](../{STORY_DIR}/{e['txt']})", e["story"]["words"]]
-               + [f"[{e['totals'][j['header']]}]({e['stem']}/{j['slug']}.md)" for j in judges]
-               + [f"**{e['median']}**", e["spread"]] for e in entries]
+               + [f"[{e['totals'][j['header']]}]({e['stem']}/{j['slug']}.md)" if j["header"] in e["totals"] else "—"
+                  for j in judges]
+               + [f"**{fmt_num(e['median'])}**", e["spread"]] for e in entries]
     by_judge = [[e["rank"], f"[{e['model']}](../{STORY_DIR}/{e['txt']})"]
-                + [judge_ranks[j["header"]][e["letter"]] for j in judges]
+                + [judge_ranks[j["header"]].get(e["letter"], "—") for j in judges]
                 for e in entries]
 
     def trait_summary(e):
         ranked = sorted(range(N_TRAITS), key=lambda t: (-e["trait_medians"][t], -float(e["trait_means"][t]), t))
         weakest = sorted(range(N_TRAITS), key=lambda t: (e["trait_medians"][t], float(e["trait_means"][t]), t))
-        fmt = lambda t: f"{traits[t]['name']} ({e['trait_medians'][t]})"
+        fmt = lambda t: f"{traits[t]['name']} ({fmt_num(e['trait_medians'][t])})"
         return ", ".join(fmt(t) for t in ranked[:3]), ", ".join(fmt(t) for t in weakest[:3])
     how = []
     for e in entries:
@@ -475,7 +512,7 @@ def build():
 
     avg_md = (
         "# Median scores\n\n"
-        f"How each model scored, across the {n_judges} judges. Each judge scored all 22 stories on "
+        f"How each model scored, across the {n_judges} judges. Each judge scored every story except any it wrote, on "
         f"22 traits, each out of 20, so a total is out of {MAX_TOTAL}. The median is the middle value "
         f"of the {n_judges} judges' scores. Ranks use competition ranking, so ties share a rank. "
         "The judge columns link to each judge's page for that model.\n\n"
@@ -502,18 +539,20 @@ def build():
         w.writerow(["judge", "model", "letter", "trait_number", "trait_name", "score"])
         for j in judges:
             for e in entries:
+                if e["letter"] not in tables[j["header"]]:
+                    continue
                 for t in traits:
                     w.writerow([j["name"], e["model"], e["letter"], t["n"], t["name"],
                                 tables[j["header"]][e["letter"]]["traits"][t["n"] - 1]])
     with open(ROOT / "data" / "totals.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["rank", "model", "letter", "words"] + jnames
-                   + ["median", "average", "four_judge_average", "four_judge_rank"])
+        w.writerow(["rank", "model", "letter", "words"] + jnames + ["median", "average"])
         for e in entries:
             w.writerow([e["rank"], e["model"], e["letter"], e["story"]["words"]]
-                       + [e["totals"][j["header"]] for j in judges]
-                       + [e["median"], e["average"], e["four_judge_average"], e["four_judge_rank"]])
-    comm = {j["name"]: {e["model"]: commentary[j["header"]][e["letter"]] for e in entries} for j in judges}
+                       + [e["totals"].get(j["header"], "") for j in judges]
+                       + [fmt_num(e["median"]), e["average"]])
+    comm = {j["name"]: {e["model"]: commentary[j["header"]][e["letter"]] for e in entries
+                        if e["letter"] in commentary[j["header"]]} for j in judges}
     write(ROOT / "data" / "commentary.json", json.dumps(comm, ensure_ascii=False, indent=2) + "\n")
 
     # ---- README
@@ -525,19 +564,20 @@ def build():
     n_word = words.get(n_judges, str(n_judges))
     n_word_cap = n_word.capitalize()
     leader = entries[0]
-    if all(judge_ranks[j["header"]][leader["letter"]] == 1 for j in judges):
+    if all(judge_ranks[j["header"]].get(leader["letter"]) == 1 for j in judges if leader["letter"] in tables[j["header"]]):
         top_line = f"{leader['model']} came first with all {n_word} judges."
     else:
         top_line = f"{leader['model']} came first on the median."
-    self_gap = se["totals"][sj["header"]] - se["median"]
     extra_note = " ".join(
         f"{n} was added as a fifth judge after the first four, using the same judge prompt; its full evaluation is in "
         f"[source/{ef.name}](source/{ef.name})." for _, n, _, ef in EXTRA_JUDGES)
-    spread = within[0]["median"] - within[-1]["median"]
+    spread = fmt_num(within[0]["median"] - within[-1]["median"])
+    n_word_others = words.get(n_judges - 1, str(n_judges - 1))
 
     board = [[e["rank"], f"[{e['model']}]({STORY_DIR}/{e['txt']})"]
-             + [f"[{e['totals'][j['header']]}]({JUDGE_URL}/{e['stem']}/{j['slug']}.md)" for j in judges]
-             + [f"**{e['median']}**"] for e in entries]
+             + [f"[{e['totals'][j['header']]}]({JUDGE_URL}/{e['stem']}/{j['slug']}.md)" if j["header"] in e["totals"] else "—"
+                for j in judges]
+             + [f"**{fmt_num(e['median'])}**"] for e in entries]
     leaderboard = md_table(["Rank", "Model"] + jnames + ["Median"], board,
                            ["--:", "---"] + ["--:"] * (len(judges) + 1))
 
@@ -574,7 +614,7 @@ def build():
     brief_quote = "\n".join("> " + line if line else ">" for line in prompt["brief"].split("\n"))
     trait_names = [t["name"] for t in traits]
     trait_rows = [[e["rank"], f"[{e['model']}]({STORY_DIR}/{e['txt']})"]
-                  + [int(x) for x in e["trait_medians"]] + [f"**{e['median']}**"] for e in entries]
+                  + [fmt_num(x) for x in e["trait_medians"]] + [f"**{fmt_num(e['median'])}**"] for e in entries]
     trait_table = md_table(["Rank", "Model"] + trait_names + ["Median total (/440)"], trait_rows,
                            ["--:", "---"] + ["--:"] * (N_TRAITS + 1))
     trait_section = (
@@ -603,7 +643,7 @@ This is the prompt every model received, word for word. It is also in [brief.md]
 ## Method
 
 - **One brief, one shot.** Every model got the same brief, word for word, with no edits. It is reproduced below.
-- **{n_word_cap} blind judges.** Each judge scored all 22 stories on 22 traits (dialogue, subtext, pacing, POV, brief adherence, cliché avoidance and so on). Each trait is out of 20, so a total is out of 440. Model names were removed. The traits are adapted from the rubric used in [EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html). The full prompt and rubric are in [judge_prompt.md](judge_prompt.md) and [rubric.md](rubric.md). {extra_note}
+- **{n_word_cap} blind judges.** Each judge scored every story except any it wrote, on 22 traits (dialogue, subtext, pacing, POV, brief adherence, cliché avoidance and so on). Each trait is out of 20, so a total is out of 440. Model names were removed. The traits are adapted from the rubric used in [EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html). The full prompt and rubric are in [judge_prompt.md](judge_prompt.md) and [rubric.md](rubric.md). {extra_note}
 - **Checked.** Every judge's arithmetic was checked against its own trait scores, and every quote the judges used was checked against its story. Errors were sent back for correction. `scripts/build.py` repeats these checks on every build.
 
 {garage_section}## Leaderboard
@@ -618,7 +658,7 @@ Click a model to read its story. Each category is the median of the {n_word} jud
 
 - **The judges are AI.** They followed the rubric, but they can't tell you whether a story moved a person. Their scores are one reference point.
 - **The judges disagreed, sometimes widely.** Meta Wonder got 412 from one judge and 326 from another; Sonnet 4.5 ranged from 251 to 355. No single score settles anything.
-- **{sj['name']} was both a judge and a contestant.** Judging blind, it gave its own story [{se['totals'][sj['header']]}]({JUDGE_URL}/{se['stem']}/{sj['slug']}.md), {self_gap} points above that story's {n_word}-judge median of {se['median']}. Fable 5.2 judged and Fable 5.1 competed, but those are different models.
+- **{sj['name']} wrote one of the stories, and its own judgment of that story was removed.** Story {se['letter']} is scored by the other {n_word_others} judges, with a median of {fmt_num(se['median'])}. Fable 5.2 judged and Fable 5.1 competed, but those are different models.
 - **One story per model, one run each.** A second run could reorder the table. Ranks 3 to 5 are {spread} points apart ({within[0]['model']} to {within[-1]['model']}), so the order in the middle is less certain.
 - **One brief.** Literary realism with fixed details. Other genres or looser prompts might come out differently.
 

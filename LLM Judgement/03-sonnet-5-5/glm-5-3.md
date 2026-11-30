@@ -6,7 +6,7 @@
 | Model | [Sonnet 5.5](../../Stories/03-sonnet-5-5.txt) |
 | Blind letter | S |
 | Total | 398 / 440 |
-| Rank with this judge | 5 of 22 |
+| Rank with this judge | 4 of 22 |
 
 ## Trait scores
 

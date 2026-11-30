@@ -6,7 +6,7 @@
 | Model | [6.2 Sol](../../Stories/02-6-2-sol.txt) |
 | Blind letter | H |
 | Total | 396 / 440 |
-| Rank with this judge | 7 of 22 |
+| Rank with this judge | 6 of 22 |
 
 ## Trait scores
 

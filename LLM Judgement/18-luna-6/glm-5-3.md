@@ -6,7 +6,7 @@
 | Model | [Luna 6](../../Stories/18-luna-6.txt) |
 | Blind letter | G |
 | Total | 354 / 440 |
-| Rank with this judge | 20 of 22 |
+| Rank with this judge | 19 of 22 |
 
 ## Trait scores
 

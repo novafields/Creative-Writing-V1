@@ -42,6 +42,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The Hamilton texture — rink-flooding regulars, the refinery flare, the birthday money and fare card handed over — makes the sacrifice concrete, and the walk past a green light "for nobody" is a superb closing beat. Ana's spoken fear of child services explains what the surrounding details already show.
 
-Other judges on this story: [Gemini Hydrogen](gemini-hydrogen.md) · [GLM 5.3](glm-5-3.md) · [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Fable 5.2](fable-5-2.md)
+Other judges on this story: [Gemini Hydrogen](gemini-hydrogen.md) · [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Fable 5.2](fable-5-2.md)
 
 [Back to the story](../../Stories/08-glm-5-3.txt) · [Median scores](../median-scores.md) · [Leaderboard](../../README.md)

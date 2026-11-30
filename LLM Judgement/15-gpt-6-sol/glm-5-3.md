@@ -6,7 +6,7 @@
 | Model | [GPT 6 Sol](../../Stories/15-gpt-6-sol.txt) |
 | Blind letter | R |
 | Total | 364 / 440 |
-| Rank with this judge | 16 of 22 |
+| Rank with this judge | 15 of 22 |
 
 ## Trait scores
 

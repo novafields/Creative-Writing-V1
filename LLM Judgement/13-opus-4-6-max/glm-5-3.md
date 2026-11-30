@@ -6,7 +6,7 @@
 | Model | [Opus 4.6 Max](../../Stories/13-opus-4-6-max.txt) |
 | Blind letter | M |
 | Total | 369 / 440 |
-| Rank with this judge | 15 of 22 |
+| Rank with this judge | 14 of 22 |
 
 ## Trait scores
 
