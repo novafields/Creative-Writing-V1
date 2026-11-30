@@ -225,7 +225,7 @@ def main():
           + "\n\n[Back to the leaderboard](README.md)\n")
 
     write(ROOT / "judge_prompt.md",
-          "# Judge prompt\n\nThe full prompt each judge received, unchanged, with the stories attached. "
+          "# Judge prompt\n\nThe judge prompt, with the stories attached. The judges scored the first 28 stories with this prompt when it said 28; the story count now says 29 to include the story added later. "
           "The source file is [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt).\n\n"
           "````text\n" + prompt["text"].rstrip("\n") + "\n````\n\n[Back to the leaderboard](README.md)\n")
 
