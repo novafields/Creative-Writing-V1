@@ -1,6 +1,6 @@
 # One brief, 29 models: a blind short-fiction comparison
 
-Each of 29 language models wrote one short story from the same literary brief, in one shot, with no edits. 6 judges then scored the stories blind. Each story has a random code, and no judge knew which model wrote which story.
+Each of 29 language models wrote one short story from the same literary brief, in one shot, with no edits. Six judges then scored the stories blind. Each story has a random code, and no judge knew which model wrote which story.
 
 ## The brief
 
@@ -18,7 +18,7 @@ Each of 29 language models wrote one short story from the same literary brief, i
 
 ## Method
 
-- **Judges:** Meta Muse Spark 1.3, Opus 5.5, GLM 5.3, Gemini Hydrogen, Luna 6 Thinking, Qwen 4 Max.
+- **Judges:** Meta Muse Spark 1.3, Opus 5.5, GLM 5.3, Gemini Hydrogen, Luna 6 Thinking; Qwen 4 Max was added later as the six judge.
 - **Scoring:** each judge scored every story on 22 traits, adapted from [EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html), each out of 20. A judge never scores its own story.
 - **Ranking:** each category below is the median of the judges' scores for that story. The total is the median of the judges' totals, out of 440. Ties share a rank, ordered by the average. The judges use different scales, so the median keeps one harsh or generous judge from moving a story; the average is used only to break ties.
 - **Consensus:** the table after the leaderboard summarizes the judges' notes per story: one sentence on the biggest strength, one on the biggest weakness.

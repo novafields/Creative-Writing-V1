@@ -32,7 +32,7 @@ JUDGE_URL = quote(JUDGE_DIR)
 AVERAGES_FILE = "average-scores.md"
 N_TRAITS = 22
 MAX_TOTAL = 20 * N_TRAITS
-WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five"}
+WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
 
 # (display name, scores CSV, notes file, used in this build)
 JUDGES = [
@@ -351,7 +351,8 @@ def main():
               "Each story has a random code, and no judge knew which model wrote which story.\n\n"
               "## The brief\n\n" + "\n".join("> " + l if l else ">" for l in prompt["brief"].split("\n")) + "\n\n"
               "## Method\n\n"
-              f"- **Judges:** {', '.join(judges)}.\n"
+              f"- **Judges:** {', '.join(judges[:-1])}; {judges[-1]} was added later as the "
+              f"{WORDS.get(n_judges, str(n_judges))} judge.\n"
               "- **Scoring:** each judge scored every story on 22 traits, adapted from "
               "[EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html), each out of 20. "
               "A judge never scores its own story.\n"
