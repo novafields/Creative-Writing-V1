@@ -113,6 +113,7 @@ One sentence on each story's biggest strength and one on its biggest weakness, s
 
 - [The brief](brief.md) and [the rubric](rubric.md)
 - [The judge prompt](judge_prompt.md)
+- [Version 2: reader ranking](v2/README.md): a second ranking, with a different prompt and method
 - [Stories/](Stories/): each story as a plain text file
 - [LLM Judgement/](LLM%20Judgement/): one folder per story, with one file per judge
 - [Average scores](LLM%20Judgement/average-scores.md): averages by category and by judge

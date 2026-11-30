@@ -387,7 +387,7 @@ def main():
               "## Caveats\n\n" + "\n".join(caveats) + "\n\n"
               "## Materials\n\n"
               "- [The brief](brief.md) and [the rubric](rubric.md)\n"
-              "- [The judge prompt](judge_prompt.md)\n"
+              "- [The judge prompt](judge_prompt.md)\n" "- [Version 2: reader ranking](v2/README.md): a second ranking, with a different prompt and method\n"
               f"- [Stories/]({STORY_DIR}/): each story as a plain text file\n"
               f"- [{JUDGE_DIR}/]({JUDGE_URL}/): one folder per story, with one file per judge\n"
               f"- [Average scores]({JUDGE_URL}/{AVERAGES_FILE}): averages by category and by judge\n"
