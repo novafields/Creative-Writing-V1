@@ -12,3 +12,4 @@ Qwen 4 Max         D4DR    Qwen 4 Max (its own story)            - received, exc
 # Opus 5.5 judged LD9O (Opus 5) and JKSZ (Opus 4.6 Max)
 # Muse Spark 1.3 judged TE8T (Meta Wonder) and IUF5 (Meta Ember)
 # Gemini Hydrogen (pending) vs Gemini Argon C4P6 and Gemini Neon 3CKN
+# Grok 4.7 (judge) vs GR42 (Grok 4.2) - flag when GR42 is scored

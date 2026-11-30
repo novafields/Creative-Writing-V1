@@ -4,7 +4,7 @@
 Usage:  python3 scripts/build.py
 
 Before writing anything, the build checks that every judge included in JUDGES:
-- has one row per story, with the story codes matching the key exactly;
+- has one row per scored story (stories in LATE may be pending until judged);
 - has totals equal to the sum of its 22 trait scores, with every score in 0-20;
 - has a note for every story;
 - the consensus file has one line per story.
@@ -51,7 +51,9 @@ JUDGES = [
 SAME_MODEL_AS = {"Luna 6 Thinking": "Luna 6"}
 
 # Stories added after the others were judged; each judge scored them on their own.
-LATE = {"OC3L"}
+# A LATE story with no judge rows yet is pending: kept in the stories file and key,
+# left out of every generated output until scored.
+LATE = {"OC3L", "GR42"}
 
 # Consensus of the judges' notes: one strength sentence and one weakness
 # sentence per story, shown in its own table after the leaderboard.
@@ -132,7 +134,7 @@ def parse_prompt():
             "neg_note": re.search(r"For negative traits \(marked \*\)[^\n]*", text).group(0)}
 
 
-def parse_scores(filename, codes):
+def parse_scores(filename, codes, allow_missing=frozenset()):
     rows = [[c.strip() for c in r] for r in csv.reader(read(SRC / filename).splitlines()) if r and any(r)]
     header = rows[0]
     if header[:2] != ["Story", "Est. Words"] or len(header) != 25 or header[-1] != "Total":
@@ -151,13 +153,16 @@ def parse_scores(filename, codes):
         if sum(traits) != total:
             raise DataError(f"{filename} {code}: traits sum to {sum(traits)}, stated total {total}")
         out[code] = {"traits": traits, "total": total, "est_words": int(re.sub(r"[^0-9]", "", r[1]))}
-    if set(out) != set(codes):
-        raise DataError(f"{filename}: codes do not match the story key "
-                        f"(missing {sorted(set(codes) - set(out))}, extra {sorted(set(out) - set(codes))})")
+    extra = set(out) - set(codes)
+    if extra:
+        raise DataError(f"{filename}: unknown story codes {sorted(extra)}")
+    missing = set(codes) - set(out) - allow_missing
+    if missing:
+        raise DataError(f"{filename}: no rows for {sorted(missing)}")
     return out
 
 
-def parse_notes(filename, codes):
+def parse_notes(filename, codes, allow_missing=frozenset()):
     notes = {}
     for line in read(SRC / filename).splitlines():
         m = re.match(r"^([A-Z0-9]{4}): (.+)$", line.strip())
@@ -165,7 +170,7 @@ def parse_notes(filename, codes):
             if m.group(1) in notes:
                 raise DataError(f"{filename}: two notes for {m.group(1)}")
             notes[m.group(1)] = m.group(2)
-    missing = set(codes) - set(notes)
+    missing = set(codes) - set(notes) - allow_missing
     if missing:
         raise DataError(f"{filename}: no note for {sorted(missing)}")
     return notes
@@ -184,14 +189,16 @@ def main():
     data = {}
     for name, csv_file, notes_file, use in JUDGES:
         if use:
-            data[name] = {"scores": parse_scores(csv_file, codes), "notes": parse_notes(notes_file, codes)}
-    consensus = parse_notes(CONSENSUS_FILE, codes)
+            data[name] = {"scores": parse_scores(csv_file, codes, LATE), "notes": parse_notes(notes_file, codes, LATE)}
+    consensus = parse_notes(CONSENSUS_FILE, codes, LATE)
+    pending = sorted(c for c in codes if any(c not in data[j]["scores"] for j in judges))
+    active = [c for c in codes if c not in pending]
     excluded = [(j, c) for j in judges for c in codes if key[c] == SAME_MODEL_AS.get(j, j)]
     skip = set(excluded)
     n_judges = len(judges)
 
     per = {}
-    for c in codes:
+    for c in active:
         who = [j for j in judges if (j, c) not in skip]
         if len(who) < 2:
             raise DataError(f"story {c} has fewer than two judges")
@@ -205,13 +212,13 @@ def main():
                   "trait_median": [st.median(col) for col in cols],
                   "trait_mean": [Decimal(sum(col)) / len(col) for col in cols]}
 
-    order = sorted(codes, key=lambda c: (-per[c]["median"], -per[c]["mean"]))
+    order = sorted(active, key=lambda c: (-per[c]["median"], -per[c]["mean"]))
     rank, prev = {}, None
     for i, c in enumerate(order, 1):
         if per[c]["median"] != prev:
             rank_val, prev = i, per[c]["median"]
         rank[c] = rank_val
-    stem = {c: f"{rank[c]:02d}-{slugify(key[c])}" for c in codes}
+    stem = {c: f"{rank[c]:02d}-{slugify(key[c])}" for c in active}
 
     # ---- clear old outputs, then write
     for d in (ROOT / STORY_DIR, ROOT / JUDGE_DIR, ROOT / "data"):
@@ -234,7 +241,7 @@ def main():
           + "\n\n[Back to the leaderboard](README.md)\n")
 
     write(ROOT / "judge_prompt.md",
-          "# Judge prompt\n\nThe judge prompt, with the stories attached. The judges scored the first 28 stories with this prompt when it said 28; the story count now says 29 to include the story added later. "
+          "# Judge prompt\n\nThe judge prompt, with the stories attached. The judges scored the first 28 stories with this prompt when it said 28; the story count now says 30 to include the stories added later (OC3L, GR42). "
           "The source file is [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt).\n\n"
           "````text\n" + prompt["text"].rstrip("\n") + "\n````\n\n[Back to the leaderboard](README.md)\n")
 
@@ -302,7 +309,7 @@ def main():
           "judge,model,code,trait_number,trait_name,score\n"
           + "".join(f"{csv_quote(j)},{csv_quote(key[c])},{c},{t['n']},{csv_quote(t['name'])},"
                     f"{data[j]['scores'][c]['traits'][t['n'] - 1]}\n"
-                    for c in codes for j in per[c]["who"] for t in traits))
+                    for c in active for j in per[c]["who"] for t in traits))
     rows = []
     for c in order:
         rows.append([rank[c], key[c], c, stories[c]["words"]]
@@ -316,7 +323,7 @@ def main():
           + "".join(f"{csv_quote(j)},{c},{csv_quote(key[c])},"
                     f"{'same model as the writer' if j in SAME_MODEL_AS else 'judge wrote this story'}\n"
                     for j, c in excluded))
-    commentary = {j: {key[c]: data[j]["notes"][c] for c in codes if j in per[c]["who"]} for j in judges}
+    commentary = {j: {key[c]: data[j]["notes"][c] for c in active if j in per[c]["who"]} for j in judges}
     write(ROOT / "data" / "commentary.json", json.dumps(commentary, ensure_ascii=False, indent=2) + "\n")
 
     lb_header = ["Rank", "Model", "Median total (/440)"] + [t["name"] for t in traits]
@@ -340,15 +347,18 @@ def main():
     for name, _, _, use in JUDGES:
         if not use:
             caveats.insert(0, f"- **{name} is not in this version.** Its scores need correcting before they can be used.")
-    for c in sorted(LATE & set(codes)):
+    for c in sorted(LATE & set(active)):
         caveats.insert(0, f"- **{key[c]} was added later.** Each judge scored it on its own, not alongside the other "
-                          f"{len(codes) - 1} stories. Its text ends mid-sentence, exactly as received.")
-    big = max(codes, key=lambda c: per[c]["spread"])
+                          f"{len(active) - 1} stories. Its text ends mid-sentence, exactly as received.")
+    for c in pending:
+        caveats.insert(0, f"- **{key[c]} ({c}) is pending.** It is in the stories file and key, but no judge has scored "
+                          "it yet, so it is left out of every table until then.")
+    big = max(active, key=lambda c: per[c]["spread"])
     caveats.insert(3, f"- **The judges disagreed.** The widest spread is {key[big]}: its totals run from "
                       f"{min(per[big]['totals'].values())} to {max(per[big]['totals'].values())}.")
 
-    readme = ("# One brief, " + WORDS.get(len(codes), str(len(codes))).capitalize() + " models: a blind short-fiction comparison\n\n"
-              f"Each of {len(codes)} language models wrote one short story from the same literary brief, in one shot, "
+    readme = ("# One brief, " + WORDS.get(len(active), str(len(active))).capitalize() + " models: a blind short-fiction comparison\n\n"
+              f"Each of {len(active)} language models wrote one short story from the same literary brief, in one shot, "
               f"with no edits. {WORDS.get(n_judges, str(n_judges)).capitalize()} judges then scored the stories blind. "
               "Each story has a random code, and no judge knew which model wrote which story.\n\n"
               "## The brief\n\n" + "\n".join("> " + l if l else ">" for l in prompt["brief"].split("\n")) + "\n\n"
@@ -382,8 +392,8 @@ def main():
               "## Rebuilding\n\nRun `python3 scripts/build.py`, then `python3 scripts/check_links.py`. "
               "The build stops with an error if a judge's totals don't match its trait scores, or if a note is missing.\n")
     write(ROOT / "README.md", readme)
-    print(f"Built {len(codes)} stories, {sum(len(per[c]['who']) for c in codes)} judgments, "
-          f"{n_judges} judges. Excluded self-judgments: {excluded}.")
+    print(f"Built {len(active)} stories, {sum(len(per[c]['who']) for c in active)} judgments, "
+          f"{n_judges} judges. Excluded self-judgments: {excluded}. Pending: {pending}.")
 
 
 def csv_quote(s):
