@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > It at least names every brief element. At about 600 words, it includes a fabricated statistic and a sugary ending ("Thank you, thank you, thank you").
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/28-hemmingway-1-5.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

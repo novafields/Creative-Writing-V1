@@ -1,0 +1,46 @@
+# Opus 5.5 on Meta Wonder
+
+|  |  |
+|---|---|
+| Judge | Opus 5.5 |
+| Model | [Meta Wonder](../../Stories/13-meta-wonder.txt) |
+| Code | TE8T |
+| Total | 357 / 440 |
+
+## Trait scores
+
+Each trait is out of 20. For negative traits, 20 means the flaw is absent. See the [rubric](../../rubric.md).
+
+| # | Trait | Type | Score |
+|--:|---|---|--:|
+| 1 | Adherence to Instructions |  | 13 |
+| 2 | Believable Character Actions |  | 17 |
+| 3 | Nuanced Characters |  | 17 |
+| 4 | Consistent Voice/Tone of Writing |  | 17 |
+| 5 | Imagery and Descriptive Quality |  | 17 |
+| 6 | Elegant Prose |  | 16 |
+| 7 | Emotionally Engaging |  | 16 |
+| 8 | Emotionally Complex |  | 17 |
+| 9 | Coherent |  | 16 |
+| 10 | Meandering | Negative | 13 |
+| 11 | Weak Dialogue | Negative | 17 |
+| 12 | Tell-Don't-Show | Negative | 16 |
+| 13 | Unsurprising or Uncreative | Negative | 15 |
+| 14 | Amateurish | Negative | 17 |
+| 15 | Purple Prose | Negative | 17 |
+| 16 | Overwrought | Negative | 17 |
+| 17 | Incongruent Ending Positivity | Negative | 18 |
+| 18 | Unearned Transformations | Negative | 18 |
+| 19 | Well-earned Lightness or Darkness |  | 17 |
+| 20 | Sentences Flow Naturally |  | 15 |
+| 21 | Overall Reader Engagement |  | 15 |
+| 22 | Overall Impression |  | 16 |
+|  | **Total** |  | **357 / 440** |
+
+## Commentary
+
+> Textured dispatch banter and a real sacrifice of the landlord money. At about 3,200 words it badly overshoots the length.
+
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+
+[Back to the story](../../Stories/13-meta-wonder.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

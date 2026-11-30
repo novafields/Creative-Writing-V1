@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > "Is Dad coming?" lands hard, and the taxi meter's first tick is a smart closing image. Mid-route drift and explained motivation keep the night earthbound.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/14-gpt-5-6-sol.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

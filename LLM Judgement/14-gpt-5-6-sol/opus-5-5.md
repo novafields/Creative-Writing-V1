@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The final image of the taxi meter climbing is well judged. The middle is competent but generic.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/14-gpt-5-6-sol.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

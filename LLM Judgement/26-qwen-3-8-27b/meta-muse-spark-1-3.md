@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: it sustains a cold, stalled atmosphere at the garage and resists inventing a sister's rescue, letting the phone simply not ring. Biggest weakness: it breaks the brief's frame — over length, a shift running since 1:15 with Ana boarding at 5:47 rather than in the last three hours, implausible milk cartons kept in the bus, and no real risk to Dale's ride, since at the 10:47 close he still has nearly an hour for the 11:40 bus.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/26-qwen-3-8-27b.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

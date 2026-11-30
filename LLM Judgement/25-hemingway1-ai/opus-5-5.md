@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The incantatory rhythm has some ambition. The timeline is wrong (evening, not midnight), the tense shifts, and the geography is nonsense ("James Street. East of the hospital").
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/25-hemingway1-ai.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

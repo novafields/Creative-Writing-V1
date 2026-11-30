@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The opening atmosphere is serviceable and the required beats are nominally present. The twenty-dollar "favor" makes no sense, Dale's climactic decision is unmotivated, and at roughly 1,110 words it fails the length target outright.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/27-mistral-small-4.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

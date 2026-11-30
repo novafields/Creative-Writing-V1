@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: the shelter-cab wait, timed against the 12:32 employee bus rolling past, makes Dale's missed ride and $51.60 taxi genuinely costly. Biggest weakness: the loop-back route structure is confusing and implausible — Ana rides east, west, and east again — undermining coherence.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/14-gpt-5-6-sol.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

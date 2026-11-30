@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: it at least attempts the full arc — hospital boarding, garage arrival, a drive out and a shelter lead — in plain, readable sentences. Biggest weakness: at 717 words it is a summary, not a story — feelings and backstory are told outright, a non-sequitur statistic about "2,300 buses in North America" intrudes, and the ending ties everything up with hugs, a $5 bill, effusive thanks, and Dale catching his bus anyway, negating the required risk.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/28-hemmingway-1-5.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

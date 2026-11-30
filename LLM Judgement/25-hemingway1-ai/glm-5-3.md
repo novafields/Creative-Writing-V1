@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Hypnotic repetition gives the night an original chill. The ending's geography collapses (she says "That is it," then is told to walk east to find it), and the narration lurches between tenses.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/25-hemingway1-ai.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

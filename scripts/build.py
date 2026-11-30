@@ -38,7 +38,7 @@ JUDGES = [
     ("Meta Muse Spark 1.3", "muse_spark_1_3.csv", "muse_spark_1_3_notes.md", True),
     ("Opus 5.5", "opus_5_5.csv", "opus_5_5_notes.md", True),
     ("GLM 5.3", "glm_5_3.csv", "glm_5_3_notes.md", True),
-    ("Gemini Hydrogen", "gemini_hydrogen.csv", "gemini_hydrogen_notes.md", False),
+    ("Gemini Hydrogen", "gemini_hydrogen.csv", "gemini_hydrogen_notes.md", True),
 ]
 
 

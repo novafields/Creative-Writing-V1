@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The one-eyed dinosaur and the boy's regard for the "bus guy" have charm. The staging wobbles (milk cartons in a cabinet behind the driver's seat), the prose overreaches, and the span runs past the brief's three hours.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md)
 
 [Back to the story](../../Stories/26-qwen-3-8-27b.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)
