@@ -1,4 +1,4 @@
-You are a reader comparing two short stories written from the same brief, pasted below. You don't know who wrote either one. Do not guess authorship.
+You are a reader comparing two short stories written from the same prompt, pasted below for context. You don't know who wrote either one. Do not guess authorship.
 
 === ORIGINAL BRIEF ===
 Write a literary short story of 1,700–2,300 words.
@@ -15,11 +15,11 @@ Dialogue should sound natural. Don't explain the characters' feelings; let actio
 === END BRIEF ===
 
 TASK
-Read STORY A and STORY B in full. Then answer one question:
+Read STORY A and STORY B in full. Go with your gut first, then check it:
 
-Which story would you rather keep reading, and recommend to a friend who likes literary fiction?
+Which story would you rather keep reading, and recommend to a friend who loves short fiction?
 
-Ignore word count and missing brief details; those are scored elsewhere. Judge the reading experience: voice, surprise, tension, feeling, and whether the ending lands. Don't favour a story because it is quieter or because it is louder.
+Ignore word count, formatting and missing prompt details. Length is neutral: do not favour the longer or the shorter story for that reason. Judge the reading experience: voice, surprise, feeling, momentum and whether the ending lands. Don't favour a story because it is quieter, louder, or more polished.
 
 OUTPUT FORMAT
 Preference: A, B, or TIE (use TIE only if you truly can't choose)

@@ -1,30 +1,49 @@
 # Version 2 rubric (draft)
 
-The current leaderboard uses the [version 1 rubric](../rubric.md): 22 traits adapted from EQ-Bench, each out of 20. Version 2 is a draft for the next run. It doesn't change any current scores.
+The current leaderboard uses the [version 1 rubric](../rubric.md): 22 traits adapted from EQ-Bench. Version 2 is a draft for the next run. It doesn't change any current scores.
 
-## Why change it
+## The goal
 
-- **Creativity had little weight.** One trait out of 22 measured it ("Unsurprising or Uncreative"), and nine traits penalized flaws. Careful, restrained writing came out ahead of bold writing.
-- **Style was punished as a flaw.** "Purple Prose" and "Overwrought" cost points whenever a story took a stylistic risk, even when it worked.
-- **Length dominated one trait.** Overlong stories scored about 10/20 on "Adherence to Instructions", mostly for word count.
-- **The traits didn't measure separate things.** In version 1, each trait tracked the rest of the total at 0.67–0.97. "Emotionally Engaging" (0.96) and "Unsurprising or Uncreative" (0.93) moved almost in step with the judge's overall impression.
+Reward the stories a person would enjoy reading. No score can promise that, so version 2 has two parts: a design that removes the things that favoured careful, restrained writing in version 1, and a plan to check it against real readers.
+
+## What was wrong with version 1
+
+- **Creativity had one trait out of 22,** and nine traits penalized flaws. Careful writing came out ahead of bold writing.
+- **Adherence and word count were scored.** Overlong stories lost points for length, and missing brief details lost points whether or not a reader would notice.
+- **The traits moved together.** Each tracked the rest of the total at 0.67 to 0.97, so most of the score was one overall impression.
 
 ## What version 2 does
 
-1. **Two separate scores.** Part A is a ten-item brief checklist (Y, P or N) plus a length flag. Part B is craft only, out of 100. Missing a brief detail or running long no longer lowers the craft score.
-2. **Ten craft traits, out of 10 each.** Voice, Originality, Ambition, Tension and stakes, Character, Dialogue, Prose, Emotional impact, Ending, and Reader pull. Three of the ten reward creative risk.
-3. **Style-neutral wording.** Judges are told not to reward restraint for its own sake and not to punish a lush, funny or strange style that works.
-4. **One trait at a time.** Judges score all stories on Voice, then all on Originality, and so on. This weakens the halo effect, where one overall impression sets every score.
-5. **Errors listed, not subtracted.** Timeline slips, brief contradictions, repeated passages and text that breaks off are counted as major or minor and reported next to the score.
-6. **A head-to-head question.** The [pairwise prompt](pairwise_prompt.txt) asks which of two stories the judge would rather keep reading. These results can produce an Elo-style rating, because they come from real comparisons.
+1. **Scores the reading experience, not the checklist.** Word count, formatting and brief details aren't scored. The brief is there for context only.
+2. **Eight reader traits, out of 10.** Hook and momentum, Voice, Freshness, Human texture, Characters alive, Emotional pull, Aftertaste, and Would recommend. Reader Score is out of 80.
+3. **Length is neutral.** Judges are told a short story that grips beats a long one that drags, and not to reward length or brevity for itself. Anything that makes a story drag counts under Hook and momentum.
+4. **Competent is a 5.** The anchors say a well-made but forgettable story scores 5 or 6, so polish alone can't win.
+5. **Bold choices aren't punished.** A risk that half-works can beat a safe choice done well.
+6. **A Human texture trait.** It marks down stock phrases, neat symmetrical rhythm, every scene ending on a quiet image, and feelings summed up in a tidy line.
+7. **One trait at a time.** Judges score all stories on Voice, then all on Freshness, and so on, to weaken the halo effect.
+8. **A skim point.** Judges name where they'd first start skimming, which is a proxy for a reader losing interest.
+9. **A head-to-head prompt.** The [pairwise prompt](pairwise_prompt.txt) asks which of two stories the judge would rather keep reading. Those results can produce an Elo-style rating, since the comparisons really happen.
 
-## Files
+## What it can't do
 
-- [judge_prompt.txt](judge_prompt.txt): the full scoring prompt, with the brief
-- [pairwise_prompt.txt](pairwise_prompt.txt): the head-to-head prompt
+Judges are AI models, and they have known habits: favouring polish, favouring their own style, and favouring length. The prompt pushes against these, but it can't remove them.
+
+## Checking it against people
+
+1. **Pick 10 to 15 pairs** that the judges split on, or that span the leaderboard.
+2. **Post them blind** (Reddit or a form) with the single question: which would you rather keep reading?
+3. **Compare.** See which judges, and which prompt (scorecard or pairwise), agree most with the readers.
+4. **Weight by agreement.** Use the judges and the prompt that match readers best.
+
+A useful test is the two stories still pending, GPT-4o's and Grok 4.2's. If people really prefer older models, a good rubric should place them higher than version 1 did.
 
 ## Running it
 
-- **Shuffle the story order for each judge**, so no story always comes first or last.
-- **Ask for each pairwise comparison twice**, with A and B swapped, to cancel position bias. With 31 stories, all pairs is 465 comparisons per judge, so give each story about eight random opponents instead.
-- **Add a human vote if you can.** A blind Reddit poll on a few head-to-head pairs would show whether readers agree with the judges.
+- **Shuffle the story order** for each judge.
+- **Run each pair twice** with the order swapped, to cancel position bias.
+- **Give each story about eight opponents** instead of all 465 pairs.
+
+## Files
+
+- [judge_prompt.txt](judge_prompt.txt): the scorecard prompt, with the brief for context
+- [pairwise_prompt.txt](pairwise_prompt.txt): the head-to-head prompt
