@@ -6,7 +6,8 @@ Usage:  python3 scripts/build.py
 Before writing anything, the build checks that every judge included in JUDGES:
 - has one row per story, with the story codes matching the key exactly;
 - has totals equal to the sum of its 22 trait scores, with every score in 0-20;
-- has a note for every story.
+- has a note for every story;
+- the consensus file has one line per story.
 
 A judge's score for a story it wrote is skipped. Such pairs are found by
 matching the judge's name against the key, and listed in data/excluded.csv.
@@ -49,6 +50,10 @@ SAME_MODEL_AS = {"Luna 6 Thinking": "Luna 6"}
 
 # Stories added after the others were judged; each judge scored them on their own.
 LATE = {"OC3L"}
+
+# Consensus of the judges' notes: one strength sentence and one weakness
+# sentence per story, shown in its own table after the leaderboard.
+CONSENSUS_FILE = "consensus.md"
 
 
 class DataError(Exception):
@@ -178,6 +183,7 @@ def main():
     for name, csv_file, notes_file, use in JUDGES:
         if use:
             data[name] = {"scores": parse_scores(csv_file, codes), "notes": parse_notes(notes_file, codes)}
+    consensus = parse_notes(CONSENSUS_FILE, codes)
     excluded = [(j, c) for j in judges for c in codes if key[c] == SAME_MODEL_AS.get(j, j)]
     skip = set(excluded)
     n_judges = len(judges)
@@ -308,6 +314,9 @@ def main():
     lb_rows = [[rank[c], f"[{key[c]}]({STORY_DIR}/{stem[c]}.txt)"] + [fmt(x) for x in per[c]["trait_median"]]
                + [f"**{fmt(per[c]['median'])}**"] for c in order]
     leaderboard = md_table(lb_header, lb_rows, ["--:", "---"] + ["--:"] * (N_TRAITS + 1))
+    consensus_table = md_table(["Rank", "Model", "Consensus (strength \u00b7 weakness)"],
+                               [[rank[c], f"[{key[c]}]({STORY_DIR}/{stem[c]}.txt)", consensus[c]] for c in order],
+                               ["--:", "---", "---"])
 
     caveats = ["- **The judges are AI.** They followed the rubric, but they can't tell you whether a story moved a person. "
                "Treat the scores as one reference point.",
@@ -340,10 +349,15 @@ def main():
               "[EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html), each out of 20. "
               "A judge never scores its own story.\n"
               "- **Ranking:** each category below is the median of the judges' scores for that story. The total is "
-              f"the median of the judges' totals, out of {MAX_TOTAL}. Ties share a rank.\n\n"
+              f"the median of the judges' totals, out of {MAX_TOTAL}. Ties share a rank.\n"
+              "- **Consensus:** the table after the leaderboard summarizes the judges' notes per story: one sentence "
+              "on the biggest strength, one on the biggest weakness.\n\n"
               "## Leaderboard\n\nClick a model to read its story. Higher is better in every column, including the "
               "flaw categories from Meandering to Unearned Transformations.\n\n"
               + leaderboard + "\n\n"
+              "## Consensus\n\nOne sentence on each story's biggest strength and one on its biggest weakness, "
+              f"synthesized from the judges' notes ([source](source/round2/{CONSENSUS_FILE})).\n\n"
+              + consensus_table + "\n\n"
               "## Caveats\n\n" + "\n".join(caveats) + "\n\n"
               "## Materials\n\n"
               "- [The brief](brief.md) and [the rubric](rubric.md)\n"
@@ -352,7 +366,7 @@ def main():
               f"- [{JUDGE_DIR}/]({JUDGE_URL}/): one folder per story, with one file per judge\n"
               f"- [Average scores]({JUDGE_URL}/{AVERAGES_FILE}): averages by category and by judge\n"
               "- [data/](data/): scores, totals, notes and the list of excluded judgments\n"
-              "- [source/round2/](source/round2/): the raw judge output and the inputs, unchanged\n\n"
+              "- [source/round2/](source/round2/): the raw judge output, the inputs, and the consensus summary\n\n"
               "## Rebuilding\n\nRun `python3 scripts/build.py`, then `python3 scripts/check_links.py`. "
               "The build stops with an error if a judge's totals don't match its trait scores, or if a note is missing.\n")
     write(ROOT / "README.md", readme)
