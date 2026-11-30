@@ -6,7 +6,7 @@ Muse Spark 1.3     -       no self-judgment found (its contestants are TE8T Meta
 Opus 5.5           3PS6    Opus 5.5 (its own story)              - received, excluded
 GLM 5.3            V2QP    GLM 5.3 (its own story)               - received, excluded
 Fable 5.2          7GRG    Fable 5.2 (its own story)             - pending
-Qwen 4 Max         D4DR    Qwen 4 Max (its own story)            - pending
+Qwen 4 Max         D4DR    Qwen 4 Max (its own story)            - received, excluded
 #
 # Family questions, not removed (confirm whether these are the same model):
 # Opus 5.5 judged LD9O (Opus 5) and JKSZ (Opus 4.6 Max)

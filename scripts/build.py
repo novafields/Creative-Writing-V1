@@ -40,6 +40,7 @@ JUDGES = [
     ("GLM 5.3", "glm_5_3.csv", "glm_5_3_notes.md", True),
     ("Gemini Hydrogen", "gemini_hydrogen.csv", "gemini_hydrogen_notes.md", True),
     ("Luna 6 Thinking", "luna_6_thinking.csv", "luna_6_thinking_notes.md", True),
+    ("Qwen 4 Max", "qwen_4_max.csv", "qwen_4_max_notes.md", True),
 ]
 
 # Judges that are the same model as a contestant. That judge's score for the

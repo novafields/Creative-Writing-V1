@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The parallel-parking conversation connects Dale's hidden circumstances with Ana's situation without forcing the connection. The repeated phone-checking and some explanatory passages could be tightened.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/04-opus-5-5.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

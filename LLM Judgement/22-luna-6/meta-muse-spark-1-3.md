@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: the ending is properly unresolved — Dale calls after-hours support, misses the 12:18 connection, and carries Theo through the gate with nothing settled. Biggest weakness: at 3,300 words it is far over length and badly meandering, padding the route with a long dinosaur exchange ("Brontosaurus isn't a real dinosaur anymore") and repeated phone-vibration beats that add little pressure.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/22-luna-6.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

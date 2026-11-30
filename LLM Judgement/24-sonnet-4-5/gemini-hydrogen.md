@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The opening street atmosphere and transit details feel grounded, yet the piece suffers from a glaring timeline contradiction ("The clock on the dashboard said nine forty-two." despite starting with three hours left toward midnight) and heavy-handed emotional telling. Giving sixty of his last sixty-two dollars to a stranger feels abrupt, and he falsely claims to have driven the route for six years rather than eleven.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/24-sonnet-4-5.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

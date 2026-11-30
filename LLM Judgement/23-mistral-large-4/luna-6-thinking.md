@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The exact amount of money Dale gives Ana creates a concrete and effective personal sacrifice. It is slightly below the word target, and a few explanatory lines make the emotional meaning more explicit than necessary.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/23-mistral-large-4.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

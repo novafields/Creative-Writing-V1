@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Rich, tactile transit realism and observant details—like seeing the phone's inverted reflection ("tiny white letters read No SIM.")—create strong immersion. At over 3,600 words, however, the story badly overshoots the word-count ceiling, drags through repetitive loops, and uses American Fahrenheit temperatures in Hamilton.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/20-gemini-argon.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

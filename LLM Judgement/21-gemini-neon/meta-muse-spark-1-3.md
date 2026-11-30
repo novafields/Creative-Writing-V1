@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: rich sensory control of the refreeze and strong physical specifics — the tape below Ana's cheekbone, Theo's boot liners hidden with dinosaurs — and Dale's $120 tire money is a genuinely costly sacrifice. Biggest weakness: at 3,670 words it is nearly 60% over the maximum, and the bloat shows in repeated phone-checking, heater and exposition beats that meander long before the garage choice arrives.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/21-gemini-neon.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: warm, believable Dale–Theo exchanges and a concrete sacrifice — Dale gives $88 of his $112 car envelope for a motel room and cab, missing his connection. Biggest weakness: the climax unearnedly resolves Dale's central secret in one night, as he texts his daughter the truth and she instantly replies "Stay there," converting a long concealment into a tidy rescue.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/13-kimi-k3-1-pro.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

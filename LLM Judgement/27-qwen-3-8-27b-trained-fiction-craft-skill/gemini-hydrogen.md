@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The opening establishes a quietly moving, unsentimental voice around Dale's post-repossession routine ("It was just a shape, the way everything else had a shape.") and pairs it with crisp, natural radio dialogue. However, the story falls short of the 1,700-word floor, omits key brief details (Thursday, 19 February; eleven years on the job; Theo's name), and degenerates at the end into a verbatim ~115-word repetition loop that truncates mid-sentence before Dale's garage decision resolves.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/27-qwen-3-8-27b-trained-fiction-craft-skill.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

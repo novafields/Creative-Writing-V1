@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: dense, specific observation — the "No SIM" lock screen and safety-pinned duffel reveal Ana's situation without exposition, and the $50 is his daughter's Saturday money. Biggest weakness: at 3,638 words it is nearly 60% over the brief, and the surplus is explanatory backstory and procedural detail; Dale also conveniently knows St. Martha's coordinator by name.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/20-gemini-argon.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

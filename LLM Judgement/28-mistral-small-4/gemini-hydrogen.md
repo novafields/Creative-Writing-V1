@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Although it maintains a moody nocturnal tone, the draft misses nearly half the required brief details, runs far below the word-count floor, and leans heavily on melodramatic telling ("The twenty in his pocket burned."). Having Dale drive a city bus off-route to hunt blindly for an unknown sister's address is implausible.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/28-mistral-small-4.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

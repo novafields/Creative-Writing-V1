@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The premise has potential, and the twenty-dollar handoff briefly creates an intriguing mystery. The story is far below the requested length, and Dale's decision to turn the bus around has no convincing destination or plan.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/28-mistral-small-4.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

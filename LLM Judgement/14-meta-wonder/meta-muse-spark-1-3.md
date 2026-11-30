@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: the delay at the farebox and fuel island is a specific, costly sacrifice — he watches 12:19 pass while Ana's phone stays dark — and every voice is distinct. Biggest weakness: at 3,544 words it is far over brief and padded in the middle, despite the earned final walk on the refrozen service road.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/14-meta-wonder.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

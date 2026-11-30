@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: the most procedurally believable resolution — Carla's after-hours housing number, Ana's hesitant consent, the wait in the holding lane — paired with light, distinct banter such as Theo deciding his name is "short for dinosaur." Biggest weakness: the prose is plainer and less distinctive than the top stories, and the arriving grey van tidies Ana's immediate problem more completely than the ambiguous situation has earned.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/08-gpt-6-1-sol.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

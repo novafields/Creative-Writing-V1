@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: distinct voices (Woz and Ernie's rink argument, Carla's butter-tarts bulletin) and a specific sacrifice — his daughter's birthday-dinner $52 plus his own fare card, then the walk west. Biggest weakness: the help stacks slightly neatly (cab, cash, and card in one scene), softening the grit of "on Centennial" overheard by chance.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/03-glm-5-3.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

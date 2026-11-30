@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The repetitive narrative rhythm creates an identifiable voice, and the frozen streets provide effective atmosphere. The decision to leave Ana with an uncertain walk to her destination is difficult to believe, while the writing relies too heavily on repeated phrasing.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md)
 
 [Back to the story](../../Stories/25-hemingway1-ai.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)
