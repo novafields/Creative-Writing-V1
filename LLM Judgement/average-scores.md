@@ -1,6 +1,6 @@
 # Average scores
 
-Each judge scored every story it did not write, on 22 traits, each out of 20. A total is out of 440. Averages here are means over the 6 judges who scored each story. Ranks in the [leaderboard](../README.md) use the median, not the mean.
+Each judge scored every story it did not write, on 22 traits, each out of 20. A total is out of 440. Averages here are means over the 6 judges who scored each story. Ranks in the [leaderboard](../README.md) use the median, not the mean; the mean only orders ties.
 
 ## Overall
 
