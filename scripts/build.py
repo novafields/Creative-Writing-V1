@@ -287,6 +287,13 @@ def main():
             "every column, including the flaw categories from Meandering to Unearned Transformations.\n\n"
           + md_table(["Rank", "Model"] + [t["name"] for t in traits] + [f"Average total (/{MAX_TOTAL})"],
                      cat_rows, ["--:", "---"] + ["--:"] * (N_TRAITS + 1))
+          + "\n\n## Consensus\n\n"
+          "One sentence on each story's biggest strength and one on its biggest weakness, synthesized from the "
+          f"judges' notes ([source](../source/round2/{CONSENSUS_FILE})). The same table appears in the "
+          "[leaderboard](../README.md#consensus).\n\n"
+          + md_table(["Rank", "Model", "Consensus (strength \u00b7 weakness)"],
+                     [[rank[c], f"[{key[c]}](../{STORY_DIR}/{stem[c]}.txt)", consensus[c]] for c in order],
+                     ["--:", "---", "---"])
           + "\n\n[Back to the leaderboard](../README.md)\n")
 
     write(ROOT / "data" / "scores.csv",
