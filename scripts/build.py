@@ -310,10 +310,10 @@ def main():
     commentary = {j: {key[c]: data[j]["notes"][c] for c in codes if j in per[c]["who"]} for j in judges}
     write(ROOT / "data" / "commentary.json", json.dumps(commentary, ensure_ascii=False, indent=2) + "\n")
 
-    lb_header = ["Rank", "Model"] + [t["name"] for t in traits] + ["Median total (/440)"]
-    lb_rows = [[rank[c], f"[{key[c]}]({STORY_DIR}/{stem[c]}.txt)"] + [fmt(x) for x in per[c]["trait_median"]]
-               + [f"**{fmt(per[c]['median'])}**"] for c in order]
-    leaderboard = md_table(lb_header, lb_rows, ["--:", "---"] + ["--:"] * (N_TRAITS + 1))
+    lb_header = ["Rank", "Model", "Median total (/440)"] + [t["name"] for t in traits]
+    lb_rows = [[rank[c], f"[{key[c]}]({STORY_DIR}/{stem[c]}.txt)", f"**{fmt(per[c]['median'])}**"]
+               + [fmt(x) for x in per[c]["trait_median"]] for c in order]
+    leaderboard = md_table(lb_header, lb_rows, ["--:", "---", "--:"] + ["--:"] * N_TRAITS)
     consensus_table = md_table(["Rank", "Model", "Consensus (strength \u00b7 weakness)"],
                                [[rank[c], f"[{key[c]}]({STORY_DIR}/{stem[c]}.txt)", consensus[c]] for c in order],
                                ["--:", "---", "---"])
