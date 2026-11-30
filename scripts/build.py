@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the repo pages and data from source/round2/.
+"""Build the version 1 pages and data from source/round2/ into version-1/.
 
 Usage:  python3 scripts/build.py
 
@@ -26,6 +26,7 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "source" / "round2"
+OUT = ROOT / "version-1"
 STORY_DIR = "Stories"
 JUDGE_DIR = "LLM Judgement"
 JUDGE_URL = quote(JUDGE_DIR)
@@ -221,36 +222,33 @@ def main():
     stem = {c: f"{rank[c]:02d}-{slugify(key[c])}" for c in active}
 
     # ---- clear old outputs, then write
-    for d in (ROOT / STORY_DIR, ROOT / JUDGE_DIR, ROOT / "data"):
+    for d in (OUT / STORY_DIR, OUT / JUDGE_DIR, OUT / "data"):
         shutil.rmtree(d, ignore_errors=True)
 
-    write(ROOT / "brief.md",
+    write(OUT / "brief.md",
           "# The brief\n\nEvery model got this brief, word for word, in a single prompt. It is copied "
           "from the [judge prompt](judge_prompt.md).\n\n" + prompt["brief"]
           + "\n\n[Back to the leaderboard](README.md)\n")
 
     trait_rows = [[t["n"], t["name"], "Negative (20 = flaw absent)" if t["negative"] else "Positive"] for t in traits]
-    write(ROOT / "rubric.md",
+    write(OUT / "rubric.md",
           "# The rubric\n\nThe traits are adapted from the rubric used in "
           "[EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html). "
-          "The text below is copied from the [round-two judge prompt](source/round2/judge_prompt.txt):\n\n"
+          "The text below is copied from the [round-two judge prompt](../source/round2/judge_prompt.txt):\n\n"
           + prompt["scale"] + "\n\n" + prompt["neg_note"].replace("*", "\\*", 1) + "\n\n"
           + "\n".join(f"{t['n']}. {t['raw'].replace('*', chr(92) + '*')}" for t in traits)
           + "\n\n## At a glance\n\nTraits 10 to 18 are negative traits: a high score means the flaw is absent.\n\n"
           + md_table(["#", "Trait", "Type"], trait_rows, ["--:", "---", "---"])
           + "\n\n[Back to the leaderboard](README.md)\n")
 
-    v2_prompt = read(ROOT / "v2" / "judge_prompt.txt")
-    write(ROOT / "judge_prompt.md",
+    write(OUT / "judge_prompt.md",
           "# Judge prompt\n\n"
-          "The next run uses the version 2 reader-ranking prompt, shown below, with the stories attached. "
-          "The source file is [v2/judge_prompt.txt](v2/judge_prompt.txt).\n\n"
-          "The judgments on this leaderboard used the version 1 prompt, [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt), "
-          "which has the 22-trait rubric. Its story count changed as stories were added; its traits did not.\n\n"
-          "````text\n" + v2_prompt.rstrip("\n") + "\n````\n\n[Back to the leaderboard](README.md)\n")
+          "The prompt the judges received for this leaderboard, with the stories attached. "
+          "The source file is [source/round2/judge_prompt.txt](../source/round2/judge_prompt.txt).\n\n"
+          "````text\n" + prompt["text"].rstrip("\n") + "\n````\n\n[Back to the leaderboard](README.md)\n")
 
     for c in order:
-        write(ROOT / STORY_DIR / f"{stem[c]}.txt", stories[c]["full"] + "\n")
+        write(OUT / STORY_DIR / f"{stem[c]}.txt", stories[c]["full"] + "\n")
 
     for c in order:
         for j in per[c]["who"]:
@@ -272,7 +270,7 @@ def main():
                     + (f"Other judges on this story: {others}\n\n" if others else "")
                     + f"[Back to the story](../../{STORY_DIR}/{stem[c]}.txt) · "
                       f"[Average scores](../{AVERAGES_FILE}) · [Leaderboard](../../README.md)\n")
-            write(ROOT / JUDGE_DIR / stem[c] / f"{slugify(j)}.md", page)
+            write(OUT / JUDGE_DIR / stem[c] / f"{slugify(j)}.md", page)
 
     overall = []
     for c in order:
@@ -286,7 +284,7 @@ def main():
     by_judge = []
     for c in order:
         by_judge.append([rank[c], f"[{key[c]}](../{STORY_DIR}/{stem[c]}.txt)"])
-    write(ROOT / JUDGE_DIR / AVERAGES_FILE,
+    write(OUT / JUDGE_DIR / AVERAGES_FILE,
           "# Average scores\n\n"
           f"Each judge scored every story it did not write, on 22 traits, each out of 20. A total is out of {MAX_TOTAL}. "
           f"Averages here are means over the {n_judges} judges who scored each story. "
@@ -302,14 +300,14 @@ def main():
                      cat_rows, ["--:", "---"] + ["--:"] * (N_TRAITS + 1))
           + "\n\n## Consensus\n\n"
           "One sentence on each story's biggest strength and one on its biggest weakness, synthesized from the "
-          f"judges' notes ([source](../source/round2/{CONSENSUS_FILE})). The same table appears in the "
+          f"judges' notes ([source](../../source/round2/{CONSENSUS_FILE})). The same table appears in the "
           "[leaderboard](../README.md#consensus).\n\n"
           + md_table(["Rank", "Model", "Consensus (strength \u00b7 weakness)"],
                      [[rank[c], f"[{key[c]}](../{STORY_DIR}/{stem[c]}.txt)", consensus[c]] for c in order],
                      ["--:", "---", "---"])
           + "\n\n[Back to the leaderboard](../README.md)\n")
 
-    write(ROOT / "data" / "scores.csv",
+    write(OUT / "data" / "scores.csv",
           "judge,model,code,trait_number,trait_name,score\n"
           + "".join(f"{csv_quote(j)},{csv_quote(key[c])},{c},{t['n']},{csv_quote(t['name'])},"
                     f"{data[j]['scores'][c]['traits'][t['n'] - 1]}\n"
@@ -319,16 +317,16 @@ def main():
         rows.append([rank[c], key[c], c, stories[c]["words"]]
                     + [per[c]["totals"].get(j, "") for j in judges]
                     + [fmt(per[c]["median"]), f"{float(per[c]['mean']):.1f}", per[c]["spread"]])
-    write(ROOT / "data" / "totals.csv",
+    write(OUT / "data" / "totals.csv",
           "\n".join(",".join(csv_quote(str(x)) for x in r)
                     for r in [["rank", "model", "code", "words"] + judges + ["median", "mean", "spread"]] + rows) + "\n")
-    write(ROOT / "data" / "excluded.csv",
+    write(OUT / "data" / "excluded.csv",
           "judge,code,model,reason\n"
           + "".join(f"{csv_quote(j)},{c},{csv_quote(key[c])},"
                     f"{'same model as the writer' if j in SAME_MODEL_AS else 'judge wrote this story'}\n"
                     for j, c in excluded))
     commentary = {j: {key[c]: data[j]["notes"][c] for c in active if j in per[c]["who"]} for j in judges}
-    write(ROOT / "data" / "commentary.json", json.dumps(commentary, ensure_ascii=False, indent=2) + "\n")
+    write(OUT / "data" / "commentary.json", json.dumps(commentary, ensure_ascii=False, indent=2) + "\n")
 
     lb_header = ["Rank", "Model", "Median total (/440)"] + [t["name"] for t in traits]
     lb_rows = [[rank[c], f"[{key[c]}]({STORY_DIR}/{stem[c]}.txt)", f"**{fmt(per[c]['median'])}**"]
@@ -382,20 +380,21 @@ def main():
               "flaw categories from Meandering to Unearned Transformations.\n\n"
               + leaderboard + "\n\n"
               "## Consensus\n\nOne sentence on each story's biggest strength and one on its biggest weakness, "
-              f"synthesized from the judges' notes ([source](source/round2/{CONSENSUS_FILE})).\n\n"
+              f"synthesized from the judges' notes ([source](../source/round2/{CONSENSUS_FILE})).\n\n"
               + consensus_table + "\n\n"
               "## Caveats\n\n" + "\n".join(caveats) + "\n\n"
               "## Materials\n\n"
               "- [The brief](brief.md) and [the rubric](rubric.md)\n"
-              "- [The judge prompt](judge_prompt.md)\n" "- [Version 2: reader ranking](v2/README.md): a second ranking, with a different prompt and method\n"
+              "- [The judge prompt](judge_prompt.md)\n" "- [Version 2: reader ranking](../v2/README.md): a second ranking, with a different prompt and method\n"
               f"- [Stories/]({STORY_DIR}/): each story as a plain text file\n"
               f"- [{JUDGE_DIR}/]({JUDGE_URL}/): one folder per story, with one file per judge\n"
               f"- [Average scores]({JUDGE_URL}/{AVERAGES_FILE}): averages by category and by judge\n"
               "- [data/](data/): scores, totals, notes and the list of excluded judgments\n"
-              "- [source/round2/](source/round2/): the raw judge output, the inputs, and the consensus summary\n\n"
+              "- [source/round2/](../source/round2/): the raw judge output, the inputs, and the consensus summary\n\n"
               "## Rebuilding\n\nRun `python3 scripts/build.py`, then `python3 scripts/check_links.py`. "
               "The build stops with an error if a judge's totals don't match its trait scores, or if a note is missing.\n")
-    write(ROOT / "README.md", readme)
+    readme = readme.replace("\n\n", "\n\n> Version 1, kept for reference. The current ranking is [version 2](../README.md).\n\n", 1)
+    write(OUT / "README.md", readme)
     print(f"Built {len(active)} stories, {sum(len(per[c]['who']) for c in active)} judgments, "
           f"{n_judges} judges. Excluded self-judgments: {excluded}. Pending: {pending}.")
 
