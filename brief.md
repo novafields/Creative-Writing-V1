@@ -1,6 +1,6 @@
 # The brief
 
-Every model got this brief, word for word, in a single prompt. It is copied exactly from the [judge prompt](judge_prompt.md).
+Every model got this brief, word for word, in a single prompt. It is copied from the [judge prompt](judge_prompt.md).
 
 Write a literary short story of 1,700–2,300 words.
 

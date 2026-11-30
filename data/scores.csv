@@ -1,0 +1,1805 @@
+judge,model,code,trait_number,trait_name,score
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,1,Adherence to Instructions,17
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,2,Believable Character Actions,17
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,3,Nuanced Characters,16
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,4,Consistent Voice/Tone of Writing,18
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,5,Imagery and Descriptive Quality,16
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,6,Elegant Prose,17
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,7,Emotionally Engaging,15
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,8,Emotionally Complex,15
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,9,Coherent,16
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,10,Meandering,16
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,11,Weak Dialogue,18
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,12,Tell-Don't-Show,17
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,13,Unsurprising or Uncreative,15
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,14,Amateurish,17
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,15,Purple Prose,18
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,16,Overwrought,18
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,17,Incongruent Ending Positivity,18
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,18,Unearned Transformations,18
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,19,Well-earned Lightness or Darkness,15
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,20,Sentences Flow Naturally,17
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,21,Overall Reader Engagement,15
+Meta Muse Spark 1.3,GPT-6 Astra,3C0G,22,Overall Impression,15
+Opus 5.5,GPT-6 Astra,3C0G,1,Adherence to Instructions,18
+Opus 5.5,GPT-6 Astra,3C0G,2,Believable Character Actions,17
+Opus 5.5,GPT-6 Astra,3C0G,3,Nuanced Characters,16
+Opus 5.5,GPT-6 Astra,3C0G,4,Consistent Voice/Tone of Writing,17
+Opus 5.5,GPT-6 Astra,3C0G,5,Imagery and Descriptive Quality,15
+Opus 5.5,GPT-6 Astra,3C0G,6,Elegant Prose,16
+Opus 5.5,GPT-6 Astra,3C0G,7,Emotionally Engaging,15
+Opus 5.5,GPT-6 Astra,3C0G,8,Emotionally Complex,16
+Opus 5.5,GPT-6 Astra,3C0G,9,Coherent,16
+Opus 5.5,GPT-6 Astra,3C0G,10,Meandering,16
+Opus 5.5,GPT-6 Astra,3C0G,11,Weak Dialogue,17
+Opus 5.5,GPT-6 Astra,3C0G,12,Tell-Don't-Show,18
+Opus 5.5,GPT-6 Astra,3C0G,13,Unsurprising or Uncreative,15
+Opus 5.5,GPT-6 Astra,3C0G,14,Amateurish,17
+Opus 5.5,GPT-6 Astra,3C0G,15,Purple Prose,19
+Opus 5.5,GPT-6 Astra,3C0G,16,Overwrought,19
+Opus 5.5,GPT-6 Astra,3C0G,17,Incongruent Ending Positivity,18
+Opus 5.5,GPT-6 Astra,3C0G,18,Unearned Transformations,18
+Opus 5.5,GPT-6 Astra,3C0G,19,Well-earned Lightness or Darkness,16
+Opus 5.5,GPT-6 Astra,3C0G,20,Sentences Flow Naturally,15
+Opus 5.5,GPT-6 Astra,3C0G,21,Overall Reader Engagement,15
+Opus 5.5,GPT-6 Astra,3C0G,22,Overall Impression,16
+GLM 5.3,GPT-6 Astra,3C0G,1,Adherence to Instructions,18
+GLM 5.3,GPT-6 Astra,3C0G,2,Believable Character Actions,18
+GLM 5.3,GPT-6 Astra,3C0G,3,Nuanced Characters,16
+GLM 5.3,GPT-6 Astra,3C0G,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,GPT-6 Astra,3C0G,5,Imagery and Descriptive Quality,16
+GLM 5.3,GPT-6 Astra,3C0G,6,Elegant Prose,17
+GLM 5.3,GPT-6 Astra,3C0G,7,Emotionally Engaging,16
+GLM 5.3,GPT-6 Astra,3C0G,8,Emotionally Complex,16
+GLM 5.3,GPT-6 Astra,3C0G,9,Coherent,17
+GLM 5.3,GPT-6 Astra,3C0G,10,Meandering,16
+GLM 5.3,GPT-6 Astra,3C0G,11,Weak Dialogue,18
+GLM 5.3,GPT-6 Astra,3C0G,12,Tell-Don't-Show,16
+GLM 5.3,GPT-6 Astra,3C0G,13,Unsurprising or Uncreative,14
+GLM 5.3,GPT-6 Astra,3C0G,14,Amateurish,17
+GLM 5.3,GPT-6 Astra,3C0G,15,Purple Prose,18
+GLM 5.3,GPT-6 Astra,3C0G,16,Overwrought,17
+GLM 5.3,GPT-6 Astra,3C0G,17,Incongruent Ending Positivity,18
+GLM 5.3,GPT-6 Astra,3C0G,18,Unearned Transformations,18
+GLM 5.3,GPT-6 Astra,3C0G,19,Well-earned Lightness or Darkness,17
+GLM 5.3,GPT-6 Astra,3C0G,20,Sentences Flow Naturally,18
+GLM 5.3,GPT-6 Astra,3C0G,21,Overall Reader Engagement,16
+GLM 5.3,GPT-6 Astra,3C0G,22,Overall Impression,17
+Meta Muse Spark 1.3,Gemini Neon,3CKN,1,Adherence to Instructions,4
+Meta Muse Spark 1.3,Gemini Neon,3CKN,2,Believable Character Actions,16
+Meta Muse Spark 1.3,Gemini Neon,3CKN,3,Nuanced Characters,16
+Meta Muse Spark 1.3,Gemini Neon,3CKN,4,Consistent Voice/Tone of Writing,16
+Meta Muse Spark 1.3,Gemini Neon,3CKN,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,Gemini Neon,3CKN,6,Elegant Prose,16
+Meta Muse Spark 1.3,Gemini Neon,3CKN,7,Emotionally Engaging,16
+Meta Muse Spark 1.3,Gemini Neon,3CKN,8,Emotionally Complex,15
+Meta Muse Spark 1.3,Gemini Neon,3CKN,9,Coherent,15
+Meta Muse Spark 1.3,Gemini Neon,3CKN,10,Meandering,9
+Meta Muse Spark 1.3,Gemini Neon,3CKN,11,Weak Dialogue,16
+Meta Muse Spark 1.3,Gemini Neon,3CKN,12,Tell-Don't-Show,14
+Meta Muse Spark 1.3,Gemini Neon,3CKN,13,Unsurprising or Uncreative,14
+Meta Muse Spark 1.3,Gemini Neon,3CKN,14,Amateurish,15
+Meta Muse Spark 1.3,Gemini Neon,3CKN,15,Purple Prose,14
+Meta Muse Spark 1.3,Gemini Neon,3CKN,16,Overwrought,14
+Meta Muse Spark 1.3,Gemini Neon,3CKN,17,Incongruent Ending Positivity,18
+Meta Muse Spark 1.3,Gemini Neon,3CKN,18,Unearned Transformations,16
+Meta Muse Spark 1.3,Gemini Neon,3CKN,19,Well-earned Lightness or Darkness,16
+Meta Muse Spark 1.3,Gemini Neon,3CKN,20,Sentences Flow Naturally,16
+Meta Muse Spark 1.3,Gemini Neon,3CKN,21,Overall Reader Engagement,15
+Meta Muse Spark 1.3,Gemini Neon,3CKN,22,Overall Impression,14
+Opus 5.5,Gemini Neon,3CKN,1,Adherence to Instructions,12
+Opus 5.5,Gemini Neon,3CKN,2,Believable Character Actions,15
+Opus 5.5,Gemini Neon,3CKN,3,Nuanced Characters,16
+Opus 5.5,Gemini Neon,3CKN,4,Consistent Voice/Tone of Writing,16
+Opus 5.5,Gemini Neon,3CKN,5,Imagery and Descriptive Quality,17
+Opus 5.5,Gemini Neon,3CKN,6,Elegant Prose,15
+Opus 5.5,Gemini Neon,3CKN,7,Emotionally Engaging,16
+Opus 5.5,Gemini Neon,3CKN,8,Emotionally Complex,15
+Opus 5.5,Gemini Neon,3CKN,9,Coherent,16
+Opus 5.5,Gemini Neon,3CKN,10,Meandering,13
+Opus 5.5,Gemini Neon,3CKN,11,Weak Dialogue,16
+Opus 5.5,Gemini Neon,3CKN,12,Tell-Don't-Show,15
+Opus 5.5,Gemini Neon,3CKN,13,Unsurprising or Uncreative,14
+Opus 5.5,Gemini Neon,3CKN,14,Amateurish,15
+Opus 5.5,Gemini Neon,3CKN,15,Purple Prose,14
+Opus 5.5,Gemini Neon,3CKN,16,Overwrought,14
+Opus 5.5,Gemini Neon,3CKN,17,Incongruent Ending Positivity,16
+Opus 5.5,Gemini Neon,3CKN,18,Unearned Transformations,17
+Opus 5.5,Gemini Neon,3CKN,19,Well-earned Lightness or Darkness,16
+Opus 5.5,Gemini Neon,3CKN,20,Sentences Flow Naturally,15
+Opus 5.5,Gemini Neon,3CKN,21,Overall Reader Engagement,16
+Opus 5.5,Gemini Neon,3CKN,22,Overall Impression,15
+GLM 5.3,Gemini Neon,3CKN,1,Adherence to Instructions,13
+GLM 5.3,Gemini Neon,3CKN,2,Believable Character Actions,18
+GLM 5.3,Gemini Neon,3CKN,3,Nuanced Characters,17
+GLM 5.3,Gemini Neon,3CKN,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Gemini Neon,3CKN,5,Imagery and Descriptive Quality,17
+GLM 5.3,Gemini Neon,3CKN,6,Elegant Prose,16
+GLM 5.3,Gemini Neon,3CKN,7,Emotionally Engaging,16
+GLM 5.3,Gemini Neon,3CKN,8,Emotionally Complex,16
+GLM 5.3,Gemini Neon,3CKN,9,Coherent,17
+GLM 5.3,Gemini Neon,3CKN,10,Meandering,13
+GLM 5.3,Gemini Neon,3CKN,11,Weak Dialogue,17
+GLM 5.3,Gemini Neon,3CKN,12,Tell-Don't-Show,16
+GLM 5.3,Gemini Neon,3CKN,13,Unsurprising or Uncreative,15
+GLM 5.3,Gemini Neon,3CKN,14,Amateurish,17
+GLM 5.3,Gemini Neon,3CKN,15,Purple Prose,18
+GLM 5.3,Gemini Neon,3CKN,16,Overwrought,15
+GLM 5.3,Gemini Neon,3CKN,17,Incongruent Ending Positivity,18
+GLM 5.3,Gemini Neon,3CKN,18,Unearned Transformations,18
+GLM 5.3,Gemini Neon,3CKN,19,Well-earned Lightness or Darkness,17
+GLM 5.3,Gemini Neon,3CKN,20,Sentences Flow Naturally,16
+GLM 5.3,Gemini Neon,3CKN,21,Overall Reader Engagement,16
+GLM 5.3,Gemini Neon,3CKN,22,Overall Impression,17
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,1,Adherence to Instructions,5
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,2,Believable Character Actions,8
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,3,Nuanced Characters,7
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,4,Consistent Voice/Tone of Writing,8
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,5,Imagery and Descriptive Quality,7
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,6,Elegant Prose,6
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,7,Emotionally Engaging,8
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,8,Emotionally Complex,6
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,9,Coherent,7
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,10,Meandering,9
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,11,Weak Dialogue,7
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,12,Tell-Don't-Show,5
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,13,Unsurprising or Uncreative,8
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,14,Amateurish,6
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,15,Purple Prose,13
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,16,Overwrought,10
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,17,Incongruent Ending Positivity,6
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,18,Unearned Transformations,7
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,19,Well-earned Lightness or Darkness,7
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,20,Sentences Flow Naturally,8
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,21,Overall Reader Engagement,7
+Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,22,Overall Impression,6
+Opus 5.5,Hemmingway 1.5,3HGA,1,Adherence to Instructions,2
+Opus 5.5,Hemmingway 1.5,3HGA,2,Believable Character Actions,3
+Opus 5.5,Hemmingway 1.5,3HGA,3,Nuanced Characters,3
+Opus 5.5,Hemmingway 1.5,3HGA,4,Consistent Voice/Tone of Writing,4
+Opus 5.5,Hemmingway 1.5,3HGA,5,Imagery and Descriptive Quality,2
+Opus 5.5,Hemmingway 1.5,3HGA,6,Elegant Prose,3
+Opus 5.5,Hemmingway 1.5,3HGA,7,Emotionally Engaging,3
+Opus 5.5,Hemmingway 1.5,3HGA,8,Emotionally Complex,3
+Opus 5.5,Hemmingway 1.5,3HGA,9,Coherent,4
+Opus 5.5,Hemmingway 1.5,3HGA,10,Meandering,10
+Opus 5.5,Hemmingway 1.5,3HGA,11,Weak Dialogue,4
+Opus 5.5,Hemmingway 1.5,3HGA,12,Tell-Don't-Show,2
+Opus 5.5,Hemmingway 1.5,3HGA,13,Unsurprising or Uncreative,4
+Opus 5.5,Hemmingway 1.5,3HGA,14,Amateurish,2
+Opus 5.5,Hemmingway 1.5,3HGA,15,Purple Prose,14
+Opus 5.5,Hemmingway 1.5,3HGA,16,Overwrought,8
+Opus 5.5,Hemmingway 1.5,3HGA,17,Incongruent Ending Positivity,4
+Opus 5.5,Hemmingway 1.5,3HGA,18,Unearned Transformations,3
+Opus 5.5,Hemmingway 1.5,3HGA,19,Well-earned Lightness or Darkness,3
+Opus 5.5,Hemmingway 1.5,3HGA,20,Sentences Flow Naturally,5
+Opus 5.5,Hemmingway 1.5,3HGA,21,Overall Reader Engagement,3
+Opus 5.5,Hemmingway 1.5,3HGA,22,Overall Impression,2
+GLM 5.3,Hemmingway 1.5,3HGA,1,Adherence to Instructions,4
+GLM 5.3,Hemmingway 1.5,3HGA,2,Believable Character Actions,5
+GLM 5.3,Hemmingway 1.5,3HGA,3,Nuanced Characters,5
+GLM 5.3,Hemmingway 1.5,3HGA,4,Consistent Voice/Tone of Writing,10
+GLM 5.3,Hemmingway 1.5,3HGA,5,Imagery and Descriptive Quality,6
+GLM 5.3,Hemmingway 1.5,3HGA,6,Elegant Prose,7
+GLM 5.3,Hemmingway 1.5,3HGA,7,Emotionally Engaging,5
+GLM 5.3,Hemmingway 1.5,3HGA,8,Emotionally Complex,5
+GLM 5.3,Hemmingway 1.5,3HGA,9,Coherent,5
+GLM 5.3,Hemmingway 1.5,3HGA,10,Meandering,10
+GLM 5.3,Hemmingway 1.5,3HGA,11,Weak Dialogue,7
+GLM 5.3,Hemmingway 1.5,3HGA,12,Tell-Don't-Show,4
+GLM 5.3,Hemmingway 1.5,3HGA,13,Unsurprising or Uncreative,6
+GLM 5.3,Hemmingway 1.5,3HGA,14,Amateurish,5
+GLM 5.3,Hemmingway 1.5,3HGA,15,Purple Prose,15
+GLM 5.3,Hemmingway 1.5,3HGA,16,Overwrought,10
+GLM 5.3,Hemmingway 1.5,3HGA,17,Incongruent Ending Positivity,5
+GLM 5.3,Hemmingway 1.5,3HGA,18,Unearned Transformations,4
+GLM 5.3,Hemmingway 1.5,3HGA,19,Well-earned Lightness or Darkness,5
+GLM 5.3,Hemmingway 1.5,3HGA,20,Sentences Flow Naturally,10
+GLM 5.3,Hemmingway 1.5,3HGA,21,Overall Reader Engagement,5
+GLM 5.3,Hemmingway 1.5,3HGA,22,Overall Impression,5
+Meta Muse Spark 1.3,Opus 5.5,3PS6,1,Adherence to Instructions,17
+Meta Muse Spark 1.3,Opus 5.5,3PS6,2,Believable Character Actions,19
+Meta Muse Spark 1.3,Opus 5.5,3PS6,3,Nuanced Characters,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,4,Consistent Voice/Tone of Writing,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,6,Elegant Prose,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,7,Emotionally Engaging,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,8,Emotionally Complex,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,9,Coherent,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,10,Meandering,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,11,Weak Dialogue,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,12,Tell-Don't-Show,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,13,Unsurprising or Uncreative,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,14,Amateurish,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,15,Purple Prose,19
+Meta Muse Spark 1.3,Opus 5.5,3PS6,16,Overwrought,19
+Meta Muse Spark 1.3,Opus 5.5,3PS6,17,Incongruent Ending Positivity,19
+Meta Muse Spark 1.3,Opus 5.5,3PS6,18,Unearned Transformations,19
+Meta Muse Spark 1.3,Opus 5.5,3PS6,19,Well-earned Lightness or Darkness,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,20,Sentences Flow Naturally,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,21,Overall Reader Engagement,18
+Meta Muse Spark 1.3,Opus 5.5,3PS6,22,Overall Impression,18
+GLM 5.3,Opus 5.5,3PS6,1,Adherence to Instructions,18
+GLM 5.3,Opus 5.5,3PS6,2,Believable Character Actions,18
+GLM 5.3,Opus 5.5,3PS6,3,Nuanced Characters,18
+GLM 5.3,Opus 5.5,3PS6,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Opus 5.5,3PS6,5,Imagery and Descriptive Quality,17
+GLM 5.3,Opus 5.5,3PS6,6,Elegant Prose,17
+GLM 5.3,Opus 5.5,3PS6,7,Emotionally Engaging,17
+GLM 5.3,Opus 5.5,3PS6,8,Emotionally Complex,17
+GLM 5.3,Opus 5.5,3PS6,9,Coherent,18
+GLM 5.3,Opus 5.5,3PS6,10,Meandering,17
+GLM 5.3,Opus 5.5,3PS6,11,Weak Dialogue,18
+GLM 5.3,Opus 5.5,3PS6,12,Tell-Don't-Show,18
+GLM 5.3,Opus 5.5,3PS6,13,Unsurprising or Uncreative,16
+GLM 5.3,Opus 5.5,3PS6,14,Amateurish,18
+GLM 5.3,Opus 5.5,3PS6,15,Purple Prose,19
+GLM 5.3,Opus 5.5,3PS6,16,Overwrought,18
+GLM 5.3,Opus 5.5,3PS6,17,Incongruent Ending Positivity,18
+GLM 5.3,Opus 5.5,3PS6,18,Unearned Transformations,19
+GLM 5.3,Opus 5.5,3PS6,19,Well-earned Lightness or Darkness,18
+GLM 5.3,Opus 5.5,3PS6,20,Sentences Flow Naturally,18
+GLM 5.3,Opus 5.5,3PS6,21,Overall Reader Engagement,17
+GLM 5.3,Opus 5.5,3PS6,22,Overall Impression,18
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,1,Adherence to Instructions,18
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,2,Believable Character Actions,18
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,3,Nuanced Characters,17
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,4,Consistent Voice/Tone of Writing,17
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,5,Imagery and Descriptive Quality,16
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,6,Elegant Prose,16
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,7,Emotionally Engaging,16
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,8,Emotionally Complex,16
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,9,Coherent,17
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,10,Meandering,17
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,11,Weak Dialogue,18
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,12,Tell-Don't-Show,16
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,13,Unsurprising or Uncreative,16
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,14,Amateurish,17
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,15,Purple Prose,18
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,16,Overwrought,18
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,17,Incongruent Ending Positivity,17
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,18,Unearned Transformations,18
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,19,Well-earned Lightness or Darkness,16
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,20,Sentences Flow Naturally,17
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,21,Overall Reader Engagement,17
+Meta Muse Spark 1.3,GPT 6.1 Sol,5864,22,Overall Impression,16
+Opus 5.5,GPT 6.1 Sol,5864,1,Adherence to Instructions,18
+Opus 5.5,GPT 6.1 Sol,5864,2,Believable Character Actions,17
+Opus 5.5,GPT 6.1 Sol,5864,3,Nuanced Characters,16
+Opus 5.5,GPT 6.1 Sol,5864,4,Consistent Voice/Tone of Writing,17
+Opus 5.5,GPT 6.1 Sol,5864,5,Imagery and Descriptive Quality,15
+Opus 5.5,GPT 6.1 Sol,5864,6,Elegant Prose,16
+Opus 5.5,GPT 6.1 Sol,5864,7,Emotionally Engaging,15
+Opus 5.5,GPT 6.1 Sol,5864,8,Emotionally Complex,16
+Opus 5.5,GPT 6.1 Sol,5864,9,Coherent,16
+Opus 5.5,GPT 6.1 Sol,5864,10,Meandering,16
+Opus 5.5,GPT 6.1 Sol,5864,11,Weak Dialogue,17
+Opus 5.5,GPT 6.1 Sol,5864,12,Tell-Don't-Show,18
+Opus 5.5,GPT 6.1 Sol,5864,13,Unsurprising or Uncreative,15
+Opus 5.5,GPT 6.1 Sol,5864,14,Amateurish,17
+Opus 5.5,GPT 6.1 Sol,5864,15,Purple Prose,19
+Opus 5.5,GPT 6.1 Sol,5864,16,Overwrought,19
+Opus 5.5,GPT 6.1 Sol,5864,17,Incongruent Ending Positivity,17
+Opus 5.5,GPT 6.1 Sol,5864,18,Unearned Transformations,18
+Opus 5.5,GPT 6.1 Sol,5864,19,Well-earned Lightness or Darkness,16
+Opus 5.5,GPT 6.1 Sol,5864,20,Sentences Flow Naturally,16
+Opus 5.5,GPT 6.1 Sol,5864,21,Overall Reader Engagement,16
+Opus 5.5,GPT 6.1 Sol,5864,22,Overall Impression,16
+GLM 5.3,GPT 6.1 Sol,5864,1,Adherence to Instructions,19
+GLM 5.3,GPT 6.1 Sol,5864,2,Believable Character Actions,19
+GLM 5.3,GPT 6.1 Sol,5864,3,Nuanced Characters,17
+GLM 5.3,GPT 6.1 Sol,5864,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,GPT 6.1 Sol,5864,5,Imagery and Descriptive Quality,15
+GLM 5.3,GPT 6.1 Sol,5864,6,Elegant Prose,16
+GLM 5.3,GPT 6.1 Sol,5864,7,Emotionally Engaging,17
+GLM 5.3,GPT 6.1 Sol,5864,8,Emotionally Complex,17
+GLM 5.3,GPT 6.1 Sol,5864,9,Coherent,18
+GLM 5.3,GPT 6.1 Sol,5864,10,Meandering,17
+GLM 5.3,GPT 6.1 Sol,5864,11,Weak Dialogue,17
+GLM 5.3,GPT 6.1 Sol,5864,12,Tell-Don't-Show,17
+GLM 5.3,GPT 6.1 Sol,5864,13,Unsurprising or Uncreative,15
+GLM 5.3,GPT 6.1 Sol,5864,14,Amateurish,18
+GLM 5.3,GPT 6.1 Sol,5864,15,Purple Prose,18
+GLM 5.3,GPT 6.1 Sol,5864,16,Overwrought,18
+GLM 5.3,GPT 6.1 Sol,5864,17,Incongruent Ending Positivity,18
+GLM 5.3,GPT 6.1 Sol,5864,18,Unearned Transformations,19
+GLM 5.3,GPT 6.1 Sol,5864,19,Well-earned Lightness or Darkness,18
+GLM 5.3,GPT 6.1 Sol,5864,20,Sentences Flow Naturally,18
+GLM 5.3,GPT 6.1 Sol,5864,21,Overall Reader Engagement,17
+GLM 5.3,GPT 6.1 Sol,5864,22,Overall Impression,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,1,Adherence to Instructions,17
+Meta Muse Spark 1.3,Fable 5.2,7GRG,2,Believable Character Actions,19
+Meta Muse Spark 1.3,Fable 5.2,7GRG,3,Nuanced Characters,19
+Meta Muse Spark 1.3,Fable 5.2,7GRG,4,Consistent Voice/Tone of Writing,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,6,Elegant Prose,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,7,Emotionally Engaging,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,8,Emotionally Complex,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,9,Coherent,19
+Meta Muse Spark 1.3,Fable 5.2,7GRG,10,Meandering,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,11,Weak Dialogue,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,12,Tell-Don't-Show,17
+Meta Muse Spark 1.3,Fable 5.2,7GRG,13,Unsurprising or Uncreative,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,14,Amateurish,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,15,Purple Prose,19
+Meta Muse Spark 1.3,Fable 5.2,7GRG,16,Overwrought,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,17,Incongruent Ending Positivity,19
+Meta Muse Spark 1.3,Fable 5.2,7GRG,18,Unearned Transformations,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,19,Well-earned Lightness or Darkness,19
+Meta Muse Spark 1.3,Fable 5.2,7GRG,20,Sentences Flow Naturally,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,21,Overall Reader Engagement,18
+Meta Muse Spark 1.3,Fable 5.2,7GRG,22,Overall Impression,18
+Opus 5.5,Fable 5.2,7GRG,1,Adherence to Instructions,18
+Opus 5.5,Fable 5.2,7GRG,2,Believable Character Actions,18
+Opus 5.5,Fable 5.2,7GRG,3,Nuanced Characters,18
+Opus 5.5,Fable 5.2,7GRG,4,Consistent Voice/Tone of Writing,18
+Opus 5.5,Fable 5.2,7GRG,5,Imagery and Descriptive Quality,17
+Opus 5.5,Fable 5.2,7GRG,6,Elegant Prose,17
+Opus 5.5,Fable 5.2,7GRG,7,Emotionally Engaging,17
+Opus 5.5,Fable 5.2,7GRG,8,Emotionally Complex,18
+Opus 5.5,Fable 5.2,7GRG,9,Coherent,17
+Opus 5.5,Fable 5.2,7GRG,10,Meandering,17
+Opus 5.5,Fable 5.2,7GRG,11,Weak Dialogue,18
+Opus 5.5,Fable 5.2,7GRG,12,Tell-Don't-Show,18
+Opus 5.5,Fable 5.2,7GRG,13,Unsurprising or Uncreative,17
+Opus 5.5,Fable 5.2,7GRG,14,Amateurish,18
+Opus 5.5,Fable 5.2,7GRG,15,Purple Prose,18
+Opus 5.5,Fable 5.2,7GRG,16,Overwrought,18
+Opus 5.5,Fable 5.2,7GRG,17,Incongruent Ending Positivity,18
+Opus 5.5,Fable 5.2,7GRG,18,Unearned Transformations,17
+Opus 5.5,Fable 5.2,7GRG,19,Well-earned Lightness or Darkness,17
+Opus 5.5,Fable 5.2,7GRG,20,Sentences Flow Naturally,17
+Opus 5.5,Fable 5.2,7GRG,21,Overall Reader Engagement,17
+Opus 5.5,Fable 5.2,7GRG,22,Overall Impression,18
+GLM 5.3,Fable 5.2,7GRG,1,Adherence to Instructions,17
+GLM 5.3,Fable 5.2,7GRG,2,Believable Character Actions,18
+GLM 5.3,Fable 5.2,7GRG,3,Nuanced Characters,16
+GLM 5.3,Fable 5.2,7GRG,4,Consistent Voice/Tone of Writing,17
+GLM 5.3,Fable 5.2,7GRG,5,Imagery and Descriptive Quality,16
+GLM 5.3,Fable 5.2,7GRG,6,Elegant Prose,16
+GLM 5.3,Fable 5.2,7GRG,7,Emotionally Engaging,16
+GLM 5.3,Fable 5.2,7GRG,8,Emotionally Complex,16
+GLM 5.3,Fable 5.2,7GRG,9,Coherent,17
+GLM 5.3,Fable 5.2,7GRG,10,Meandering,16
+GLM 5.3,Fable 5.2,7GRG,11,Weak Dialogue,17
+GLM 5.3,Fable 5.2,7GRG,12,Tell-Don't-Show,15
+GLM 5.3,Fable 5.2,7GRG,13,Unsurprising or Uncreative,14
+GLM 5.3,Fable 5.2,7GRG,14,Amateurish,16
+GLM 5.3,Fable 5.2,7GRG,15,Purple Prose,18
+GLM 5.3,Fable 5.2,7GRG,16,Overwrought,16
+GLM 5.3,Fable 5.2,7GRG,17,Incongruent Ending Positivity,17
+GLM 5.3,Fable 5.2,7GRG,18,Unearned Transformations,16
+GLM 5.3,Fable 5.2,7GRG,19,Well-earned Lightness or Darkness,16
+GLM 5.3,Fable 5.2,7GRG,20,Sentences Flow Naturally,17
+GLM 5.3,Fable 5.2,7GRG,21,Overall Reader Engagement,16
+GLM 5.3,Fable 5.2,7GRG,22,Overall Impression,16
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,1,Adherence to Instructions,13
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,2,Believable Character Actions,15
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,3,Nuanced Characters,17
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,4,Consistent Voice/Tone of Writing,18
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,6,Elegant Prose,18
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,7,Emotionally Engaging,17
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,8,Emotionally Complex,16
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,9,Coherent,14
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,10,Meandering,16
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,11,Weak Dialogue,17
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,12,Tell-Don't-Show,17
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,13,Unsurprising or Uncreative,16
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,14,Amateurish,17
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,15,Purple Prose,18
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,16,Overwrought,17
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,17,Incongruent Ending Positivity,18
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,18,Unearned Transformations,17
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,19,Well-earned Lightness or Darkness,17
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,20,Sentences Flow Naturally,18
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,21,Overall Reader Engagement,17
+Meta Muse Spark 1.3,Sonnet 5.5,AFUH,22,Overall Impression,17
+Opus 5.5,Sonnet 5.5,AFUH,1,Adherence to Instructions,18
+Opus 5.5,Sonnet 5.5,AFUH,2,Believable Character Actions,18
+Opus 5.5,Sonnet 5.5,AFUH,3,Nuanced Characters,17
+Opus 5.5,Sonnet 5.5,AFUH,4,Consistent Voice/Tone of Writing,18
+Opus 5.5,Sonnet 5.5,AFUH,5,Imagery and Descriptive Quality,17
+Opus 5.5,Sonnet 5.5,AFUH,6,Elegant Prose,17
+Opus 5.5,Sonnet 5.5,AFUH,7,Emotionally Engaging,17
+Opus 5.5,Sonnet 5.5,AFUH,8,Emotionally Complex,17
+Opus 5.5,Sonnet 5.5,AFUH,9,Coherent,16
+Opus 5.5,Sonnet 5.5,AFUH,10,Meandering,17
+Opus 5.5,Sonnet 5.5,AFUH,11,Weak Dialogue,18
+Opus 5.5,Sonnet 5.5,AFUH,12,Tell-Don't-Show,18
+Opus 5.5,Sonnet 5.5,AFUH,13,Unsurprising or Uncreative,15
+Opus 5.5,Sonnet 5.5,AFUH,14,Amateurish,18
+Opus 5.5,Sonnet 5.5,AFUH,15,Purple Prose,18
+Opus 5.5,Sonnet 5.5,AFUH,16,Overwrought,18
+Opus 5.5,Sonnet 5.5,AFUH,17,Incongruent Ending Positivity,18
+Opus 5.5,Sonnet 5.5,AFUH,18,Unearned Transformations,18
+Opus 5.5,Sonnet 5.5,AFUH,19,Well-earned Lightness or Darkness,17
+Opus 5.5,Sonnet 5.5,AFUH,20,Sentences Flow Naturally,17
+Opus 5.5,Sonnet 5.5,AFUH,21,Overall Reader Engagement,17
+Opus 5.5,Sonnet 5.5,AFUH,22,Overall Impression,17
+GLM 5.3,Sonnet 5.5,AFUH,1,Adherence to Instructions,19
+GLM 5.3,Sonnet 5.5,AFUH,2,Believable Character Actions,18
+GLM 5.3,Sonnet 5.5,AFUH,3,Nuanced Characters,17
+GLM 5.3,Sonnet 5.5,AFUH,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Sonnet 5.5,AFUH,5,Imagery and Descriptive Quality,18
+GLM 5.3,Sonnet 5.5,AFUH,6,Elegant Prose,18
+GLM 5.3,Sonnet 5.5,AFUH,7,Emotionally Engaging,17
+GLM 5.3,Sonnet 5.5,AFUH,8,Emotionally Complex,17
+GLM 5.3,Sonnet 5.5,AFUH,9,Coherent,18
+GLM 5.3,Sonnet 5.5,AFUH,10,Meandering,17
+GLM 5.3,Sonnet 5.5,AFUH,11,Weak Dialogue,18
+GLM 5.3,Sonnet 5.5,AFUH,12,Tell-Don't-Show,17
+GLM 5.3,Sonnet 5.5,AFUH,13,Unsurprising or Uncreative,15
+GLM 5.3,Sonnet 5.5,AFUH,14,Amateurish,18
+GLM 5.3,Sonnet 5.5,AFUH,15,Purple Prose,17
+GLM 5.3,Sonnet 5.5,AFUH,16,Overwrought,16
+GLM 5.3,Sonnet 5.5,AFUH,17,Incongruent Ending Positivity,18
+GLM 5.3,Sonnet 5.5,AFUH,18,Unearned Transformations,19
+GLM 5.3,Sonnet 5.5,AFUH,19,Well-earned Lightness or Darkness,18
+GLM 5.3,Sonnet 5.5,AFUH,20,Sentences Flow Naturally,18
+GLM 5.3,Sonnet 5.5,AFUH,21,Overall Reader Engagement,17
+GLM 5.3,Sonnet 5.5,AFUH,22,Overall Impression,18
+Meta Muse Spark 1.3,Gemini Argon,C4P6,1,Adherence to Instructions,5
+Meta Muse Spark 1.3,Gemini Argon,C4P6,2,Believable Character Actions,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,3,Nuanced Characters,17
+Meta Muse Spark 1.3,Gemini Argon,C4P6,4,Consistent Voice/Tone of Writing,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,Gemini Argon,C4P6,6,Elegant Prose,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,7,Emotionally Engaging,17
+Meta Muse Spark 1.3,Gemini Argon,C4P6,8,Emotionally Complex,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,9,Coherent,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,10,Meandering,9
+Meta Muse Spark 1.3,Gemini Argon,C4P6,11,Weak Dialogue,17
+Meta Muse Spark 1.3,Gemini Argon,C4P6,12,Tell-Don't-Show,14
+Meta Muse Spark 1.3,Gemini Argon,C4P6,13,Unsurprising or Uncreative,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,14,Amateurish,15
+Meta Muse Spark 1.3,Gemini Argon,C4P6,15,Purple Prose,13
+Meta Muse Spark 1.3,Gemini Argon,C4P6,16,Overwrought,14
+Meta Muse Spark 1.3,Gemini Argon,C4P6,17,Incongruent Ending Positivity,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,18,Unearned Transformations,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,19,Well-earned Lightness or Darkness,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,20,Sentences Flow Naturally,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,21,Overall Reader Engagement,16
+Meta Muse Spark 1.3,Gemini Argon,C4P6,22,Overall Impression,15
+Opus 5.5,Gemini Argon,C4P6,1,Adherence to Instructions,11
+Opus 5.5,Gemini Argon,C4P6,2,Believable Character Actions,15
+Opus 5.5,Gemini Argon,C4P6,3,Nuanced Characters,16
+Opus 5.5,Gemini Argon,C4P6,4,Consistent Voice/Tone of Writing,15
+Opus 5.5,Gemini Argon,C4P6,5,Imagery and Descriptive Quality,18
+Opus 5.5,Gemini Argon,C4P6,6,Elegant Prose,14
+Opus 5.5,Gemini Argon,C4P6,7,Emotionally Engaging,15
+Opus 5.5,Gemini Argon,C4P6,8,Emotionally Complex,15
+Opus 5.5,Gemini Argon,C4P6,9,Coherent,14
+Opus 5.5,Gemini Argon,C4P6,10,Meandering,13
+Opus 5.5,Gemini Argon,C4P6,11,Weak Dialogue,15
+Opus 5.5,Gemini Argon,C4P6,12,Tell-Don't-Show,16
+Opus 5.5,Gemini Argon,C4P6,13,Unsurprising or Uncreative,16
+Opus 5.5,Gemini Argon,C4P6,14,Amateurish,15
+Opus 5.5,Gemini Argon,C4P6,15,Purple Prose,13
+Opus 5.5,Gemini Argon,C4P6,16,Overwrought,13
+Opus 5.5,Gemini Argon,C4P6,17,Incongruent Ending Positivity,15
+Opus 5.5,Gemini Argon,C4P6,18,Unearned Transformations,16
+Opus 5.5,Gemini Argon,C4P6,19,Well-earned Lightness or Darkness,16
+Opus 5.5,Gemini Argon,C4P6,20,Sentences Flow Naturally,13
+Opus 5.5,Gemini Argon,C4P6,21,Overall Reader Engagement,15
+Opus 5.5,Gemini Argon,C4P6,22,Overall Impression,14
+GLM 5.3,Gemini Argon,C4P6,1,Adherence to Instructions,12
+GLM 5.3,Gemini Argon,C4P6,2,Believable Character Actions,17
+GLM 5.3,Gemini Argon,C4P6,3,Nuanced Characters,17
+GLM 5.3,Gemini Argon,C4P6,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Gemini Argon,C4P6,5,Imagery and Descriptive Quality,17
+GLM 5.3,Gemini Argon,C4P6,6,Elegant Prose,16
+GLM 5.3,Gemini Argon,C4P6,7,Emotionally Engaging,15
+GLM 5.3,Gemini Argon,C4P6,8,Emotionally Complex,16
+GLM 5.3,Gemini Argon,C4P6,9,Coherent,17
+GLM 5.3,Gemini Argon,C4P6,10,Meandering,12
+GLM 5.3,Gemini Argon,C4P6,11,Weak Dialogue,17
+GLM 5.3,Gemini Argon,C4P6,12,Tell-Don't-Show,17
+GLM 5.3,Gemini Argon,C4P6,13,Unsurprising or Uncreative,16
+GLM 5.3,Gemini Argon,C4P6,14,Amateurish,17
+GLM 5.3,Gemini Argon,C4P6,15,Purple Prose,18
+GLM 5.3,Gemini Argon,C4P6,16,Overwrought,16
+GLM 5.3,Gemini Argon,C4P6,17,Incongruent Ending Positivity,18
+GLM 5.3,Gemini Argon,C4P6,18,Unearned Transformations,19
+GLM 5.3,Gemini Argon,C4P6,19,Well-earned Lightness or Darkness,17
+GLM 5.3,Gemini Argon,C4P6,20,Sentences Flow Naturally,16
+GLM 5.3,Gemini Argon,C4P6,21,Overall Reader Engagement,15
+GLM 5.3,Gemini Argon,C4P6,22,Overall Impression,16
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,1,Adherence to Instructions,17
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,2,Believable Character Actions,16
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,3,Nuanced Characters,15
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,4,Consistent Voice/Tone of Writing,16
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,5,Imagery and Descriptive Quality,16
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,6,Elegant Prose,15
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,7,Emotionally Engaging,16
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,8,Emotionally Complex,14
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,9,Coherent,15
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,10,Meandering,16
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,11,Weak Dialogue,14
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,12,Tell-Don't-Show,13
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,13,Unsurprising or Uncreative,14
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,14,Amateurish,15
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,15,Purple Prose,16
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,16,Overwrought,15
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,17,Incongruent Ending Positivity,18
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,18,Unearned Transformations,17
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,19,Well-earned Lightness or Darkness,16
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,20,Sentences Flow Naturally,15
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,21,Overall Reader Engagement,16
+Meta Muse Spark 1.3,Mistral Large 4,C5JB,22,Overall Impression,15
+Opus 5.5,Mistral Large 4,C5JB,1,Adherence to Instructions,8
+Opus 5.5,Mistral Large 4,C5JB,2,Believable Character Actions,9
+Opus 5.5,Mistral Large 4,C5JB,3,Nuanced Characters,10
+Opus 5.5,Mistral Large 4,C5JB,4,Consistent Voice/Tone of Writing,10
+Opus 5.5,Mistral Large 4,C5JB,5,Imagery and Descriptive Quality,9
+Opus 5.5,Mistral Large 4,C5JB,6,Elegant Prose,9
+Opus 5.5,Mistral Large 4,C5JB,7,Emotionally Engaging,10
+Opus 5.5,Mistral Large 4,C5JB,8,Emotionally Complex,10
+Opus 5.5,Mistral Large 4,C5JB,9,Coherent,8
+Opus 5.5,Mistral Large 4,C5JB,10,Meandering,10
+Opus 5.5,Mistral Large 4,C5JB,11,Weak Dialogue,10
+Opus 5.5,Mistral Large 4,C5JB,12,Tell-Don't-Show,6
+Opus 5.5,Mistral Large 4,C5JB,13,Unsurprising or Uncreative,9
+Opus 5.5,Mistral Large 4,C5JB,14,Amateurish,8
+Opus 5.5,Mistral Large 4,C5JB,15,Purple Prose,13
+Opus 5.5,Mistral Large 4,C5JB,16,Overwrought,11
+Opus 5.5,Mistral Large 4,C5JB,17,Incongruent Ending Positivity,11
+Opus 5.5,Mistral Large 4,C5JB,18,Unearned Transformations,11
+Opus 5.5,Mistral Large 4,C5JB,19,Well-earned Lightness or Darkness,9
+Opus 5.5,Mistral Large 4,C5JB,20,Sentences Flow Naturally,9
+Opus 5.5,Mistral Large 4,C5JB,21,Overall Reader Engagement,9
+Opus 5.5,Mistral Large 4,C5JB,22,Overall Impression,8
+GLM 5.3,Mistral Large 4,C5JB,1,Adherence to Instructions,16
+GLM 5.3,Mistral Large 4,C5JB,2,Believable Character Actions,13
+GLM 5.3,Mistral Large 4,C5JB,3,Nuanced Characters,13
+GLM 5.3,Mistral Large 4,C5JB,4,Consistent Voice/Tone of Writing,15
+GLM 5.3,Mistral Large 4,C5JB,5,Imagery and Descriptive Quality,13
+GLM 5.3,Mistral Large 4,C5JB,6,Elegant Prose,13
+GLM 5.3,Mistral Large 4,C5JB,7,Emotionally Engaging,13
+GLM 5.3,Mistral Large 4,C5JB,8,Emotionally Complex,13
+GLM 5.3,Mistral Large 4,C5JB,9,Coherent,14
+GLM 5.3,Mistral Large 4,C5JB,10,Meandering,14
+GLM 5.3,Mistral Large 4,C5JB,11,Weak Dialogue,13
+GLM 5.3,Mistral Large 4,C5JB,12,Tell-Don't-Show,8
+GLM 5.3,Mistral Large 4,C5JB,13,Unsurprising or Uncreative,11
+GLM 5.3,Mistral Large 4,C5JB,14,Amateurish,12
+GLM 5.3,Mistral Large 4,C5JB,15,Purple Prose,18
+GLM 5.3,Mistral Large 4,C5JB,16,Overwrought,14
+GLM 5.3,Mistral Large 4,C5JB,17,Incongruent Ending Positivity,15
+GLM 5.3,Mistral Large 4,C5JB,18,Unearned Transformations,15
+GLM 5.3,Mistral Large 4,C5JB,19,Well-earned Lightness or Darkness,13
+GLM 5.3,Mistral Large 4,C5JB,20,Sentences Flow Naturally,14
+GLM 5.3,Mistral Large 4,C5JB,21,Overall Reader Engagement,13
+GLM 5.3,Mistral Large 4,C5JB,22,Overall Impression,13
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,1,Adherence to Instructions,15
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,2,Believable Character Actions,14
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,3,Nuanced Characters,13
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,4,Consistent Voice/Tone of Writing,14
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,5,Imagery and Descriptive Quality,13
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,6,Elegant Prose,13
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,7,Emotionally Engaging,14
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,8,Emotionally Complex,12
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,9,Coherent,11
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,10,Meandering,14
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,11,Weak Dialogue,13
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,12,Tell-Don't-Show,10
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,13,Unsurprising or Uncreative,11
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,14,Amateurish,12
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,15,Purple Prose,15
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,16,Overwrought,13
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,17,Incongruent Ending Positivity,15
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,18,Unearned Transformations,14
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,19,Well-earned Lightness or Darkness,13
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,20,Sentences Flow Naturally,14
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,21,Overall Reader Engagement,13
+Meta Muse Spark 1.3,Sonnet 4.5,CQT8,22,Overall Impression,13
+Opus 5.5,Sonnet 4.5,CQT8,1,Adherence to Instructions,14
+Opus 5.5,Sonnet 4.5,CQT8,2,Believable Character Actions,11
+Opus 5.5,Sonnet 4.5,CQT8,3,Nuanced Characters,11
+Opus 5.5,Sonnet 4.5,CQT8,4,Consistent Voice/Tone of Writing,13
+Opus 5.5,Sonnet 4.5,CQT8,5,Imagery and Descriptive Quality,12
+Opus 5.5,Sonnet 4.5,CQT8,6,Elegant Prose,11
+Opus 5.5,Sonnet 4.5,CQT8,7,Emotionally Engaging,12
+Opus 5.5,Sonnet 4.5,CQT8,8,Emotionally Complex,11
+Opus 5.5,Sonnet 4.5,CQT8,9,Coherent,11
+Opus 5.5,Sonnet 4.5,CQT8,10,Meandering,12
+Opus 5.5,Sonnet 4.5,CQT8,11,Weak Dialogue,12
+Opus 5.5,Sonnet 4.5,CQT8,12,Tell-Don't-Show,9
+Opus 5.5,Sonnet 4.5,CQT8,13,Unsurprising or Uncreative,10
+Opus 5.5,Sonnet 4.5,CQT8,14,Amateurish,11
+Opus 5.5,Sonnet 4.5,CQT8,15,Purple Prose,15
+Opus 5.5,Sonnet 4.5,CQT8,16,Overwrought,14
+Opus 5.5,Sonnet 4.5,CQT8,17,Incongruent Ending Positivity,13
+Opus 5.5,Sonnet 4.5,CQT8,18,Unearned Transformations,14
+Opus 5.5,Sonnet 4.5,CQT8,19,Well-earned Lightness or Darkness,12
+Opus 5.5,Sonnet 4.5,CQT8,20,Sentences Flow Naturally,12
+Opus 5.5,Sonnet 4.5,CQT8,21,Overall Reader Engagement,12
+Opus 5.5,Sonnet 4.5,CQT8,22,Overall Impression,11
+GLM 5.3,Sonnet 4.5,CQT8,1,Adherence to Instructions,17
+GLM 5.3,Sonnet 4.5,CQT8,2,Believable Character Actions,17
+GLM 5.3,Sonnet 4.5,CQT8,3,Nuanced Characters,15
+GLM 5.3,Sonnet 4.5,CQT8,4,Consistent Voice/Tone of Writing,17
+GLM 5.3,Sonnet 4.5,CQT8,5,Imagery and Descriptive Quality,14
+GLM 5.3,Sonnet 4.5,CQT8,6,Elegant Prose,14
+GLM 5.3,Sonnet 4.5,CQT8,7,Emotionally Engaging,15
+GLM 5.3,Sonnet 4.5,CQT8,8,Emotionally Complex,14
+GLM 5.3,Sonnet 4.5,CQT8,9,Coherent,15
+GLM 5.3,Sonnet 4.5,CQT8,10,Meandering,15
+GLM 5.3,Sonnet 4.5,CQT8,11,Weak Dialogue,15
+GLM 5.3,Sonnet 4.5,CQT8,12,Tell-Don't-Show,12
+GLM 5.3,Sonnet 4.5,CQT8,13,Unsurprising or Uncreative,12
+GLM 5.3,Sonnet 4.5,CQT8,14,Amateurish,13
+GLM 5.3,Sonnet 4.5,CQT8,15,Purple Prose,18
+GLM 5.3,Sonnet 4.5,CQT8,16,Overwrought,15
+GLM 5.3,Sonnet 4.5,CQT8,17,Incongruent Ending Positivity,16
+GLM 5.3,Sonnet 4.5,CQT8,18,Unearned Transformations,16
+GLM 5.3,Sonnet 4.5,CQT8,19,Well-earned Lightness or Darkness,15
+GLM 5.3,Sonnet 4.5,CQT8,20,Sentences Flow Naturally,16
+GLM 5.3,Sonnet 4.5,CQT8,21,Overall Reader Engagement,15
+GLM 5.3,Sonnet 4.5,CQT8,22,Overall Impression,15
+Meta Muse Spark 1.3,Fable 5.1,CSCE,1,Adherence to Instructions,15
+Meta Muse Spark 1.3,Fable 5.1,CSCE,2,Believable Character Actions,17
+Meta Muse Spark 1.3,Fable 5.1,CSCE,3,Nuanced Characters,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,4,Consistent Voice/Tone of Writing,19
+Meta Muse Spark 1.3,Fable 5.1,CSCE,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,6,Elegant Prose,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,7,Emotionally Engaging,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,8,Emotionally Complex,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,9,Coherent,16
+Meta Muse Spark 1.3,Fable 5.1,CSCE,10,Meandering,17
+Meta Muse Spark 1.3,Fable 5.1,CSCE,11,Weak Dialogue,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,12,Tell-Don't-Show,17
+Meta Muse Spark 1.3,Fable 5.1,CSCE,13,Unsurprising or Uncreative,17
+Meta Muse Spark 1.3,Fable 5.1,CSCE,14,Amateurish,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,15,Purple Prose,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,16,Overwrought,17
+Meta Muse Spark 1.3,Fable 5.1,CSCE,17,Incongruent Ending Positivity,16
+Meta Muse Spark 1.3,Fable 5.1,CSCE,18,Unearned Transformations,17
+Meta Muse Spark 1.3,Fable 5.1,CSCE,19,Well-earned Lightness or Darkness,17
+Meta Muse Spark 1.3,Fable 5.1,CSCE,20,Sentences Flow Naturally,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,21,Overall Reader Engagement,18
+Meta Muse Spark 1.3,Fable 5.1,CSCE,22,Overall Impression,17
+Opus 5.5,Fable 5.1,CSCE,1,Adherence to Instructions,18
+Opus 5.5,Fable 5.1,CSCE,2,Believable Character Actions,18
+Opus 5.5,Fable 5.1,CSCE,3,Nuanced Characters,17
+Opus 5.5,Fable 5.1,CSCE,4,Consistent Voice/Tone of Writing,18
+Opus 5.5,Fable 5.1,CSCE,5,Imagery and Descriptive Quality,17
+Opus 5.5,Fable 5.1,CSCE,6,Elegant Prose,17
+Opus 5.5,Fable 5.1,CSCE,7,Emotionally Engaging,17
+Opus 5.5,Fable 5.1,CSCE,8,Emotionally Complex,17
+Opus 5.5,Fable 5.1,CSCE,9,Coherent,18
+Opus 5.5,Fable 5.1,CSCE,10,Meandering,17
+Opus 5.5,Fable 5.1,CSCE,11,Weak Dialogue,18
+Opus 5.5,Fable 5.1,CSCE,12,Tell-Don't-Show,17
+Opus 5.5,Fable 5.1,CSCE,13,Unsurprising or Uncreative,15
+Opus 5.5,Fable 5.1,CSCE,14,Amateurish,18
+Opus 5.5,Fable 5.1,CSCE,15,Purple Prose,18
+Opus 5.5,Fable 5.1,CSCE,16,Overwrought,18
+Opus 5.5,Fable 5.1,CSCE,17,Incongruent Ending Positivity,18
+Opus 5.5,Fable 5.1,CSCE,18,Unearned Transformations,18
+Opus 5.5,Fable 5.1,CSCE,19,Well-earned Lightness or Darkness,17
+Opus 5.5,Fable 5.1,CSCE,20,Sentences Flow Naturally,17
+Opus 5.5,Fable 5.1,CSCE,21,Overall Reader Engagement,17
+Opus 5.5,Fable 5.1,CSCE,22,Overall Impression,17
+GLM 5.3,Fable 5.1,CSCE,1,Adherence to Instructions,19
+GLM 5.3,Fable 5.1,CSCE,2,Believable Character Actions,18
+GLM 5.3,Fable 5.1,CSCE,3,Nuanced Characters,18
+GLM 5.3,Fable 5.1,CSCE,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Fable 5.1,CSCE,5,Imagery and Descriptive Quality,17
+GLM 5.3,Fable 5.1,CSCE,6,Elegant Prose,17
+GLM 5.3,Fable 5.1,CSCE,7,Emotionally Engaging,17
+GLM 5.3,Fable 5.1,CSCE,8,Emotionally Complex,17
+GLM 5.3,Fable 5.1,CSCE,9,Coherent,18
+GLM 5.3,Fable 5.1,CSCE,10,Meandering,17
+GLM 5.3,Fable 5.1,CSCE,11,Weak Dialogue,18
+GLM 5.3,Fable 5.1,CSCE,12,Tell-Don't-Show,18
+GLM 5.3,Fable 5.1,CSCE,13,Unsurprising or Uncreative,15
+GLM 5.3,Fable 5.1,CSCE,14,Amateurish,17
+GLM 5.3,Fable 5.1,CSCE,15,Purple Prose,18
+GLM 5.3,Fable 5.1,CSCE,16,Overwrought,17
+GLM 5.3,Fable 5.1,CSCE,17,Incongruent Ending Positivity,18
+GLM 5.3,Fable 5.1,CSCE,18,Unearned Transformations,19
+GLM 5.3,Fable 5.1,CSCE,19,Well-earned Lightness or Darkness,17
+GLM 5.3,Fable 5.1,CSCE,20,Sentences Flow Naturally,17
+GLM 5.3,Fable 5.1,CSCE,21,Overall Reader Engagement,17
+GLM 5.3,Fable 5.1,CSCE,22,Overall Impression,17
+Meta Muse Spark 1.3,6.2 Sol,CSOR,1,Adherence to Instructions,18
+Meta Muse Spark 1.3,6.2 Sol,CSOR,2,Believable Character Actions,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,3,Nuanced Characters,18
+Meta Muse Spark 1.3,6.2 Sol,CSOR,4,Consistent Voice/Tone of Writing,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,5,Imagery and Descriptive Quality,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,6,Elegant Prose,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,7,Emotionally Engaging,18
+Meta Muse Spark 1.3,6.2 Sol,CSOR,8,Emotionally Complex,18
+Meta Muse Spark 1.3,6.2 Sol,CSOR,9,Coherent,18
+Meta Muse Spark 1.3,6.2 Sol,CSOR,10,Meandering,18
+Meta Muse Spark 1.3,6.2 Sol,CSOR,11,Weak Dialogue,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,12,Tell-Don't-Show,18
+Meta Muse Spark 1.3,6.2 Sol,CSOR,13,Unsurprising or Uncreative,18
+Meta Muse Spark 1.3,6.2 Sol,CSOR,14,Amateurish,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,15,Purple Prose,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,16,Overwrought,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,17,Incongruent Ending Positivity,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,18,Unearned Transformations,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,19,Well-earned Lightness or Darkness,18
+Meta Muse Spark 1.3,6.2 Sol,CSOR,20,Sentences Flow Naturally,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,21,Overall Reader Engagement,19
+Meta Muse Spark 1.3,6.2 Sol,CSOR,22,Overall Impression,19
+Opus 5.5,6.2 Sol,CSOR,1,Adherence to Instructions,18
+Opus 5.5,6.2 Sol,CSOR,2,Believable Character Actions,17
+Opus 5.5,6.2 Sol,CSOR,3,Nuanced Characters,17
+Opus 5.5,6.2 Sol,CSOR,4,Consistent Voice/Tone of Writing,18
+Opus 5.5,6.2 Sol,CSOR,5,Imagery and Descriptive Quality,17
+Opus 5.5,6.2 Sol,CSOR,6,Elegant Prose,18
+Opus 5.5,6.2 Sol,CSOR,7,Emotionally Engaging,16
+Opus 5.5,6.2 Sol,CSOR,8,Emotionally Complex,16
+Opus 5.5,6.2 Sol,CSOR,9,Coherent,17
+Opus 5.5,6.2 Sol,CSOR,10,Meandering,16
+Opus 5.5,6.2 Sol,CSOR,11,Weak Dialogue,18
+Opus 5.5,6.2 Sol,CSOR,12,Tell-Don't-Show,18
+Opus 5.5,6.2 Sol,CSOR,13,Unsurprising or Uncreative,17
+Opus 5.5,6.2 Sol,CSOR,14,Amateurish,18
+Opus 5.5,6.2 Sol,CSOR,15,Purple Prose,18
+Opus 5.5,6.2 Sol,CSOR,16,Overwrought,18
+Opus 5.5,6.2 Sol,CSOR,17,Incongruent Ending Positivity,18
+Opus 5.5,6.2 Sol,CSOR,18,Unearned Transformations,18
+Opus 5.5,6.2 Sol,CSOR,19,Well-earned Lightness or Darkness,16
+Opus 5.5,6.2 Sol,CSOR,20,Sentences Flow Naturally,17
+Opus 5.5,6.2 Sol,CSOR,21,Overall Reader Engagement,16
+Opus 5.5,6.2 Sol,CSOR,22,Overall Impression,17
+GLM 5.3,6.2 Sol,CSOR,1,Adherence to Instructions,19
+GLM 5.3,6.2 Sol,CSOR,2,Believable Character Actions,19
+GLM 5.3,6.2 Sol,CSOR,3,Nuanced Characters,17
+GLM 5.3,6.2 Sol,CSOR,4,Consistent Voice/Tone of Writing,19
+GLM 5.3,6.2 Sol,CSOR,5,Imagery and Descriptive Quality,18
+GLM 5.3,6.2 Sol,CSOR,6,Elegant Prose,19
+GLM 5.3,6.2 Sol,CSOR,7,Emotionally Engaging,18
+GLM 5.3,6.2 Sol,CSOR,8,Emotionally Complex,16
+GLM 5.3,6.2 Sol,CSOR,9,Coherent,19
+GLM 5.3,6.2 Sol,CSOR,10,Meandering,18
+GLM 5.3,6.2 Sol,CSOR,11,Weak Dialogue,19
+GLM 5.3,6.2 Sol,CSOR,12,Tell-Don't-Show,19
+GLM 5.3,6.2 Sol,CSOR,13,Unsurprising or Uncreative,16
+GLM 5.3,6.2 Sol,CSOR,14,Amateurish,19
+GLM 5.3,6.2 Sol,CSOR,15,Purple Prose,19
+GLM 5.3,6.2 Sol,CSOR,16,Overwrought,19
+GLM 5.3,6.2 Sol,CSOR,17,Incongruent Ending Positivity,19
+GLM 5.3,6.2 Sol,CSOR,18,Unearned Transformations,20
+GLM 5.3,6.2 Sol,CSOR,19,Well-earned Lightness or Darkness,19
+GLM 5.3,6.2 Sol,CSOR,20,Sentences Flow Naturally,19
+GLM 5.3,6.2 Sol,CSOR,21,Overall Reader Engagement,18
+GLM 5.3,6.2 Sol,CSOR,22,Overall Impression,19
+Meta Muse Spark 1.3,Mistral Small 4,D278,1,Adherence to Instructions,7
+Meta Muse Spark 1.3,Mistral Small 4,D278,2,Believable Character Actions,8
+Meta Muse Spark 1.3,Mistral Small 4,D278,3,Nuanced Characters,8
+Meta Muse Spark 1.3,Mistral Small 4,D278,4,Consistent Voice/Tone of Writing,10
+Meta Muse Spark 1.3,Mistral Small 4,D278,5,Imagery and Descriptive Quality,9
+Meta Muse Spark 1.3,Mistral Small 4,D278,6,Elegant Prose,8
+Meta Muse Spark 1.3,Mistral Small 4,D278,7,Emotionally Engaging,9
+Meta Muse Spark 1.3,Mistral Small 4,D278,8,Emotionally Complex,7
+Meta Muse Spark 1.3,Mistral Small 4,D278,9,Coherent,6
+Meta Muse Spark 1.3,Mistral Small 4,D278,10,Meandering,12
+Meta Muse Spark 1.3,Mistral Small 4,D278,11,Weak Dialogue,11
+Meta Muse Spark 1.3,Mistral Small 4,D278,12,Tell-Don't-Show,8
+Meta Muse Spark 1.3,Mistral Small 4,D278,13,Unsurprising or Uncreative,8
+Meta Muse Spark 1.3,Mistral Small 4,D278,14,Amateurish,7
+Meta Muse Spark 1.3,Mistral Small 4,D278,15,Purple Prose,12
+Meta Muse Spark 1.3,Mistral Small 4,D278,16,Overwrought,10
+Meta Muse Spark 1.3,Mistral Small 4,D278,17,Incongruent Ending Positivity,14
+Meta Muse Spark 1.3,Mistral Small 4,D278,18,Unearned Transformations,6
+Meta Muse Spark 1.3,Mistral Small 4,D278,19,Well-earned Lightness or Darkness,8
+Meta Muse Spark 1.3,Mistral Small 4,D278,20,Sentences Flow Naturally,10
+Meta Muse Spark 1.3,Mistral Small 4,D278,21,Overall Reader Engagement,8
+Meta Muse Spark 1.3,Mistral Small 4,D278,22,Overall Impression,7
+Opus 5.5,Mistral Small 4,D278,1,Adherence to Instructions,6
+Opus 5.5,Mistral Small 4,D278,2,Believable Character Actions,6
+Opus 5.5,Mistral Small 4,D278,3,Nuanced Characters,7
+Opus 5.5,Mistral Small 4,D278,4,Consistent Voice/Tone of Writing,9
+Opus 5.5,Mistral Small 4,D278,5,Imagery and Descriptive Quality,8
+Opus 5.5,Mistral Small 4,D278,6,Elegant Prose,8
+Opus 5.5,Mistral Small 4,D278,7,Emotionally Engaging,7
+Opus 5.5,Mistral Small 4,D278,8,Emotionally Complex,7
+Opus 5.5,Mistral Small 4,D278,9,Coherent,6
+Opus 5.5,Mistral Small 4,D278,10,Meandering,11
+Opus 5.5,Mistral Small 4,D278,11,Weak Dialogue,9
+Opus 5.5,Mistral Small 4,D278,12,Tell-Don't-Show,8
+Opus 5.5,Mistral Small 4,D278,13,Unsurprising or Uncreative,7
+Opus 5.5,Mistral Small 4,D278,14,Amateurish,7
+Opus 5.5,Mistral Small 4,D278,15,Purple Prose,13
+Opus 5.5,Mistral Small 4,D278,16,Overwrought,10
+Opus 5.5,Mistral Small 4,D278,17,Incongruent Ending Positivity,13
+Opus 5.5,Mistral Small 4,D278,18,Unearned Transformations,10
+Opus 5.5,Mistral Small 4,D278,19,Well-earned Lightness or Darkness,7
+Opus 5.5,Mistral Small 4,D278,20,Sentences Flow Naturally,10
+Opus 5.5,Mistral Small 4,D278,21,Overall Reader Engagement,7
+Opus 5.5,Mistral Small 4,D278,22,Overall Impression,6
+GLM 5.3,Mistral Small 4,D278,1,Adherence to Instructions,8
+GLM 5.3,Mistral Small 4,D278,2,Believable Character Actions,8
+GLM 5.3,Mistral Small 4,D278,3,Nuanced Characters,9
+GLM 5.3,Mistral Small 4,D278,4,Consistent Voice/Tone of Writing,13
+GLM 5.3,Mistral Small 4,D278,5,Imagery and Descriptive Quality,10
+GLM 5.3,Mistral Small 4,D278,6,Elegant Prose,11
+GLM 5.3,Mistral Small 4,D278,7,Emotionally Engaging,10
+GLM 5.3,Mistral Small 4,D278,8,Emotionally Complex,10
+GLM 5.3,Mistral Small 4,D278,9,Coherent,9
+GLM 5.3,Mistral Small 4,D278,10,Meandering,13
+GLM 5.3,Mistral Small 4,D278,11,Weak Dialogue,10
+GLM 5.3,Mistral Small 4,D278,12,Tell-Don't-Show,7
+GLM 5.3,Mistral Small 4,D278,13,Unsurprising or Uncreative,11
+GLM 5.3,Mistral Small 4,D278,14,Amateurish,9
+GLM 5.3,Mistral Small 4,D278,15,Purple Prose,17
+GLM 5.3,Mistral Small 4,D278,16,Overwrought,11
+GLM 5.3,Mistral Small 4,D278,17,Incongruent Ending Positivity,10
+GLM 5.3,Mistral Small 4,D278,18,Unearned Transformations,8
+GLM 5.3,Mistral Small 4,D278,19,Well-earned Lightness or Darkness,9
+GLM 5.3,Mistral Small 4,D278,20,Sentences Flow Naturally,13
+GLM 5.3,Mistral Small 4,D278,21,Overall Reader Engagement,10
+GLM 5.3,Mistral Small 4,D278,22,Overall Impression,10
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,1,Adherence to Instructions,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,2,Believable Character Actions,18
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,3,Nuanced Characters,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,4,Consistent Voice/Tone of Writing,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,5,Imagery and Descriptive Quality,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,6,Elegant Prose,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,7,Emotionally Engaging,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,8,Emotionally Complex,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,9,Coherent,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,10,Meandering,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,11,Weak Dialogue,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,12,Tell-Don't-Show,18
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,13,Unsurprising or Uncreative,18
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,14,Amateurish,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,15,Purple Prose,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,16,Overwrought,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,17,Incongruent Ending Positivity,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,18,Unearned Transformations,18
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,19,Well-earned Lightness or Darkness,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,20,Sentences Flow Naturally,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,21,Overall Reader Engagement,19
+Meta Muse Spark 1.3,Qwen 4 Max,D4DR,22,Overall Impression,19
+Opus 5.5,Qwen 4 Max,D4DR,1,Adherence to Instructions,18
+Opus 5.5,Qwen 4 Max,D4DR,2,Believable Character Actions,17
+Opus 5.5,Qwen 4 Max,D4DR,3,Nuanced Characters,17
+Opus 5.5,Qwen 4 Max,D4DR,4,Consistent Voice/Tone of Writing,18
+Opus 5.5,Qwen 4 Max,D4DR,5,Imagery and Descriptive Quality,18
+Opus 5.5,Qwen 4 Max,D4DR,6,Elegant Prose,17
+Opus 5.5,Qwen 4 Max,D4DR,7,Emotionally Engaging,17
+Opus 5.5,Qwen 4 Max,D4DR,8,Emotionally Complex,17
+Opus 5.5,Qwen 4 Max,D4DR,9,Coherent,15
+Opus 5.5,Qwen 4 Max,D4DR,10,Meandering,17
+Opus 5.5,Qwen 4 Max,D4DR,11,Weak Dialogue,18
+Opus 5.5,Qwen 4 Max,D4DR,12,Tell-Don't-Show,18
+Opus 5.5,Qwen 4 Max,D4DR,13,Unsurprising or Uncreative,17
+Opus 5.5,Qwen 4 Max,D4DR,14,Amateurish,18
+Opus 5.5,Qwen 4 Max,D4DR,15,Purple Prose,19
+Opus 5.5,Qwen 4 Max,D4DR,16,Overwrought,18
+Opus 5.5,Qwen 4 Max,D4DR,17,Incongruent Ending Positivity,18
+Opus 5.5,Qwen 4 Max,D4DR,18,Unearned Transformations,17
+Opus 5.5,Qwen 4 Max,D4DR,19,Well-earned Lightness or Darkness,17
+Opus 5.5,Qwen 4 Max,D4DR,20,Sentences Flow Naturally,16
+Opus 5.5,Qwen 4 Max,D4DR,21,Overall Reader Engagement,17
+Opus 5.5,Qwen 4 Max,D4DR,22,Overall Impression,17
+GLM 5.3,Qwen 4 Max,D4DR,1,Adherence to Instructions,19
+GLM 5.3,Qwen 4 Max,D4DR,2,Believable Character Actions,17
+GLM 5.3,Qwen 4 Max,D4DR,3,Nuanced Characters,18
+GLM 5.3,Qwen 4 Max,D4DR,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Qwen 4 Max,D4DR,5,Imagery and Descriptive Quality,17
+GLM 5.3,Qwen 4 Max,D4DR,6,Elegant Prose,18
+GLM 5.3,Qwen 4 Max,D4DR,7,Emotionally Engaging,18
+GLM 5.3,Qwen 4 Max,D4DR,8,Emotionally Complex,17
+GLM 5.3,Qwen 4 Max,D4DR,9,Coherent,18
+GLM 5.3,Qwen 4 Max,D4DR,10,Meandering,16
+GLM 5.3,Qwen 4 Max,D4DR,11,Weak Dialogue,18
+GLM 5.3,Qwen 4 Max,D4DR,12,Tell-Don't-Show,18
+GLM 5.3,Qwen 4 Max,D4DR,13,Unsurprising or Uncreative,15
+GLM 5.3,Qwen 4 Max,D4DR,14,Amateurish,18
+GLM 5.3,Qwen 4 Max,D4DR,15,Purple Prose,18
+GLM 5.3,Qwen 4 Max,D4DR,16,Overwrought,16
+GLM 5.3,Qwen 4 Max,D4DR,17,Incongruent Ending Positivity,17
+GLM 5.3,Qwen 4 Max,D4DR,18,Unearned Transformations,16
+GLM 5.3,Qwen 4 Max,D4DR,19,Well-earned Lightness or Darkness,18
+GLM 5.3,Qwen 4 Max,D4DR,20,Sentences Flow Naturally,18
+GLM 5.3,Qwen 4 Max,D4DR,21,Overall Reader Engagement,18
+GLM 5.3,Qwen 4 Max,D4DR,22,Overall Impression,18
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,1,Adherence to Instructions,10
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,2,Believable Character Actions,11
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,3,Nuanced Characters,12
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,4,Consistent Voice/Tone of Writing,13
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,5,Imagery and Descriptive Quality,13
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,6,Elegant Prose,11
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,7,Emotionally Engaging,12
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,8,Emotionally Complex,11
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,9,Coherent,10
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,10,Meandering,9
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,11,Weak Dialogue,12
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,12,Tell-Don't-Show,11
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,13,Unsurprising or Uncreative,11
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,14,Amateurish,11
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,15,Purple Prose,10
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,16,Overwrought,11
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,17,Incongruent Ending Positivity,17
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,18,Unearned Transformations,16
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,19,Well-earned Lightness or Darkness,12
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,20,Sentences Flow Naturally,11
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,21,Overall Reader Engagement,11
+Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,22,Overall Impression,11
+Opus 5.5,Qwen 3.8 27B,ERZS,1,Adherence to Instructions,10
+Opus 5.5,Qwen 3.8 27B,ERZS,2,Believable Character Actions,9
+Opus 5.5,Qwen 3.8 27B,ERZS,3,Nuanced Characters,10
+Opus 5.5,Qwen 3.8 27B,ERZS,4,Consistent Voice/Tone of Writing,11
+Opus 5.5,Qwen 3.8 27B,ERZS,5,Imagery and Descriptive Quality,11
+Opus 5.5,Qwen 3.8 27B,ERZS,6,Elegant Prose,10
+Opus 5.5,Qwen 3.8 27B,ERZS,7,Emotionally Engaging,10
+Opus 5.5,Qwen 3.8 27B,ERZS,8,Emotionally Complex,10
+Opus 5.5,Qwen 3.8 27B,ERZS,9,Coherent,7
+Opus 5.5,Qwen 3.8 27B,ERZS,10,Meandering,7
+Opus 5.5,Qwen 3.8 27B,ERZS,11,Weak Dialogue,11
+Opus 5.5,Qwen 3.8 27B,ERZS,12,Tell-Don't-Show,11
+Opus 5.5,Qwen 3.8 27B,ERZS,13,Unsurprising or Uncreative,10
+Opus 5.5,Qwen 3.8 27B,ERZS,14,Amateurish,9
+Opus 5.5,Qwen 3.8 27B,ERZS,15,Purple Prose,12
+Opus 5.5,Qwen 3.8 27B,ERZS,16,Overwrought,12
+Opus 5.5,Qwen 3.8 27B,ERZS,17,Incongruent Ending Positivity,15
+Opus 5.5,Qwen 3.8 27B,ERZS,18,Unearned Transformations,15
+Opus 5.5,Qwen 3.8 27B,ERZS,19,Well-earned Lightness or Darkness,10
+Opus 5.5,Qwen 3.8 27B,ERZS,20,Sentences Flow Naturally,10
+Opus 5.5,Qwen 3.8 27B,ERZS,21,Overall Reader Engagement,9
+Opus 5.5,Qwen 3.8 27B,ERZS,22,Overall Impression,9
+GLM 5.3,Qwen 3.8 27B,ERZS,1,Adherence to Instructions,14
+GLM 5.3,Qwen 3.8 27B,ERZS,2,Believable Character Actions,13
+GLM 5.3,Qwen 3.8 27B,ERZS,3,Nuanced Characters,14
+GLM 5.3,Qwen 3.8 27B,ERZS,4,Consistent Voice/Tone of Writing,15
+GLM 5.3,Qwen 3.8 27B,ERZS,5,Imagery and Descriptive Quality,14
+GLM 5.3,Qwen 3.8 27B,ERZS,6,Elegant Prose,13
+GLM 5.3,Qwen 3.8 27B,ERZS,7,Emotionally Engaging,13
+GLM 5.3,Qwen 3.8 27B,ERZS,8,Emotionally Complex,14
+GLM 5.3,Qwen 3.8 27B,ERZS,9,Coherent,10
+GLM 5.3,Qwen 3.8 27B,ERZS,10,Meandering,13
+GLM 5.3,Qwen 3.8 27B,ERZS,11,Weak Dialogue,14
+GLM 5.3,Qwen 3.8 27B,ERZS,12,Tell-Don't-Show,13
+GLM 5.3,Qwen 3.8 27B,ERZS,13,Unsurprising or Uncreative,13
+GLM 5.3,Qwen 3.8 27B,ERZS,14,Amateurish,12
+GLM 5.3,Qwen 3.8 27B,ERZS,15,Purple Prose,14
+GLM 5.3,Qwen 3.8 27B,ERZS,16,Overwrought,12
+GLM 5.3,Qwen 3.8 27B,ERZS,17,Incongruent Ending Positivity,15
+GLM 5.3,Qwen 3.8 27B,ERZS,18,Unearned Transformations,16
+GLM 5.3,Qwen 3.8 27B,ERZS,19,Well-earned Lightness or Darkness,13
+GLM 5.3,Qwen 3.8 27B,ERZS,20,Sentences Flow Naturally,13
+GLM 5.3,Qwen 3.8 27B,ERZS,21,Overall Reader Engagement,12
+GLM 5.3,Qwen 3.8 27B,ERZS,22,Overall Impression,12
+Meta Muse Spark 1.3,Meta Ember,IUF5,1,Adherence to Instructions,11
+Meta Muse Spark 1.3,Meta Ember,IUF5,2,Believable Character Actions,12
+Meta Muse Spark 1.3,Meta Ember,IUF5,3,Nuanced Characters,13
+Meta Muse Spark 1.3,Meta Ember,IUF5,4,Consistent Voice/Tone of Writing,14
+Meta Muse Spark 1.3,Meta Ember,IUF5,5,Imagery and Descriptive Quality,14
+Meta Muse Spark 1.3,Meta Ember,IUF5,6,Elegant Prose,13
+Meta Muse Spark 1.3,Meta Ember,IUF5,7,Emotionally Engaging,12
+Meta Muse Spark 1.3,Meta Ember,IUF5,8,Emotionally Complex,12
+Meta Muse Spark 1.3,Meta Ember,IUF5,9,Coherent,14
+Meta Muse Spark 1.3,Meta Ember,IUF5,10,Meandering,12
+Meta Muse Spark 1.3,Meta Ember,IUF5,11,Weak Dialogue,14
+Meta Muse Spark 1.3,Meta Ember,IUF5,12,Tell-Don't-Show,12
+Meta Muse Spark 1.3,Meta Ember,IUF5,13,Unsurprising or Uncreative,13
+Meta Muse Spark 1.3,Meta Ember,IUF5,14,Amateurish,13
+Meta Muse Spark 1.3,Meta Ember,IUF5,15,Purple Prose,16
+Meta Muse Spark 1.3,Meta Ember,IUF5,16,Overwrought,15
+Meta Muse Spark 1.3,Meta Ember,IUF5,17,Incongruent Ending Positivity,18
+Meta Muse Spark 1.3,Meta Ember,IUF5,18,Unearned Transformations,16
+Meta Muse Spark 1.3,Meta Ember,IUF5,19,Well-earned Lightness or Darkness,13
+Meta Muse Spark 1.3,Meta Ember,IUF5,20,Sentences Flow Naturally,14
+Meta Muse Spark 1.3,Meta Ember,IUF5,21,Overall Reader Engagement,12
+Meta Muse Spark 1.3,Meta Ember,IUF5,22,Overall Impression,12
+Opus 5.5,Meta Ember,IUF5,1,Adherence to Instructions,16
+Opus 5.5,Meta Ember,IUF5,2,Believable Character Actions,14
+Opus 5.5,Meta Ember,IUF5,3,Nuanced Characters,14
+Opus 5.5,Meta Ember,IUF5,4,Consistent Voice/Tone of Writing,14
+Opus 5.5,Meta Ember,IUF5,5,Imagery and Descriptive Quality,14
+Opus 5.5,Meta Ember,IUF5,6,Elegant Prose,13
+Opus 5.5,Meta Ember,IUF5,7,Emotionally Engaging,13
+Opus 5.5,Meta Ember,IUF5,8,Emotionally Complex,14
+Opus 5.5,Meta Ember,IUF5,9,Coherent,14
+Opus 5.5,Meta Ember,IUF5,10,Meandering,13
+Opus 5.5,Meta Ember,IUF5,11,Weak Dialogue,14
+Opus 5.5,Meta Ember,IUF5,12,Tell-Don't-Show,12
+Opus 5.5,Meta Ember,IUF5,13,Unsurprising or Uncreative,14
+Opus 5.5,Meta Ember,IUF5,14,Amateurish,13
+Opus 5.5,Meta Ember,IUF5,15,Purple Prose,16
+Opus 5.5,Meta Ember,IUF5,16,Overwrought,16
+Opus 5.5,Meta Ember,IUF5,17,Incongruent Ending Positivity,17
+Opus 5.5,Meta Ember,IUF5,18,Unearned Transformations,17
+Opus 5.5,Meta Ember,IUF5,19,Well-earned Lightness or Darkness,14
+Opus 5.5,Meta Ember,IUF5,20,Sentences Flow Naturally,13
+Opus 5.5,Meta Ember,IUF5,21,Overall Reader Engagement,13
+Opus 5.5,Meta Ember,IUF5,22,Overall Impression,13
+GLM 5.3,Meta Ember,IUF5,1,Adherence to Instructions,18
+GLM 5.3,Meta Ember,IUF5,2,Believable Character Actions,15
+GLM 5.3,Meta Ember,IUF5,3,Nuanced Characters,17
+GLM 5.3,Meta Ember,IUF5,4,Consistent Voice/Tone of Writing,17
+GLM 5.3,Meta Ember,IUF5,5,Imagery and Descriptive Quality,16
+GLM 5.3,Meta Ember,IUF5,6,Elegant Prose,16
+GLM 5.3,Meta Ember,IUF5,7,Emotionally Engaging,16
+GLM 5.3,Meta Ember,IUF5,8,Emotionally Complex,17
+GLM 5.3,Meta Ember,IUF5,9,Coherent,16
+GLM 5.3,Meta Ember,IUF5,10,Meandering,15
+GLM 5.3,Meta Ember,IUF5,11,Weak Dialogue,16
+GLM 5.3,Meta Ember,IUF5,12,Tell-Don't-Show,15
+GLM 5.3,Meta Ember,IUF5,13,Unsurprising or Uncreative,15
+GLM 5.3,Meta Ember,IUF5,14,Amateurish,16
+GLM 5.3,Meta Ember,IUF5,15,Purple Prose,18
+GLM 5.3,Meta Ember,IUF5,16,Overwrought,16
+GLM 5.3,Meta Ember,IUF5,17,Incongruent Ending Positivity,17
+GLM 5.3,Meta Ember,IUF5,18,Unearned Transformations,18
+GLM 5.3,Meta Ember,IUF5,19,Well-earned Lightness or Darkness,16
+GLM 5.3,Meta Ember,IUF5,20,Sentences Flow Naturally,16
+GLM 5.3,Meta Ember,IUF5,21,Overall Reader Engagement,16
+GLM 5.3,Meta Ember,IUF5,22,Overall Impression,16
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,1,Adherence to Instructions,15
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,2,Believable Character Actions,15
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,3,Nuanced Characters,13
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,4,Consistent Voice/Tone of Writing,15
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,5,Imagery and Descriptive Quality,14
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,6,Elegant Prose,14
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,7,Emotionally Engaging,13
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,8,Emotionally Complex,12
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,9,Coherent,15
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,10,Meandering,14
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,11,Weak Dialogue,15
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,12,Tell-Don't-Show,14
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,13,Unsurprising or Uncreative,13
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,14,Amateurish,14
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,15,Purple Prose,17
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,16,Overwrought,17
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,17,Incongruent Ending Positivity,17
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,18,Unearned Transformations,17
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,19,Well-earned Lightness or Darkness,13
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,20,Sentences Flow Naturally,15
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,21,Overall Reader Engagement,13
+Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,22,Overall Impression,13
+Opus 5.5,Opus 4.6 Max,JKSZ,1,Adherence to Instructions,17
+Opus 5.5,Opus 4.6 Max,JKSZ,2,Believable Character Actions,16
+Opus 5.5,Opus 4.6 Max,JKSZ,3,Nuanced Characters,14
+Opus 5.5,Opus 4.6 Max,JKSZ,4,Consistent Voice/Tone of Writing,16
+Opus 5.5,Opus 4.6 Max,JKSZ,5,Imagery and Descriptive Quality,14
+Opus 5.5,Opus 4.6 Max,JKSZ,6,Elegant Prose,14
+Opus 5.5,Opus 4.6 Max,JKSZ,7,Emotionally Engaging,14
+Opus 5.5,Opus 4.6 Max,JKSZ,8,Emotionally Complex,14
+Opus 5.5,Opus 4.6 Max,JKSZ,9,Coherent,16
+Opus 5.5,Opus 4.6 Max,JKSZ,10,Meandering,15
+Opus 5.5,Opus 4.6 Max,JKSZ,11,Weak Dialogue,15
+Opus 5.5,Opus 4.6 Max,JKSZ,12,Tell-Don't-Show,15
+Opus 5.5,Opus 4.6 Max,JKSZ,13,Unsurprising or Uncreative,12
+Opus 5.5,Opus 4.6 Max,JKSZ,14,Amateurish,15
+Opus 5.5,Opus 4.6 Max,JKSZ,15,Purple Prose,18
+Opus 5.5,Opus 4.6 Max,JKSZ,16,Overwrought,18
+Opus 5.5,Opus 4.6 Max,JKSZ,17,Incongruent Ending Positivity,17
+Opus 5.5,Opus 4.6 Max,JKSZ,18,Unearned Transformations,17
+Opus 5.5,Opus 4.6 Max,JKSZ,19,Well-earned Lightness or Darkness,15
+Opus 5.5,Opus 4.6 Max,JKSZ,20,Sentences Flow Naturally,15
+Opus 5.5,Opus 4.6 Max,JKSZ,21,Overall Reader Engagement,14
+Opus 5.5,Opus 4.6 Max,JKSZ,22,Overall Impression,14
+GLM 5.3,Opus 4.6 Max,JKSZ,1,Adherence to Instructions,18
+GLM 5.3,Opus 4.6 Max,JKSZ,2,Believable Character Actions,17
+GLM 5.3,Opus 4.6 Max,JKSZ,3,Nuanced Characters,15
+GLM 5.3,Opus 4.6 Max,JKSZ,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Opus 4.6 Max,JKSZ,5,Imagery and Descriptive Quality,15
+GLM 5.3,Opus 4.6 Max,JKSZ,6,Elegant Prose,16
+GLM 5.3,Opus 4.6 Max,JKSZ,7,Emotionally Engaging,15
+GLM 5.3,Opus 4.6 Max,JKSZ,8,Emotionally Complex,15
+GLM 5.3,Opus 4.6 Max,JKSZ,9,Coherent,17
+GLM 5.3,Opus 4.6 Max,JKSZ,10,Meandering,16
+GLM 5.3,Opus 4.6 Max,JKSZ,11,Weak Dialogue,16
+GLM 5.3,Opus 4.6 Max,JKSZ,12,Tell-Don't-Show,14
+GLM 5.3,Opus 4.6 Max,JKSZ,13,Unsurprising or Uncreative,13
+GLM 5.3,Opus 4.6 Max,JKSZ,14,Amateurish,16
+GLM 5.3,Opus 4.6 Max,JKSZ,15,Purple Prose,18
+GLM 5.3,Opus 4.6 Max,JKSZ,16,Overwrought,17
+GLM 5.3,Opus 4.6 Max,JKSZ,17,Incongruent Ending Positivity,18
+GLM 5.3,Opus 4.6 Max,JKSZ,18,Unearned Transformations,19
+GLM 5.3,Opus 4.6 Max,JKSZ,19,Well-earned Lightness or Darkness,16
+GLM 5.3,Opus 4.6 Max,JKSZ,20,Sentences Flow Naturally,17
+GLM 5.3,Opus 4.6 Max,JKSZ,21,Overall Reader Engagement,15
+GLM 5.3,Opus 4.6 Max,JKSZ,22,Overall Impression,16
+Meta Muse Spark 1.3,Luna 6,KFEB,1,Adherence to Instructions,5
+Meta Muse Spark 1.3,Luna 6,KFEB,2,Believable Character Actions,15
+Meta Muse Spark 1.3,Luna 6,KFEB,3,Nuanced Characters,15
+Meta Muse Spark 1.3,Luna 6,KFEB,4,Consistent Voice/Tone of Writing,15
+Meta Muse Spark 1.3,Luna 6,KFEB,5,Imagery and Descriptive Quality,14
+Meta Muse Spark 1.3,Luna 6,KFEB,6,Elegant Prose,14
+Meta Muse Spark 1.3,Luna 6,KFEB,7,Emotionally Engaging,14
+Meta Muse Spark 1.3,Luna 6,KFEB,8,Emotionally Complex,15
+Meta Muse Spark 1.3,Luna 6,KFEB,9,Coherent,8
+Meta Muse Spark 1.3,Luna 6,KFEB,10,Meandering,15
+Meta Muse Spark 1.3,Luna 6,KFEB,11,Weak Dialogue,13
+Meta Muse Spark 1.3,Luna 6,KFEB,12,Tell-Don't-Show,12
+Meta Muse Spark 1.3,Luna 6,KFEB,13,Unsurprising or Uncreative,14
+Meta Muse Spark 1.3,Luna 6,KFEB,14,Amateurish,16
+Meta Muse Spark 1.3,Luna 6,KFEB,15,Purple Prose,15
+Meta Muse Spark 1.3,Luna 6,KFEB,16,Overwrought,17
+Meta Muse Spark 1.3,Luna 6,KFEB,17,Incongruent Ending Positivity,16
+Meta Muse Spark 1.3,Luna 6,KFEB,18,Unearned Transformations,14
+Meta Muse Spark 1.3,Luna 6,KFEB,19,Well-earned Lightness or Darkness,15
+Meta Muse Spark 1.3,Luna 6,KFEB,20,Sentences Flow Naturally,13
+Meta Muse Spark 1.3,Luna 6,KFEB,21,Overall Reader Engagement,13
+Meta Muse Spark 1.3,Luna 6,KFEB,22,Overall Impression,15
+Opus 5.5,Luna 6,KFEB,1,Adherence to Instructions,11
+Opus 5.5,Luna 6,KFEB,2,Believable Character Actions,16
+Opus 5.5,Luna 6,KFEB,3,Nuanced Characters,14
+Opus 5.5,Luna 6,KFEB,4,Consistent Voice/Tone of Writing,15
+Opus 5.5,Luna 6,KFEB,5,Imagery and Descriptive Quality,13
+Opus 5.5,Luna 6,KFEB,6,Elegant Prose,13
+Opus 5.5,Luna 6,KFEB,7,Emotionally Engaging,14
+Opus 5.5,Luna 6,KFEB,8,Emotionally Complex,14
+Opus 5.5,Luna 6,KFEB,9,Coherent,16
+Opus 5.5,Luna 6,KFEB,10,Meandering,11
+Opus 5.5,Luna 6,KFEB,11,Weak Dialogue,14
+Opus 5.5,Luna 6,KFEB,12,Tell-Don't-Show,14
+Opus 5.5,Luna 6,KFEB,13,Unsurprising or Uncreative,12
+Opus 5.5,Luna 6,KFEB,14,Amateurish,14
+Opus 5.5,Luna 6,KFEB,15,Purple Prose,18
+Opus 5.5,Luna 6,KFEB,16,Overwrought,18
+Opus 5.5,Luna 6,KFEB,17,Incongruent Ending Positivity,16
+Opus 5.5,Luna 6,KFEB,18,Unearned Transformations,17
+Opus 5.5,Luna 6,KFEB,19,Well-earned Lightness or Darkness,14
+Opus 5.5,Luna 6,KFEB,20,Sentences Flow Naturally,14
+Opus 5.5,Luna 6,KFEB,21,Overall Reader Engagement,13
+Opus 5.5,Luna 6,KFEB,22,Overall Impression,13
+GLM 5.3,Luna 6,KFEB,1,Adherence to Instructions,13
+GLM 5.3,Luna 6,KFEB,2,Believable Character Actions,16
+GLM 5.3,Luna 6,KFEB,3,Nuanced Characters,15
+GLM 5.3,Luna 6,KFEB,4,Consistent Voice/Tone of Writing,17
+GLM 5.3,Luna 6,KFEB,5,Imagery and Descriptive Quality,15
+GLM 5.3,Luna 6,KFEB,6,Elegant Prose,15
+GLM 5.3,Luna 6,KFEB,7,Emotionally Engaging,15
+GLM 5.3,Luna 6,KFEB,8,Emotionally Complex,15
+GLM 5.3,Luna 6,KFEB,9,Coherent,16
+GLM 5.3,Luna 6,KFEB,10,Meandering,12
+GLM 5.3,Luna 6,KFEB,11,Weak Dialogue,15
+GLM 5.3,Luna 6,KFEB,12,Tell-Don't-Show,11
+GLM 5.3,Luna 6,KFEB,13,Unsurprising or Uncreative,12
+GLM 5.3,Luna 6,KFEB,14,Amateurish,13
+GLM 5.3,Luna 6,KFEB,15,Purple Prose,18
+GLM 5.3,Luna 6,KFEB,16,Overwrought,15
+GLM 5.3,Luna 6,KFEB,17,Incongruent Ending Positivity,17
+GLM 5.3,Luna 6,KFEB,18,Unearned Transformations,17
+GLM 5.3,Luna 6,KFEB,19,Well-earned Lightness or Darkness,16
+GLM 5.3,Luna 6,KFEB,20,Sentences Flow Naturally,16
+GLM 5.3,Luna 6,KFEB,21,Overall Reader Engagement,15
+GLM 5.3,Luna 6,KFEB,22,Overall Impression,15
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,1,Adherence to Instructions,18
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,2,Believable Character Actions,16
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,3,Nuanced Characters,16
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,4,Consistent Voice/Tone of Writing,17
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,5,Imagery and Descriptive Quality,17
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,6,Elegant Prose,16
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,7,Emotionally Engaging,17
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,8,Emotionally Complex,15
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,9,Coherent,17
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,10,Meandering,16
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,11,Weak Dialogue,17
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,12,Tell-Don't-Show,15
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,13,Unsurprising or Uncreative,15
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,14,Amateurish,16
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,15,Purple Prose,17
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,16,Overwrought,15
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,17,Incongruent Ending Positivity,12
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,18,Unearned Transformations,10
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,19,Well-earned Lightness or Darkness,14
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,20,Sentences Flow Naturally,17
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,21,Overall Reader Engagement,16
+Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,22,Overall Impression,15
+Opus 5.5,Kimi K3.1 Pro,KYQJ,1,Adherence to Instructions,16
+Opus 5.5,Kimi K3.1 Pro,KYQJ,2,Believable Character Actions,16
+Opus 5.5,Kimi K3.1 Pro,KYQJ,3,Nuanced Characters,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,4,Consistent Voice/Tone of Writing,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,5,Imagery and Descriptive Quality,16
+Opus 5.5,Kimi K3.1 Pro,KYQJ,6,Elegant Prose,16
+Opus 5.5,Kimi K3.1 Pro,KYQJ,7,Emotionally Engaging,18
+Opus 5.5,Kimi K3.1 Pro,KYQJ,8,Emotionally Complex,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,9,Coherent,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,10,Meandering,16
+Opus 5.5,Kimi K3.1 Pro,KYQJ,11,Weak Dialogue,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,12,Tell-Don't-Show,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,13,Unsurprising or Uncreative,16
+Opus 5.5,Kimi K3.1 Pro,KYQJ,14,Amateurish,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,15,Purple Prose,18
+Opus 5.5,Kimi K3.1 Pro,KYQJ,16,Overwrought,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,17,Incongruent Ending Positivity,15
+Opus 5.5,Kimi K3.1 Pro,KYQJ,18,Unearned Transformations,15
+Opus 5.5,Kimi K3.1 Pro,KYQJ,19,Well-earned Lightness or Darkness,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,20,Sentences Flow Naturally,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,21,Overall Reader Engagement,17
+Opus 5.5,Kimi K3.1 Pro,KYQJ,22,Overall Impression,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,1,Adherence to Instructions,19
+GLM 5.3,Kimi K3.1 Pro,KYQJ,2,Believable Character Actions,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,3,Nuanced Characters,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Kimi K3.1 Pro,KYQJ,5,Imagery and Descriptive Quality,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,6,Elegant Prose,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,7,Emotionally Engaging,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,8,Emotionally Complex,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,9,Coherent,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,10,Meandering,16
+GLM 5.3,Kimi K3.1 Pro,KYQJ,11,Weak Dialogue,18
+GLM 5.3,Kimi K3.1 Pro,KYQJ,12,Tell-Don't-Show,16
+GLM 5.3,Kimi K3.1 Pro,KYQJ,13,Unsurprising or Uncreative,14
+GLM 5.3,Kimi K3.1 Pro,KYQJ,14,Amateurish,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,15,Purple Prose,18
+GLM 5.3,Kimi K3.1 Pro,KYQJ,16,Overwrought,16
+GLM 5.3,Kimi K3.1 Pro,KYQJ,17,Incongruent Ending Positivity,14
+GLM 5.3,Kimi K3.1 Pro,KYQJ,18,Unearned Transformations,14
+GLM 5.3,Kimi K3.1 Pro,KYQJ,19,Well-earned Lightness or Darkness,16
+GLM 5.3,Kimi K3.1 Pro,KYQJ,20,Sentences Flow Naturally,18
+GLM 5.3,Kimi K3.1 Pro,KYQJ,21,Overall Reader Engagement,17
+GLM 5.3,Kimi K3.1 Pro,KYQJ,22,Overall Impression,17
+Meta Muse Spark 1.3,Opus 5,LD9O,1,Adherence to Instructions,19
+Meta Muse Spark 1.3,Opus 5,LD9O,2,Believable Character Actions,19
+Meta Muse Spark 1.3,Opus 5,LD9O,3,Nuanced Characters,19
+Meta Muse Spark 1.3,Opus 5,LD9O,4,Consistent Voice/Tone of Writing,19
+Meta Muse Spark 1.3,Opus 5,LD9O,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,Opus 5,LD9O,6,Elegant Prose,18
+Meta Muse Spark 1.3,Opus 5,LD9O,7,Emotionally Engaging,19
+Meta Muse Spark 1.3,Opus 5,LD9O,8,Emotionally Complex,19
+Meta Muse Spark 1.3,Opus 5,LD9O,9,Coherent,19
+Meta Muse Spark 1.3,Opus 5,LD9O,10,Meandering,18
+Meta Muse Spark 1.3,Opus 5,LD9O,11,Weak Dialogue,19
+Meta Muse Spark 1.3,Opus 5,LD9O,12,Tell-Don't-Show,18
+Meta Muse Spark 1.3,Opus 5,LD9O,13,Unsurprising or Uncreative,18
+Meta Muse Spark 1.3,Opus 5,LD9O,14,Amateurish,19
+Meta Muse Spark 1.3,Opus 5,LD9O,15,Purple Prose,19
+Meta Muse Spark 1.3,Opus 5,LD9O,16,Overwrought,18
+Meta Muse Spark 1.3,Opus 5,LD9O,17,Incongruent Ending Positivity,19
+Meta Muse Spark 1.3,Opus 5,LD9O,18,Unearned Transformations,19
+Meta Muse Spark 1.3,Opus 5,LD9O,19,Well-earned Lightness or Darkness,19
+Meta Muse Spark 1.3,Opus 5,LD9O,20,Sentences Flow Naturally,19
+Meta Muse Spark 1.3,Opus 5,LD9O,21,Overall Reader Engagement,19
+Meta Muse Spark 1.3,Opus 5,LD9O,22,Overall Impression,19
+Opus 5.5,Opus 5,LD9O,1,Adherence to Instructions,18
+Opus 5.5,Opus 5,LD9O,2,Believable Character Actions,17
+Opus 5.5,Opus 5,LD9O,3,Nuanced Characters,17
+Opus 5.5,Opus 5,LD9O,4,Consistent Voice/Tone of Writing,17
+Opus 5.5,Opus 5,LD9O,5,Imagery and Descriptive Quality,17
+Opus 5.5,Opus 5,LD9O,6,Elegant Prose,16
+Opus 5.5,Opus 5,LD9O,7,Emotionally Engaging,17
+Opus 5.5,Opus 5,LD9O,8,Emotionally Complex,17
+Opus 5.5,Opus 5,LD9O,9,Coherent,17
+Opus 5.5,Opus 5,LD9O,10,Meandering,15
+Opus 5.5,Opus 5,LD9O,11,Weak Dialogue,17
+Opus 5.5,Opus 5,LD9O,12,Tell-Don't-Show,16
+Opus 5.5,Opus 5,LD9O,13,Unsurprising or Uncreative,16
+Opus 5.5,Opus 5,LD9O,14,Amateurish,17
+Opus 5.5,Opus 5,LD9O,15,Purple Prose,17
+Opus 5.5,Opus 5,LD9O,16,Overwrought,16
+Opus 5.5,Opus 5,LD9O,17,Incongruent Ending Positivity,18
+Opus 5.5,Opus 5,LD9O,18,Unearned Transformations,18
+Opus 5.5,Opus 5,LD9O,19,Well-earned Lightness or Darkness,17
+Opus 5.5,Opus 5,LD9O,20,Sentences Flow Naturally,16
+Opus 5.5,Opus 5,LD9O,21,Overall Reader Engagement,17
+Opus 5.5,Opus 5,LD9O,22,Overall Impression,17
+GLM 5.3,Opus 5,LD9O,1,Adherence to Instructions,19
+GLM 5.3,Opus 5,LD9O,2,Believable Character Actions,19
+GLM 5.3,Opus 5,LD9O,3,Nuanced Characters,18
+GLM 5.3,Opus 5,LD9O,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Opus 5,LD9O,5,Imagery and Descriptive Quality,17
+GLM 5.3,Opus 5,LD9O,6,Elegant Prose,18
+GLM 5.3,Opus 5,LD9O,7,Emotionally Engaging,18
+GLM 5.3,Opus 5,LD9O,8,Emotionally Complex,18
+GLM 5.3,Opus 5,LD9O,9,Coherent,18
+GLM 5.3,Opus 5,LD9O,10,Meandering,16
+GLM 5.3,Opus 5,LD9O,11,Weak Dialogue,18
+GLM 5.3,Opus 5,LD9O,12,Tell-Don't-Show,17
+GLM 5.3,Opus 5,LD9O,13,Unsurprising or Uncreative,15
+GLM 5.3,Opus 5,LD9O,14,Amateurish,18
+GLM 5.3,Opus 5,LD9O,15,Purple Prose,18
+GLM 5.3,Opus 5,LD9O,16,Overwrought,16
+GLM 5.3,Opus 5,LD9O,17,Incongruent Ending Positivity,18
+GLM 5.3,Opus 5,LD9O,18,Unearned Transformations,18
+GLM 5.3,Opus 5,LD9O,19,Well-earned Lightness or Darkness,18
+GLM 5.3,Opus 5,LD9O,20,Sentences Flow Naturally,18
+GLM 5.3,Opus 5,LD9O,21,Overall Reader Engagement,18
+GLM 5.3,Opus 5,LD9O,22,Overall Impression,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,1,Adherence to Instructions,5
+Meta Muse Spark 1.3,GPT 5.5,PRFK,2,Believable Character Actions,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,3,Nuanced Characters,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,4,Consistent Voice/Tone of Writing,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,6,Elegant Prose,17
+Meta Muse Spark 1.3,GPT 5.5,PRFK,7,Emotionally Engaging,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,8,Emotionally Complex,17
+Meta Muse Spark 1.3,GPT 5.5,PRFK,9,Coherent,17
+Meta Muse Spark 1.3,GPT 5.5,PRFK,10,Meandering,13
+Meta Muse Spark 1.3,GPT 5.5,PRFK,11,Weak Dialogue,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,12,Tell-Don't-Show,17
+Meta Muse Spark 1.3,GPT 5.5,PRFK,13,Unsurprising or Uncreative,17
+Meta Muse Spark 1.3,GPT 5.5,PRFK,14,Amateurish,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,15,Purple Prose,17
+Meta Muse Spark 1.3,GPT 5.5,PRFK,16,Overwrought,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,17,Incongruent Ending Positivity,19
+Meta Muse Spark 1.3,GPT 5.5,PRFK,18,Unearned Transformations,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,19,Well-earned Lightness or Darkness,18
+Meta Muse Spark 1.3,GPT 5.5,PRFK,20,Sentences Flow Naturally,17
+Meta Muse Spark 1.3,GPT 5.5,PRFK,21,Overall Reader Engagement,17
+Meta Muse Spark 1.3,GPT 5.5,PRFK,22,Overall Impression,17
+Opus 5.5,GPT 5.5,PRFK,1,Adherence to Instructions,12
+Opus 5.5,GPT 5.5,PRFK,2,Believable Character Actions,14
+Opus 5.5,GPT 5.5,PRFK,3,Nuanced Characters,16
+Opus 5.5,GPT 5.5,PRFK,4,Consistent Voice/Tone of Writing,16
+Opus 5.5,GPT 5.5,PRFK,5,Imagery and Descriptive Quality,15
+Opus 5.5,GPT 5.5,PRFK,6,Elegant Prose,15
+Opus 5.5,GPT 5.5,PRFK,7,Emotionally Engaging,17
+Opus 5.5,GPT 5.5,PRFK,8,Emotionally Complex,16
+Opus 5.5,GPT 5.5,PRFK,9,Coherent,16
+Opus 5.5,GPT 5.5,PRFK,10,Meandering,13
+Opus 5.5,GPT 5.5,PRFK,11,Weak Dialogue,15
+Opus 5.5,GPT 5.5,PRFK,12,Tell-Don't-Show,13
+Opus 5.5,GPT 5.5,PRFK,13,Unsurprising or Uncreative,14
+Opus 5.5,GPT 5.5,PRFK,14,Amateurish,15
+Opus 5.5,GPT 5.5,PRFK,15,Purple Prose,15
+Opus 5.5,GPT 5.5,PRFK,16,Overwrought,15
+Opus 5.5,GPT 5.5,PRFK,17,Incongruent Ending Positivity,14
+Opus 5.5,GPT 5.5,PRFK,18,Unearned Transformations,15
+Opus 5.5,GPT 5.5,PRFK,19,Well-earned Lightness or Darkness,15
+Opus 5.5,GPT 5.5,PRFK,20,Sentences Flow Naturally,15
+Opus 5.5,GPT 5.5,PRFK,21,Overall Reader Engagement,16
+Opus 5.5,GPT 5.5,PRFK,22,Overall Impression,15
+GLM 5.3,GPT 5.5,PRFK,1,Adherence to Instructions,13
+GLM 5.3,GPT 5.5,PRFK,2,Believable Character Actions,16
+GLM 5.3,GPT 5.5,PRFK,3,Nuanced Characters,17
+GLM 5.3,GPT 5.5,PRFK,4,Consistent Voice/Tone of Writing,17
+GLM 5.3,GPT 5.5,PRFK,5,Imagery and Descriptive Quality,16
+GLM 5.3,GPT 5.5,PRFK,6,Elegant Prose,16
+GLM 5.3,GPT 5.5,PRFK,7,Emotionally Engaging,17
+GLM 5.3,GPT 5.5,PRFK,8,Emotionally Complex,17
+GLM 5.3,GPT 5.5,PRFK,9,Coherent,17
+GLM 5.3,GPT 5.5,PRFK,10,Meandering,14
+GLM 5.3,GPT 5.5,PRFK,11,Weak Dialogue,17
+GLM 5.3,GPT 5.5,PRFK,12,Tell-Don't-Show,14
+GLM 5.3,GPT 5.5,PRFK,13,Unsurprising or Uncreative,14
+GLM 5.3,GPT 5.5,PRFK,14,Amateurish,16
+GLM 5.3,GPT 5.5,PRFK,15,Purple Prose,18
+GLM 5.3,GPT 5.5,PRFK,16,Overwrought,15
+GLM 5.3,GPT 5.5,PRFK,17,Incongruent Ending Positivity,17
+GLM 5.3,GPT 5.5,PRFK,18,Unearned Transformations,17
+GLM 5.3,GPT 5.5,PRFK,19,Well-earned Lightness or Darkness,17
+GLM 5.3,GPT 5.5,PRFK,20,Sentences Flow Naturally,16
+GLM 5.3,GPT 5.5,PRFK,21,Overall Reader Engagement,17
+GLM 5.3,GPT 5.5,PRFK,22,Overall Impression,17
+Meta Muse Spark 1.3,Astra 6.2,QGGU,1,Adherence to Instructions,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,2,Believable Character Actions,20
+Meta Muse Spark 1.3,Astra 6.2,QGGU,3,Nuanced Characters,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,4,Consistent Voice/Tone of Writing,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,Astra 6.2,QGGU,6,Elegant Prose,18
+Meta Muse Spark 1.3,Astra 6.2,QGGU,7,Emotionally Engaging,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,8,Emotionally Complex,18
+Meta Muse Spark 1.3,Astra 6.2,QGGU,9,Coherent,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,10,Meandering,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,11,Weak Dialogue,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,12,Tell-Don't-Show,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,13,Unsurprising or Uncreative,18
+Meta Muse Spark 1.3,Astra 6.2,QGGU,14,Amateurish,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,15,Purple Prose,20
+Meta Muse Spark 1.3,Astra 6.2,QGGU,16,Overwrought,20
+Meta Muse Spark 1.3,Astra 6.2,QGGU,17,Incongruent Ending Positivity,20
+Meta Muse Spark 1.3,Astra 6.2,QGGU,18,Unearned Transformations,20
+Meta Muse Spark 1.3,Astra 6.2,QGGU,19,Well-earned Lightness or Darkness,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,20,Sentences Flow Naturally,19
+Meta Muse Spark 1.3,Astra 6.2,QGGU,21,Overall Reader Engagement,18
+Meta Muse Spark 1.3,Astra 6.2,QGGU,22,Overall Impression,19
+Opus 5.5,Astra 6.2,QGGU,1,Adherence to Instructions,18
+Opus 5.5,Astra 6.2,QGGU,2,Believable Character Actions,18
+Opus 5.5,Astra 6.2,QGGU,3,Nuanced Characters,17
+Opus 5.5,Astra 6.2,QGGU,4,Consistent Voice/Tone of Writing,18
+Opus 5.5,Astra 6.2,QGGU,5,Imagery and Descriptive Quality,18
+Opus 5.5,Astra 6.2,QGGU,6,Elegant Prose,18
+Opus 5.5,Astra 6.2,QGGU,7,Emotionally Engaging,16
+Opus 5.5,Astra 6.2,QGGU,8,Emotionally Complex,17
+Opus 5.5,Astra 6.2,QGGU,9,Coherent,17
+Opus 5.5,Astra 6.2,QGGU,10,Meandering,17
+Opus 5.5,Astra 6.2,QGGU,11,Weak Dialogue,18
+Opus 5.5,Astra 6.2,QGGU,12,Tell-Don't-Show,18
+Opus 5.5,Astra 6.2,QGGU,13,Unsurprising or Uncreative,17
+Opus 5.5,Astra 6.2,QGGU,14,Amateurish,18
+Opus 5.5,Astra 6.2,QGGU,15,Purple Prose,18
+Opus 5.5,Astra 6.2,QGGU,16,Overwrought,18
+Opus 5.5,Astra 6.2,QGGU,17,Incongruent Ending Positivity,18
+Opus 5.5,Astra 6.2,QGGU,18,Unearned Transformations,18
+Opus 5.5,Astra 6.2,QGGU,19,Well-earned Lightness or Darkness,17
+Opus 5.5,Astra 6.2,QGGU,20,Sentences Flow Naturally,17
+Opus 5.5,Astra 6.2,QGGU,21,Overall Reader Engagement,17
+Opus 5.5,Astra 6.2,QGGU,22,Overall Impression,17
+GLM 5.3,Astra 6.2,QGGU,1,Adherence to Instructions,19
+GLM 5.3,Astra 6.2,QGGU,2,Believable Character Actions,19
+GLM 5.3,Astra 6.2,QGGU,3,Nuanced Characters,18
+GLM 5.3,Astra 6.2,QGGU,4,Consistent Voice/Tone of Writing,19
+GLM 5.3,Astra 6.2,QGGU,5,Imagery and Descriptive Quality,18
+GLM 5.3,Astra 6.2,QGGU,6,Elegant Prose,18
+GLM 5.3,Astra 6.2,QGGU,7,Emotionally Engaging,17
+GLM 5.3,Astra 6.2,QGGU,8,Emotionally Complex,18
+GLM 5.3,Astra 6.2,QGGU,9,Coherent,19
+GLM 5.3,Astra 6.2,QGGU,10,Meandering,17
+GLM 5.3,Astra 6.2,QGGU,11,Weak Dialogue,19
+GLM 5.3,Astra 6.2,QGGU,12,Tell-Don't-Show,19
+GLM 5.3,Astra 6.2,QGGU,13,Unsurprising or Uncreative,16
+GLM 5.3,Astra 6.2,QGGU,14,Amateurish,19
+GLM 5.3,Astra 6.2,QGGU,15,Purple Prose,19
+GLM 5.3,Astra 6.2,QGGU,16,Overwrought,19
+GLM 5.3,Astra 6.2,QGGU,17,Incongruent Ending Positivity,19
+GLM 5.3,Astra 6.2,QGGU,18,Unearned Transformations,20
+GLM 5.3,Astra 6.2,QGGU,19,Well-earned Lightness or Darkness,18
+GLM 5.3,Astra 6.2,QGGU,20,Sentences Flow Naturally,18
+GLM 5.3,Astra 6.2,QGGU,21,Overall Reader Engagement,18
+GLM 5.3,Astra 6.2,QGGU,22,Overall Impression,18
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,1,Adherence to Instructions,16
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,2,Believable Character Actions,14
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,3,Nuanced Characters,15
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,4,Consistent Voice/Tone of Writing,16
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,5,Imagery and Descriptive Quality,16
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,6,Elegant Prose,15
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,7,Emotionally Engaging,15
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,8,Emotionally Complex,14
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,9,Coherent,13
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,10,Meandering,13
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,11,Weak Dialogue,16
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,12,Tell-Don't-Show,15
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,13,Unsurprising or Uncreative,14
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,14,Amateurish,16
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,15,Purple Prose,17
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,16,Overwrought,16
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,17,Incongruent Ending Positivity,18
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,18,Unearned Transformations,17
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,19,Well-earned Lightness or Darkness,15
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,20,Sentences Flow Naturally,16
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,21,Overall Reader Engagement,15
+Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,22,Overall Impression,15
+Opus 5.5,GPT 5.6 Sol,R06I,1,Adherence to Instructions,18
+Opus 5.5,GPT 5.6 Sol,R06I,2,Believable Character Actions,17
+Opus 5.5,GPT 5.6 Sol,R06I,3,Nuanced Characters,16
+Opus 5.5,GPT 5.6 Sol,R06I,4,Consistent Voice/Tone of Writing,17
+Opus 5.5,GPT 5.6 Sol,R06I,5,Imagery and Descriptive Quality,15
+Opus 5.5,GPT 5.6 Sol,R06I,6,Elegant Prose,16
+Opus 5.5,GPT 5.6 Sol,R06I,7,Emotionally Engaging,15
+Opus 5.5,GPT 5.6 Sol,R06I,8,Emotionally Complex,16
+Opus 5.5,GPT 5.6 Sol,R06I,9,Coherent,17
+Opus 5.5,GPT 5.6 Sol,R06I,10,Meandering,16
+Opus 5.5,GPT 5.6 Sol,R06I,11,Weak Dialogue,17
+Opus 5.5,GPT 5.6 Sol,R06I,12,Tell-Don't-Show,17
+Opus 5.5,GPT 5.6 Sol,R06I,13,Unsurprising or Uncreative,15
+Opus 5.5,GPT 5.6 Sol,R06I,14,Amateurish,17
+Opus 5.5,GPT 5.6 Sol,R06I,15,Purple Prose,18
+Opus 5.5,GPT 5.6 Sol,R06I,16,Overwrought,18
+Opus 5.5,GPT 5.6 Sol,R06I,17,Incongruent Ending Positivity,17
+Opus 5.5,GPT 5.6 Sol,R06I,18,Unearned Transformations,18
+Opus 5.5,GPT 5.6 Sol,R06I,19,Well-earned Lightness or Darkness,16
+Opus 5.5,GPT 5.6 Sol,R06I,20,Sentences Flow Naturally,16
+Opus 5.5,GPT 5.6 Sol,R06I,21,Overall Reader Engagement,15
+Opus 5.5,GPT 5.6 Sol,R06I,22,Overall Impression,16
+GLM 5.3,GPT 5.6 Sol,R06I,1,Adherence to Instructions,18
+GLM 5.3,GPT 5.6 Sol,R06I,2,Believable Character Actions,17
+GLM 5.3,GPT 5.6 Sol,R06I,3,Nuanced Characters,16
+GLM 5.3,GPT 5.6 Sol,R06I,4,Consistent Voice/Tone of Writing,17
+GLM 5.3,GPT 5.6 Sol,R06I,5,Imagery and Descriptive Quality,15
+GLM 5.3,GPT 5.6 Sol,R06I,6,Elegant Prose,16
+GLM 5.3,GPT 5.6 Sol,R06I,7,Emotionally Engaging,16
+GLM 5.3,GPT 5.6 Sol,R06I,8,Emotionally Complex,16
+GLM 5.3,GPT 5.6 Sol,R06I,9,Coherent,17
+GLM 5.3,GPT 5.6 Sol,R06I,10,Meandering,15
+GLM 5.3,GPT 5.6 Sol,R06I,11,Weak Dialogue,16
+GLM 5.3,GPT 5.6 Sol,R06I,12,Tell-Don't-Show,14
+GLM 5.3,GPT 5.6 Sol,R06I,13,Unsurprising or Uncreative,13
+GLM 5.3,GPT 5.6 Sol,R06I,14,Amateurish,16
+GLM 5.3,GPT 5.6 Sol,R06I,15,Purple Prose,18
+GLM 5.3,GPT 5.6 Sol,R06I,16,Overwrought,16
+GLM 5.3,GPT 5.6 Sol,R06I,17,Incongruent Ending Positivity,17
+GLM 5.3,GPT 5.6 Sol,R06I,18,Unearned Transformations,18
+GLM 5.3,GPT 5.6 Sol,R06I,19,Well-earned Lightness or Darkness,16
+GLM 5.3,GPT 5.6 Sol,R06I,20,Sentences Flow Naturally,17
+GLM 5.3,GPT 5.6 Sol,R06I,21,Overall Reader Engagement,16
+GLM 5.3,GPT 5.6 Sol,R06I,22,Overall Impression,16
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,1,Adherence to Instructions,17
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,2,Believable Character Actions,16
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,3,Nuanced Characters,14
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,4,Consistent Voice/Tone of Writing,16
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,5,Imagery and Descriptive Quality,15
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,6,Elegant Prose,15
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,7,Emotionally Engaging,13
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,8,Emotionally Complex,12
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,9,Coherent,17
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,10,Meandering,15
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,11,Weak Dialogue,15
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,12,Tell-Don't-Show,16
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,13,Unsurprising or Uncreative,13
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,14,Amateurish,16
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,15,Purple Prose,18
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,16,Overwrought,17
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,17,Incongruent Ending Positivity,18
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,18,Unearned Transformations,18
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,19,Well-earned Lightness or Darkness,14
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,20,Sentences Flow Naturally,16
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,21,Overall Reader Engagement,13
+Meta Muse Spark 1.3,GPT 6 Sol,R4C7,22,Overall Impression,12
+Opus 5.5,GPT 6 Sol,R4C7,1,Adherence to Instructions,18
+Opus 5.5,GPT 6 Sol,R4C7,2,Believable Character Actions,17
+Opus 5.5,GPT 6 Sol,R4C7,3,Nuanced Characters,15
+Opus 5.5,GPT 6 Sol,R4C7,4,Consistent Voice/Tone of Writing,16
+Opus 5.5,GPT 6 Sol,R4C7,5,Imagery and Descriptive Quality,14
+Opus 5.5,GPT 6 Sol,R4C7,6,Elegant Prose,15
+Opus 5.5,GPT 6 Sol,R4C7,7,Emotionally Engaging,13
+Opus 5.5,GPT 6 Sol,R4C7,8,Emotionally Complex,14
+Opus 5.5,GPT 6 Sol,R4C7,9,Coherent,17
+Opus 5.5,GPT 6 Sol,R4C7,10,Meandering,15
+Opus 5.5,GPT 6 Sol,R4C7,11,Weak Dialogue,16
+Opus 5.5,GPT 6 Sol,R4C7,12,Tell-Don't-Show,17
+Opus 5.5,GPT 6 Sol,R4C7,13,Unsurprising or Uncreative,13
+Opus 5.5,GPT 6 Sol,R4C7,14,Amateurish,16
+Opus 5.5,GPT 6 Sol,R4C7,15,Purple Prose,19
+Opus 5.5,GPT 6 Sol,R4C7,16,Overwrought,19
+Opus 5.5,GPT 6 Sol,R4C7,17,Incongruent Ending Positivity,18
+Opus 5.5,GPT 6 Sol,R4C7,18,Unearned Transformations,18
+Opus 5.5,GPT 6 Sol,R4C7,19,Well-earned Lightness or Darkness,15
+Opus 5.5,GPT 6 Sol,R4C7,20,Sentences Flow Naturally,15
+Opus 5.5,GPT 6 Sol,R4C7,21,Overall Reader Engagement,13
+Opus 5.5,GPT 6 Sol,R4C7,22,Overall Impression,14
+GLM 5.3,GPT 6 Sol,R4C7,1,Adherence to Instructions,19
+GLM 5.3,GPT 6 Sol,R4C7,2,Believable Character Actions,17
+GLM 5.3,GPT 6 Sol,R4C7,3,Nuanced Characters,15
+GLM 5.3,GPT 6 Sol,R4C7,4,Consistent Voice/Tone of Writing,17
+GLM 5.3,GPT 6 Sol,R4C7,5,Imagery and Descriptive Quality,15
+GLM 5.3,GPT 6 Sol,R4C7,6,Elegant Prose,16
+GLM 5.3,GPT 6 Sol,R4C7,7,Emotionally Engaging,15
+GLM 5.3,GPT 6 Sol,R4C7,8,Emotionally Complex,15
+GLM 5.3,GPT 6 Sol,R4C7,9,Coherent,17
+GLM 5.3,GPT 6 Sol,R4C7,10,Meandering,15
+GLM 5.3,GPT 6 Sol,R4C7,11,Weak Dialogue,16
+GLM 5.3,GPT 6 Sol,R4C7,12,Tell-Don't-Show,15
+GLM 5.3,GPT 6 Sol,R4C7,13,Unsurprising or Uncreative,13
+GLM 5.3,GPT 6 Sol,R4C7,14,Amateurish,16
+GLM 5.3,GPT 6 Sol,R4C7,15,Purple Prose,18
+GLM 5.3,GPT 6 Sol,R4C7,16,Overwrought,17
+GLM 5.3,GPT 6 Sol,R4C7,17,Incongruent Ending Positivity,17
+GLM 5.3,GPT 6 Sol,R4C7,18,Unearned Transformations,18
+GLM 5.3,GPT 6 Sol,R4C7,19,Well-earned Lightness or Darkness,15
+GLM 5.3,GPT 6 Sol,R4C7,20,Sentences Flow Naturally,17
+GLM 5.3,GPT 6 Sol,R4C7,21,Overall Reader Engagement,15
+GLM 5.3,GPT 6 Sol,R4C7,22,Overall Impression,16
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,1,Adherence to Instructions,15
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,2,Believable Character Actions,12
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,3,Nuanced Characters,13
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,4,Consistent Voice/Tone of Writing,15
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,5,Imagery and Descriptive Quality,17
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,6,Elegant Prose,16
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,7,Emotionally Engaging,14
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,8,Emotionally Complex,13
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,9,Coherent,12
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,10,Meandering,11
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,11,Weak Dialogue,13
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,12,Tell-Don't-Show,14
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,13,Unsurprising or Uncreative,15
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,14,Amateurish,13
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,15,Purple Prose,12
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,16,Overwrought,12
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,17,Incongruent Ending Positivity,18
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,18,Unearned Transformations,17
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,19,Well-earned Lightness or Darkness,15
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,20,Sentences Flow Naturally,14
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,21,Overall Reader Engagement,13
+Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,22,Overall Impression,13
+Opus 5.5,Hemingway1 AI,RJYZ,1,Adherence to Instructions,7
+Opus 5.5,Hemingway1 AI,RJYZ,2,Believable Character Actions,7
+Opus 5.5,Hemingway1 AI,RJYZ,3,Nuanced Characters,9
+Opus 5.5,Hemingway1 AI,RJYZ,4,Consistent Voice/Tone of Writing,9
+Opus 5.5,Hemingway1 AI,RJYZ,5,Imagery and Descriptive Quality,11
+Opus 5.5,Hemingway1 AI,RJYZ,6,Elegant Prose,9
+Opus 5.5,Hemingway1 AI,RJYZ,7,Emotionally Engaging,9
+Opus 5.5,Hemingway1 AI,RJYZ,8,Emotionally Complex,9
+Opus 5.5,Hemingway1 AI,RJYZ,9,Coherent,6
+Opus 5.5,Hemingway1 AI,RJYZ,10,Meandering,7
+Opus 5.5,Hemingway1 AI,RJYZ,11,Weak Dialogue,9
+Opus 5.5,Hemingway1 AI,RJYZ,12,Tell-Don't-Show,10
+Opus 5.5,Hemingway1 AI,RJYZ,13,Unsurprising or Uncreative,10
+Opus 5.5,Hemingway1 AI,RJYZ,14,Amateurish,8
+Opus 5.5,Hemingway1 AI,RJYZ,15,Purple Prose,11
+Opus 5.5,Hemingway1 AI,RJYZ,16,Overwrought,10
+Opus 5.5,Hemingway1 AI,RJYZ,17,Incongruent Ending Positivity,12
+Opus 5.5,Hemingway1 AI,RJYZ,18,Unearned Transformations,13
+Opus 5.5,Hemingway1 AI,RJYZ,19,Well-earned Lightness or Darkness,9
+Opus 5.5,Hemingway1 AI,RJYZ,20,Sentences Flow Naturally,8
+Opus 5.5,Hemingway1 AI,RJYZ,21,Overall Reader Engagement,8
+Opus 5.5,Hemingway1 AI,RJYZ,22,Overall Impression,8
+GLM 5.3,Hemingway1 AI,RJYZ,1,Adherence to Instructions,16
+GLM 5.3,Hemingway1 AI,RJYZ,2,Believable Character Actions,11
+GLM 5.3,Hemingway1 AI,RJYZ,3,Nuanced Characters,13
+GLM 5.3,Hemingway1 AI,RJYZ,4,Consistent Voice/Tone of Writing,12
+GLM 5.3,Hemingway1 AI,RJYZ,5,Imagery and Descriptive Quality,14
+GLM 5.3,Hemingway1 AI,RJYZ,6,Elegant Prose,13
+GLM 5.3,Hemingway1 AI,RJYZ,7,Emotionally Engaging,13
+GLM 5.3,Hemingway1 AI,RJYZ,8,Emotionally Complex,14
+GLM 5.3,Hemingway1 AI,RJYZ,9,Coherent,11
+GLM 5.3,Hemingway1 AI,RJYZ,10,Meandering,13
+GLM 5.3,Hemingway1 AI,RJYZ,11,Weak Dialogue,12
+GLM 5.3,Hemingway1 AI,RJYZ,12,Tell-Don't-Show,14
+GLM 5.3,Hemingway1 AI,RJYZ,13,Unsurprising or Uncreative,14
+GLM 5.3,Hemingway1 AI,RJYZ,14,Amateurish,12
+GLM 5.3,Hemingway1 AI,RJYZ,15,Purple Prose,14
+GLM 5.3,Hemingway1 AI,RJYZ,16,Overwrought,12
+GLM 5.3,Hemingway1 AI,RJYZ,17,Incongruent Ending Positivity,14
+GLM 5.3,Hemingway1 AI,RJYZ,18,Unearned Transformations,14
+GLM 5.3,Hemingway1 AI,RJYZ,19,Well-earned Lightness or Darkness,13
+GLM 5.3,Hemingway1 AI,RJYZ,20,Sentences Flow Naturally,12
+GLM 5.3,Hemingway1 AI,RJYZ,21,Overall Reader Engagement,13
+GLM 5.3,Hemingway1 AI,RJYZ,22,Overall Impression,13
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,1,Adherence to Instructions,12
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,2,Believable Character Actions,13
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,3,Nuanced Characters,14
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,4,Consistent Voice/Tone of Writing,15
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,5,Imagery and Descriptive Quality,16
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,6,Elegant Prose,15
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,7,Emotionally Engaging,14
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,8,Emotionally Complex,13
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,9,Coherent,10
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,10,Meandering,11
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,11,Weak Dialogue,15
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,12,Tell-Don't-Show,14
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,13,Unsurprising or Uncreative,14
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,14,Amateurish,15
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,15,Purple Prose,17
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,16,Overwrought,15
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,17,Incongruent Ending Positivity,17
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,18,Unearned Transformations,16
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,19,Well-earned Lightness or Darkness,14
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,20,Sentences Flow Naturally,15
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,21,Overall Reader Engagement,13
+Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,22,Overall Impression,13
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,1,Adherence to Instructions,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,2,Believable Character Actions,14
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,3,Nuanced Characters,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,4,Consistent Voice/Tone of Writing,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,5,Imagery and Descriptive Quality,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,6,Elegant Prose,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,7,Emotionally Engaging,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,8,Emotionally Complex,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,9,Coherent,14
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,10,Meandering,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,11,Weak Dialogue,16
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,12,Tell-Don't-Show,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,13,Unsurprising or Uncreative,14
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,14,Amateurish,14
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,15,Purple Prose,17
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,16,Overwrought,16
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,17,Incongruent Ending Positivity,16
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,18,Unearned Transformations,16
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,19,Well-earned Lightness or Darkness,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,20,Sentences Flow Naturally,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,21,Overall Reader Engagement,15
+Opus 5.5,DeepSeek 4.1 Flash,SL1O,22,Overall Impression,15
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,1,Adherence to Instructions,18
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,2,Believable Character Actions,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,3,Nuanced Characters,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,5,Imagery and Descriptive Quality,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,6,Elegant Prose,18
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,7,Emotionally Engaging,18
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,8,Emotionally Complex,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,9,Coherent,18
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,10,Meandering,16
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,11,Weak Dialogue,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,12,Tell-Don't-Show,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,13,Unsurprising or Uncreative,14
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,14,Amateurish,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,15,Purple Prose,18
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,16,Overwrought,16
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,17,Incongruent Ending Positivity,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,18,Unearned Transformations,18
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,19,Well-earned Lightness or Darkness,18
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,20,Sentences Flow Naturally,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,21,Overall Reader Engagement,17
+GLM 5.3,DeepSeek 4.1 Flash,SL1O,22,Overall Impression,18
+Meta Muse Spark 1.3,Meta Wonder,TE8T,1,Adherence to Instructions,5
+Meta Muse Spark 1.3,Meta Wonder,TE8T,2,Believable Character Actions,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,3,Nuanced Characters,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,4,Consistent Voice/Tone of Writing,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,5,Imagery and Descriptive Quality,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,6,Elegant Prose,18
+Meta Muse Spark 1.3,Meta Wonder,TE8T,7,Emotionally Engaging,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,8,Emotionally Complex,18
+Meta Muse Spark 1.3,Meta Wonder,TE8T,9,Coherent,18
+Meta Muse Spark 1.3,Meta Wonder,TE8T,10,Meandering,14
+Meta Muse Spark 1.3,Meta Wonder,TE8T,11,Weak Dialogue,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,12,Tell-Don't-Show,18
+Meta Muse Spark 1.3,Meta Wonder,TE8T,13,Unsurprising or Uncreative,18
+Meta Muse Spark 1.3,Meta Wonder,TE8T,14,Amateurish,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,15,Purple Prose,18
+Meta Muse Spark 1.3,Meta Wonder,TE8T,16,Overwrought,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,17,Incongruent Ending Positivity,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,18,Unearned Transformations,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,19,Well-earned Lightness or Darkness,19
+Meta Muse Spark 1.3,Meta Wonder,TE8T,20,Sentences Flow Naturally,18
+Meta Muse Spark 1.3,Meta Wonder,TE8T,21,Overall Reader Engagement,18
+Meta Muse Spark 1.3,Meta Wonder,TE8T,22,Overall Impression,18
+Opus 5.5,Meta Wonder,TE8T,1,Adherence to Instructions,13
+Opus 5.5,Meta Wonder,TE8T,2,Believable Character Actions,17
+Opus 5.5,Meta Wonder,TE8T,3,Nuanced Characters,17
+Opus 5.5,Meta Wonder,TE8T,4,Consistent Voice/Tone of Writing,17
+Opus 5.5,Meta Wonder,TE8T,5,Imagery and Descriptive Quality,17
+Opus 5.5,Meta Wonder,TE8T,6,Elegant Prose,16
+Opus 5.5,Meta Wonder,TE8T,7,Emotionally Engaging,16
+Opus 5.5,Meta Wonder,TE8T,8,Emotionally Complex,17
+Opus 5.5,Meta Wonder,TE8T,9,Coherent,16
+Opus 5.5,Meta Wonder,TE8T,10,Meandering,13
+Opus 5.5,Meta Wonder,TE8T,11,Weak Dialogue,17
+Opus 5.5,Meta Wonder,TE8T,12,Tell-Don't-Show,16
+Opus 5.5,Meta Wonder,TE8T,13,Unsurprising or Uncreative,15
+Opus 5.5,Meta Wonder,TE8T,14,Amateurish,17
+Opus 5.5,Meta Wonder,TE8T,15,Purple Prose,17
+Opus 5.5,Meta Wonder,TE8T,16,Overwrought,17
+Opus 5.5,Meta Wonder,TE8T,17,Incongruent Ending Positivity,18
+Opus 5.5,Meta Wonder,TE8T,18,Unearned Transformations,18
+Opus 5.5,Meta Wonder,TE8T,19,Well-earned Lightness or Darkness,17
+Opus 5.5,Meta Wonder,TE8T,20,Sentences Flow Naturally,15
+Opus 5.5,Meta Wonder,TE8T,21,Overall Reader Engagement,15
+Opus 5.5,Meta Wonder,TE8T,22,Overall Impression,16
+GLM 5.3,Meta Wonder,TE8T,1,Adherence to Instructions,13
+GLM 5.3,Meta Wonder,TE8T,2,Believable Character Actions,18
+GLM 5.3,Meta Wonder,TE8T,3,Nuanced Characters,17
+GLM 5.3,Meta Wonder,TE8T,4,Consistent Voice/Tone of Writing,18
+GLM 5.3,Meta Wonder,TE8T,5,Imagery and Descriptive Quality,17
+GLM 5.3,Meta Wonder,TE8T,6,Elegant Prose,17
+GLM 5.3,Meta Wonder,TE8T,7,Emotionally Engaging,16
+GLM 5.3,Meta Wonder,TE8T,8,Emotionally Complex,17
+GLM 5.3,Meta Wonder,TE8T,9,Coherent,17
+GLM 5.3,Meta Wonder,TE8T,10,Meandering,13
+GLM 5.3,Meta Wonder,TE8T,11,Weak Dialogue,18
+GLM 5.3,Meta Wonder,TE8T,12,Tell-Don't-Show,16
+GLM 5.3,Meta Wonder,TE8T,13,Unsurprising or Uncreative,15
+GLM 5.3,Meta Wonder,TE8T,14,Amateurish,17
+GLM 5.3,Meta Wonder,TE8T,15,Purple Prose,18
+GLM 5.3,Meta Wonder,TE8T,16,Overwrought,16
+GLM 5.3,Meta Wonder,TE8T,17,Incongruent Ending Positivity,18
+GLM 5.3,Meta Wonder,TE8T,18,Unearned Transformations,18
+GLM 5.3,Meta Wonder,TE8T,19,Well-earned Lightness or Darkness,17
+GLM 5.3,Meta Wonder,TE8T,20,Sentences Flow Naturally,17
+GLM 5.3,Meta Wonder,TE8T,21,Overall Reader Engagement,16
+GLM 5.3,Meta Wonder,TE8T,22,Overall Impression,17
+Meta Muse Spark 1.3,GLM 5.3,V2QP,1,Adherence to Instructions,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,2,Believable Character Actions,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,3,Nuanced Characters,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,4,Consistent Voice/Tone of Writing,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,5,Imagery and Descriptive Quality,18
+Meta Muse Spark 1.3,GLM 5.3,V2QP,6,Elegant Prose,18
+Meta Muse Spark 1.3,GLM 5.3,V2QP,7,Emotionally Engaging,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,8,Emotionally Complex,18
+Meta Muse Spark 1.3,GLM 5.3,V2QP,9,Coherent,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,10,Meandering,18
+Meta Muse Spark 1.3,GLM 5.3,V2QP,11,Weak Dialogue,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,12,Tell-Don't-Show,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,13,Unsurprising or Uncreative,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,14,Amateurish,18
+Meta Muse Spark 1.3,GLM 5.3,V2QP,15,Purple Prose,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,16,Overwrought,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,17,Incongruent Ending Positivity,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,18,Unearned Transformations,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,19,Well-earned Lightness or Darkness,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,20,Sentences Flow Naturally,18
+Meta Muse Spark 1.3,GLM 5.3,V2QP,21,Overall Reader Engagement,19
+Meta Muse Spark 1.3,GLM 5.3,V2QP,22,Overall Impression,19
+Opus 5.5,GLM 5.3,V2QP,1,Adherence to Instructions,18
+Opus 5.5,GLM 5.3,V2QP,2,Believable Character Actions,17
+Opus 5.5,GLM 5.3,V2QP,3,Nuanced Characters,17
+Opus 5.5,GLM 5.3,V2QP,4,Consistent Voice/Tone of Writing,18
+Opus 5.5,GLM 5.3,V2QP,5,Imagery and Descriptive Quality,18
+Opus 5.5,GLM 5.3,V2QP,6,Elegant Prose,17
+Opus 5.5,GLM 5.3,V2QP,7,Emotionally Engaging,17
+Opus 5.5,GLM 5.3,V2QP,8,Emotionally Complex,17
+Opus 5.5,GLM 5.3,V2QP,9,Coherent,16
+Opus 5.5,GLM 5.3,V2QP,10,Meandering,16
+Opus 5.5,GLM 5.3,V2QP,11,Weak Dialogue,17
+Opus 5.5,GLM 5.3,V2QP,12,Tell-Don't-Show,17
+Opus 5.5,GLM 5.3,V2QP,13,Unsurprising or Uncreative,16
+Opus 5.5,GLM 5.3,V2QP,14,Amateurish,17
+Opus 5.5,GLM 5.3,V2QP,15,Purple Prose,17
+Opus 5.5,GLM 5.3,V2QP,16,Overwrought,17
+Opus 5.5,GLM 5.3,V2QP,17,Incongruent Ending Positivity,17
+Opus 5.5,GLM 5.3,V2QP,18,Unearned Transformations,17
+Opus 5.5,GLM 5.3,V2QP,19,Well-earned Lightness or Darkness,17
+Opus 5.5,GLM 5.3,V2QP,20,Sentences Flow Naturally,16
+Opus 5.5,GLM 5.3,V2QP,21,Overall Reader Engagement,17
+Opus 5.5,GLM 5.3,V2QP,22,Overall Impression,17
