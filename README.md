@@ -59,7 +59,7 @@ Click a model to read its story. Higher is better in every column, including the
 
 ## Caveats
 
-- **Luna 6 Thinking is the same model as Luna 6, which wrote Luna 6.** Its score and notes for that story are not included.
+- **Luna 6 Thinking is the same model as Luna 6, which wrote the Luna 6 story.** Its score and notes for that story are not included.
 - **GLM 5.3 wrote one of the stories.** Its score and notes for its own story are not included.
 - **Opus 5.5 wrote one of the stories.** Its score and notes for its own story are not included.
 - **The judges disagreed.** The widest spread is Mistral Large 4: its totals run from 207 to 374.

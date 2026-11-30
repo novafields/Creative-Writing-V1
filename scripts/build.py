@@ -311,7 +311,7 @@ def main():
                "- **One brief.** Literary realism with fixed details. Other genres or looser prompts might come out differently."]
     for j, c in excluded:
         if j in SAME_MODEL_AS:
-            caveats.insert(0, f"- **{j} is the same model as {SAME_MODEL_AS[j]}, which wrote {key[c]}.** "
+            caveats.insert(0, f"- **{j} is the same model as {SAME_MODEL_AS[j]}, which wrote the {key[c]} story.** "
                               "Its score and notes for that story are not included.")
         else:
             caveats.insert(0, f"- **{j} wrote one of the stories.** Its score and notes for its own story are not included.")
