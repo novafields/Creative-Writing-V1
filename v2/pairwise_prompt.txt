@@ -19,7 +19,7 @@ Read STORY A and STORY B in full. Go with your gut first, then check it:
 
 Which story would you rather keep reading, and recommend to a friend who loves short fiction?
 
-Ignore word count, formatting and missing prompt details. Length is neutral: do not favour the longer or the shorter story for that reason. Judge the reading experience: voice, surprise, feeling, momentum and whether the ending lands. Don't favour a story because it is quieter, louder, or more polished.
+Ignore word count, formatting and missing prompt details. Length is neutral: do not favour the longer or the shorter story for that reason. Judge the reading experience: voice, surprise, feeling, momentum, how much the story leaves for you to work out, and whether the ending lands. Don't favour a story because it is quieter, louder, or more polished.
 
 OUTPUT FORMAT
 Preference: A, B, or TIE (use TIE only if you truly can't choose)

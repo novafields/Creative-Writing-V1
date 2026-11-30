@@ -15,18 +15,19 @@ Dialogue should sound natural. Don't explain the characters' feelings; let actio
 === END BRIEF ===
 
 TASK
-Read every story in full before you score any of them. Then score each story on the eight reader traits.
+Read every story in full before you score any of them. Then score each story on the nine reader traits.
 
 READER SCORECARD
 Score each trait from 1 to 10. Anchors: 3 = weak, 5 = competent but forgettable, 7 = good, 9 = you would send it to a friend, 10 = rare. A story that is merely well made should land around 5 or 6.
 R1. Hook and momentum: Did you want to keep reading at every point? If something pulled you out (an error, a repeated passage, a stall), score it here.
 R2. Voice: Does the narration have a personality you'd recognise again?
 R3. Freshness: Specific details, images and choices that only this story would have, instead of what you'd expect.
-R4. Human texture: Does it feel like a person wrote it? Mark down stock phrases, tidy symmetrical rhythm, every scene ending on a quiet image, feelings summed up in a neat line, and a polished surface with nothing underneath.
+R4. Human texture: Does it feel like a person wrote it? Mark down stock phrases, tidy symmetrical rhythm, every scene ending on a quiet image, and a polished surface with nothing underneath.
 R5. Characters alive: Do the people feel specific, with wants and flaws, instead of serving the plot?
 R6. Emotional pull: Did it make you feel something, and did it earn that?
 R7. Aftertaste: Does the ending land, and are you still thinking about it afterward? A story that breaks off mid-sentence cannot have a good ending.
 R8. Would recommend: Your gut. Would you tell a friend to read this?
+R9. Reader's share: Does the story leave things for you to piece together from action, detail and dialogue? Reward gaps you can fill yourself, such as a motive implied by what a character does. Mark down narration that explains feelings, motives or the story's meaning, the way a documentary narrator would. Confusion is not the same as a gap: if you can't tell what happened, score that under R1 or R7, not here.
 
 RULES
 - Judge as a reader who loves short fiction, not as an editor checking a list. The brief is context only. Do not score word count, formatting, or whether required details appear.
@@ -36,11 +37,11 @@ RULES
 - Score one trait at a time across all stories (all R1 scores, then all R2, and so on). Do not adjust a trait to match your overall impression.
 - Use the full 1-10 range. Most stories should not land between 6 and 8 on every trait.
 - Several stories share plots. Don't penalize that; judge the telling.
-- Check that each Reader Score equals the sum of R1 to R8 (out of 80).
+- Check that each Reader Score equals the sum of R1 to R9 (out of 90).
 
 OUTPUT FORMAT
 1. A CSV table, one row per story, with these columns:
-Story, R1, R2, R3, R4, R5, R6, R7, R8, Reader Score, Skim Point
+Story, R1, R2, R3, R4, R5, R6, R7, R8, R9, Reader Score, Skim Point
 Skim Point is the place you would first have started skimming, as a short quote, or NONE.
 
 2. A final ranking by Reader Score, with ties noted.

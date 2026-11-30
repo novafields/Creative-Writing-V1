@@ -15,11 +15,11 @@ Reward the stories a person would enjoy reading. No score can promise that, so v
 ## What version 2 does
 
 1. **Scores the reading experience, not the checklist.** Word count, formatting and brief details aren't scored. The brief is there for context only.
-2. **Eight reader traits, out of 10.** Hook and momentum, Voice, Freshness, Human texture, Characters alive, Emotional pull, Aftertaste, and Would recommend. Reader Score is out of 80.
+2. **Nine reader traits, out of 10.** Hook and momentum, Voice, Freshness, Human texture, Characters alive, Emotional pull, Aftertaste, Would recommend, and Reader's share. Reader Score is out of 90.
 3. **Length is neutral.** Judges are told a short story that grips beats a long one that drags, and not to reward length or brevity for itself. Anything that makes a story drag counts under Hook and momentum.
 4. **Competent is a 5.** The anchors say a well-made but forgettable story scores 5 or 6, so polish alone can't win.
 5. **Bold choices aren't punished.** A risk that half-works can beat a safe choice done well.
-6. **A Human texture trait.** It marks down stock phrases, neat symmetrical rhythm, every scene ending on a quiet image, and feelings summed up in a tidy line.
+6. **Show, don't tell.** Human texture marks down stock phrases, neat rhythm and stock endings. Reader's share rewards gaps the reader fills in, and marks down narration that explains feelings, motives or meaning.
 7. **One trait at a time.** Judges score all stories on Voice, then all on Freshness, and so on, to weaken the halo effect.
 8. **A skim point.** Judges name where they'd first start skimming, which is a proxy for a reader losing interest.
 9. **A head-to-head prompt.** The [pairwise prompt](pairwise_prompt.txt) asks which of two stories the judge would rather keep reading. Those results can produce an Elo-style rating, since the comparisons really happen.
