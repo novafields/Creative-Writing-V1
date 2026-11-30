@@ -119,6 +119,10 @@ One sentence on each story's biggest strength and one on its biggest weakness, s
 - [data/](data/): scores, totals, notes and the list of excluded judgments
 - [source/round2/](source/round2/): the raw judge output, the inputs, and the consensus summary
 
+## License
+
+Stories, judge notes and data: [CC BY 4.0](LICENSE-DATA.md). Scripts: [MIT](LICENSE).
+
 ## Rebuilding
 
 Run `python3 scripts/build.py`, then `python3 scripts/check_links.py`. The build stops with an error if a judge's totals don't match its trait scores, or if a note is missing.

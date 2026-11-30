@@ -390,7 +390,7 @@ def main():
               f"- [Average scores]({JUDGE_URL}/{AVERAGES_FILE}): averages by category and by judge\n"
               "- [data/](data/): scores, totals, notes and the list of excluded judgments\n"
               "- [source/round2/](source/round2/): the raw judge output, the inputs, and the consensus summary\n\n"
-              "## Rebuilding\n\nRun `python3 scripts/build.py`, then `python3 scripts/check_links.py`. "
+              "## License\n\nStories, judge notes and data: [CC BY 4.0](LICENSE-DATA.md). Scripts: [MIT](LICENSE).\n\n## Rebuilding\n\nRun `python3 scripts/build.py`, then `python3 scripts/check_links.py`. "
               "The build stops with an error if a judge's totals don't match its trait scores, or if a note is missing.\n")
     write(ROOT / "README.md", readme)
     print(f"Built {len(active)} stories, {sum(len(per[c]['who']) for c in active)} judgments, "

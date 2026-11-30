@@ -1,0 +1,22 @@
+name: Check
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild and check that committed outputs are current
+        run: |
+          python3 scripts/build.py
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short
+            echo "Outputs are out of date. Run the build and commit the result."
+            exit 1
+          fi
+      - name: Check links
+        run: python3 scripts/check_links.py
