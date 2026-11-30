@@ -17,4 +17,4 @@ The current leaderboard uses the [version 1 rubric](../rubric.md). Version 2 is 
 
 ## Context length
 
-All the stories together come to roughly 65,000 words, or about 85,000 tokens with the prompt. Each judge needs a context window of at least 128,000 tokens to read them all and still have room to answer. If a judge can't fit them, split the stories into two batches with four stories in both, so the batches can be lined up.
+All 31 stories together come to about 68,000 words, or roughly 88,000 tokens with the prompt. Each judge needs a context window of at least 128,000 tokens to read them all and still have room to answer. If a judge can't fit them, split the stories into two batches with four stories in both, so the batches can be lined up.
