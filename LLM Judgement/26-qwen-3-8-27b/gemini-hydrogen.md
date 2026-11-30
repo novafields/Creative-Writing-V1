@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Smooth sentence flow and atmospheric ice imagery cannot compensate for missing core brief requirements—including Dale's repossessed car, adult daughter, late-night three-hour window, and any real risk to his ride home. Implausible details like a city bus stocked with milk cartons ("There was a carton of orange juice, a carton of milk, two cups.") further undercut credibility.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/26-qwen-3-8-27b.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

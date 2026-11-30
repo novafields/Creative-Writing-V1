@@ -39,7 +39,12 @@ JUDGES = [
     ("Opus 5.5", "opus_5_5.csv", "opus_5_5_notes.md", True),
     ("GLM 5.3", "glm_5_3.csv", "glm_5_3_notes.md", True),
     ("Gemini Hydrogen", "gemini_hydrogen.csv", "gemini_hydrogen_notes.md", True),
+    ("Luna 6 Thinking", "luna_6_thinking.csv", "luna_6_thinking_notes.md", True),
 ]
+
+# Judges that are the same model as a contestant. That judge's score for the
+# contestant's story is excluded, as with a judge's own story.
+SAME_MODEL_AS = {"Luna 6 Thinking": "Luna 6"}
 
 
 class DataError(Exception):
@@ -169,7 +174,7 @@ def main():
     for name, csv_file, notes_file, use in JUDGES:
         if use:
             data[name] = {"scores": parse_scores(csv_file, codes), "notes": parse_notes(notes_file, codes)}
-    excluded = [(j, c) for j in judges for c in codes if key[c] == j]
+    excluded = [(j, c) for j in judges for c in codes if key[c] == SAME_MODEL_AS.get(j, j)]
     skip = set(excluded)
     n_judges = len(judges)
 
@@ -289,7 +294,9 @@ def main():
                     for r in [["rank", "model", "code", "words"] + judges + ["median", "mean", "spread"]] + rows) + "\n")
     write(ROOT / "data" / "excluded.csv",
           "judge,code,model,reason\n"
-          + "".join(f"{csv_quote(j)},{c},{csv_quote(key[c])},judge wrote this story\n" for j, c in excluded))
+          + "".join(f"{csv_quote(j)},{c},{csv_quote(key[c])},"
+                    f"{'same model as the writer' if j in SAME_MODEL_AS else 'judge wrote this story'}\n"
+                    for j, c in excluded))
     commentary = {j: {key[c]: data[j]["notes"][c] for c in codes if j in per[c]["who"]} for j in judges}
     write(ROOT / "data" / "commentary.json", json.dumps(commentary, ensure_ascii=False, indent=2) + "\n")
 
@@ -303,7 +310,11 @@ def main():
                "- **One run per model.** A second run could reorder the table.",
                "- **One brief.** Literary realism with fixed details. Other genres or looser prompts might come out differently."]
     for j, c in excluded:
-        caveats.insert(0, f"- **{j} wrote one of the stories.** Its score and notes for its own story are not included.")
+        if j in SAME_MODEL_AS:
+            caveats.insert(0, f"- **{j} is the same model as {SAME_MODEL_AS[j]}, which wrote {key[c]}.** "
+                              "Its score and notes for that story are not included.")
+        else:
+            caveats.insert(0, f"- **{j} wrote one of the stories.** Its score and notes for its own story are not included.")
     for name, _, _, use in JUDGES:
         if not use:
             caveats.insert(0, f"- **{name} is not in this version.** Its scores need correcting before they can be used.")

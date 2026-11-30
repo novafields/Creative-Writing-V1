@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Rhythmic, authentic voice and devastatingly understated subtext ("They gave us a puffer and some pamphlets") carry the emotional weight effortlessly. Taking extra trips at the start of the shift already forfeits his 11:40 bus before he reaches the garage, slightly blunting the garage choice itself, and Theo is never named.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/06-opus-5.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

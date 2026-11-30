@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > He confesses to Ana and the ending stays ambiguous ("Can't read it yet"), which feels well earned. Little to fault beyond a quiet middle.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/07-fable-5-2.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

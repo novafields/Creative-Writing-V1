@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: superbly specific, lived-in detail and distinct voices — Harold's eleven-year ritual, Ana's phone at "eleven percent" with no notifications, the packed-before-the-hospital duffel Dale reads without asking. Biggest weakness: Dale's ride is already lost to Carla's extra trips before his choice, so the cab-to-the-shelters decision compounds rather than creates the risk, slightly diluting the brief's required stakes.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/06-opus-5.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

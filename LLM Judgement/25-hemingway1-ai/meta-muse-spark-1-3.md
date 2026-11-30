@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: a sustained, lyrical refreeze motif — streets "going glass" — and a genuinely unresolved phone that never lights up, ending in Dale's earned six-kilometre walk. Biggest weakness: the central action is barely believable — Dale drives an in-service bus off-route hunting an unnamed street, then leaves Ana walking east on a guess — and the repetitive, incantatory prose often substitutes for scene and dialogue.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/25-hemingway1-ai.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

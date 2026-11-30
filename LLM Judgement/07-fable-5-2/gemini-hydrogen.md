@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Lean, crystalline prose and a hauntingly ambiguous final line ("Can't read it yet.") make every detail resonate without wasted motion. Falling thirty-four words short of the 1,700-word floor and omitting "Thursday, 19 February" dock it slightly on adherence.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/07-fable-5-2.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

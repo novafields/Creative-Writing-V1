@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Rich working-class texture and a well-planted money sacrifice ("Christmas totes going around down there like the Maid of the Mist"). The opening info-dump is dense, and the geography gets a bit muddled.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/03-glm-5-3.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

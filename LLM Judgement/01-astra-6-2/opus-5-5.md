@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Precise, odd, well-observed detail ("UNABLE TO DUPLICATE") and the choice at the garage lands quietly. The emotional temperature stays low enough that the stakes can feel a little muted.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/01-astra-6-2.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

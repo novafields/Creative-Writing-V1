@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Oblique, hyper-specific detail (the farebox tag reading "UNABLE TO DUPLICATE") makes the whole situation legible without a single stated feeling. Its delicacy is also its liability: the daughter thread never generates pressure, so the ending lands softer than the material deserves.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/01-astra-6-2.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The parallel-parking tip ("Middle of the back window,") creates a resonant structural rhyme between Ana and Dale's daughter that earns the ending cleanly. It omits an explicit mention of his eleven years on the job and makes his daughter seventeen rather than an adult.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/04-opus-5-5.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

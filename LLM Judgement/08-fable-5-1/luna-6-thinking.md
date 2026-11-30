@@ -1,0 +1,46 @@
+# Luna 6 Thinking on Fable 5.1
+
+|  |  |
+|---|---|
+| Judge | Luna 6 Thinking |
+| Model | [Fable 5.1](../../Stories/08-fable-5-1.txt) |
+| Code | CSCE |
+| Total | 406 / 440 |
+
+## Trait scores
+
+Each trait is out of 20. For negative traits, 20 means the flaw is absent. See the [rubric](../../rubric.md).
+
+| # | Trait | Type | Score |
+|--:|---|---|--:|
+| 1 | Adherence to Instructions |  | 19 |
+| 2 | Believable Character Actions |  | 19 |
+| 3 | Nuanced Characters |  | 18 |
+| 4 | Consistent Voice/Tone of Writing |  | 19 |
+| 5 | Imagery and Descriptive Quality |  | 18 |
+| 6 | Elegant Prose |  | 18 |
+| 7 | Emotionally Engaging |  | 19 |
+| 8 | Emotionally Complex |  | 18 |
+| 9 | Coherent |  | 19 |
+| 10 | Meandering | Negative | 19 |
+| 11 | Weak Dialogue | Negative | 19 |
+| 12 | Tell-Don't-Show | Negative | 17 |
+| 13 | Unsurprising or Uncreative | Negative | 17 |
+| 14 | Amateurish | Negative | 18 |
+| 15 | Purple Prose | Negative | 18 |
+| 16 | Overwrought | Negative | 17 |
+| 17 | Incongruent Ending Positivity | Negative | 20 |
+| 18 | Unearned Transformations | Negative | 18 |
+| 19 | Well-earned Lightness or Darkness |  | 19 |
+| 20 | Sentences Flow Naturally |  | 19 |
+| 21 | Overall Reader Engagement |  | 19 |
+| 22 | Overall Impression |  | 19 |
+|  | **Total** |  | **406 / 440** |
+
+## Commentary
+
+> The prose is controlled, the dialogue feels lived-in, and the final exchange gives Dale's hidden situation an effective consequence. The story's emotional restraint occasionally keeps the reader at a distance.
+
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+
+[Back to the story](../../Stories/08-fable-5-1.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

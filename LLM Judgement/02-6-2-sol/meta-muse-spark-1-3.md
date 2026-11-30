@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: superbly specific, lived-in detail and dry, distinct dialogue — the wet seat leaving a print the "shape of Australia" — with Dale's shame shown through deleted texts and his costly decision to stay in the vestibule and watch his westbound pass. Biggest weakness: the ending stops abruptly mid-scene on Theo retrieving a quarter, leaving Ana's promised pickup so unresolved it feels truncated rather than earnedly open.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/02-6-2-sol.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

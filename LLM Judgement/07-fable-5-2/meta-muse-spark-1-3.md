@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: exemplary restraint — the Corolla key still on his ring, Jess's unanswered airport text, and Dale's admission "They took it in October" made first to strangers — with an ending that stops mid-uncertainty as unidentified headlights approach. Biggest weakness: at 1,666 words it is just under the brief (reflected in T1), and Dale's choice is passive — staying at the Tim Hortons — so the jeopardy to the 12:18 bus builds by drift rather than decision.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/07-fable-5-2.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

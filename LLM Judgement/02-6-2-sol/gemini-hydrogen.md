@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Wry, deadpan voice and indelible physical moments—such as Dale kneeling at forty-seven to fish a dropped coin from under the vending machine ("Dale pulled the slip sideways and the quarter rolled out, right over the boy's fingers.")—deliver extraordinary warmth without sentimentality. Ana's threat or reason for watching passing headlights remains slightly opaque, though intentionally understated.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
 [Back to the story](../../Stories/02-6-2-sol.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)
