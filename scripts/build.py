@@ -242,7 +242,7 @@ def main():
 
     write(ROOT / "judge_prompt.md",
           "# Judge prompt\n\n"
-          "The prompt the judges received for this leaderboard, with the stories attached. "
+          "This is the current judge prompt, with the stories attached. The first judging used a version that said 28 stories; the count was updated as stories were added, and the traits have not changed. "
           "The source file is [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt).\n\n"
           "````text\n" + prompt["text"].rstrip("\n") + "\n````\n\n[Back to the leaderboard](README.md)\n")
 
@@ -286,7 +286,7 @@ def main():
     write(ROOT / JUDGE_DIR / AVERAGES_FILE,
           "# Average scores\n\n"
           f"Each judge scored every story it did not write, on 22 traits, each out of 20. A total is out of {MAX_TOTAL}. "
-          f"Averages here are means over the {n_judges} judges who scored each story. "
+          f"Averages here are means over the judges who scored each story: {n_judges}, or {n_judges - 1} where one of them wrote it. "
           "Ranks in the [leaderboard](../README.md) use the median, not the mean; the mean only orders ties.\n\n"
           "## Overall\n\n"
           "Judge spread is the highest minus the lowest total for that story.\n\n"
@@ -361,7 +361,7 @@ def main():
     readme = ("# One brief, " + WORDS.get(len(active), str(len(active))).capitalize() + " models: a blind short-fiction comparison\n\n"
               f"Each of {len(active)} language models wrote one short story from the same literary brief, in one shot, "
               f"with no edits. {WORDS.get(n_judges, str(n_judges)).capitalize()} judges then scored the stories blind. "
-              "Each story has a random code, and no judge knew which model wrote which story.\n\n"
+              "Each story has a random code, and no judge knew which model wrote which story. A second comparison, with a reader-ranking prompt, five judges and 31 stories, is in [Creative-Writing-v2](https://github.com/novafields/Creative-Writing-v2).\n\n"
               "## The brief\n\n" + "\n".join("> " + l if l else ">" for l in prompt["brief"].split("\n")) + "\n\n"
               "## Method\n\n"
               f"- **Judges:** {', '.join(judges[:-1])}; {judges[-1]} was added later as the "

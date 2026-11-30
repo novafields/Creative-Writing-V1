@@ -1,6 +1,6 @@
 # One brief, 29 models: a blind short-fiction comparison
 
-Each of 29 language models wrote one short story from the same literary brief, in one shot, with no edits. Seven judges then scored the stories blind. Each story has a random code, and no judge knew which model wrote which story.
+Each of 29 language models wrote one short story from the same literary brief, in one shot, with no edits. Seven judges then scored the stories blind. Each story has a random code, and no judge knew which model wrote which story. A second comparison, with a reader-ranking prompt, five judges and 31 stories, is in [Creative-Writing-v2](https://github.com/novafields/Creative-Writing-v2).
 
 ## The brief
 
@@ -85,13 +85,13 @@ One sentence on each story's biggest strength and one on its biggest weakness, s
 | 18 | [GPT 6 Sol](Stories/18-gpt-6-sol.txt) | Clean, coherent procedure and a properly untied ending as he watches his 12:12 connection pass from the garage yard. It is emotionally flat, Ana remains a cipher, and nothing raises the stakes. |
 | 18 | [Opus 4.6 Max](Stories/18-opus-4-6-max.txt) | Clean, unadorned prose and a properly unresolved final image of Dale waiting in the cold to learn if his bus is late. Characters and stakes stay thin, so the garage choice carries little demonstrated cost. |
 | 20 | [GPT 5.5](Stories/20-gpt-5-5.txt) | The "union bug" running joke and the forfeited $73 school extra price the choice concretely. It is long, and driving an out-of-service bus downtown stretches procedure and believability past breaking point. |
-| 21 | [Gemini Neon](Stories/21-gemini-neon.txt) | Rich sensory control of the refreeze and a genuinely costly sacrifice in the $120 tire money. It is the longest story in the batch at roughly 3,670 words and meanders long before the garage choice arrives. |
+| 21 | [Gemini Neon](Stories/21-gemini-neon.txt) | Rich sensory control of the refreeze and a genuinely costly sacrifice of seven twenties in tire money. It is the longest story in the batch at roughly 3,670 words and meanders long before the garage choice arrives. |
 | 22 | [Luna 6](Stories/22-luna-6.txt) | The "I can see your location" text and Theo's dinosaur banter generate real dread and warmth. It runs well over length with a padded middle of repeated phone-vibration beats that dull the tension. |
 | 23 | [Mistral Large 4](Stories/23-mistral-large-4.txt) | The thirty-one-dollar car-redemption envelope makes the sacrifice concrete, and Dale duly misses the 11:45 bus. Too much is told in interior summary and the cab arithmetic blurs. |
 | 24 | [Sonnet 4.5](Stories/24-sonnet-4-5.txt) | The $60 cab gift is priced against Dale's own overdue bills, so the sacrifice has a real cost. Timeline contradictions such as the 9:42 dashboard clock and heavy-handed telling of feelings undercut its coherence. |
 | 25 | [Hemingway1 AI](Stories/25-hemingway1-ai.txt) | A sustained incantatory refreeze motif and an unresolved phone that never lights up, ending in Dale's earned walk. The geography and timeline unravel, and driving off-route to find an unnamed street strains belief. |
 | 26 | [Qwen 3.8 27B](Stories/26-qwen-3-8-27b.txt) | It sustains a cold, stalled garage atmosphere and resists inventing a sister's rescue. It breaks the brief's frame, wrong shift window, implausible milk cartons in the bus, and no real risk to Dale's ride. |
-| 27 | [Qwen 3.8 27B Trained (fiction craft skill)](Stories/27-qwen-3-8-27b-trained-fiction-craft-skill.txt) | A bold, hypnotic repetition device and a cleanly staged forfeit of the 10:37 bus. The loop degenerates into near-verbatim self-parody and the text cuts off mid-sentence before any choice resolves. |
+| 27 | [Qwen 3.8 27B Trained (fiction craft skill)](Stories/27-qwen-3-8-27b-trained-fiction-craft-skill.txt) | A bold, hypnotic repetition device and a cleanly staged choice to stay with Ana and Theo, leaving his ride home in doubt. The loop degenerates into near-verbatim self-parody and the text cuts off mid-sentence before any choice resolves. |
 | 28 | [Mistral Small 4](Stories/28-mistral-small-4.txt) | A moody nocturnal atmosphere and the intriguing twenty-dollar hook give it potential. It runs far below the word floor, the timeline breaks by opening at 2:17 a.m., and the ending is abrupt melodrama. |
 | 29 | [Hemmingway 1.5](Stories/29-hemmingway-1-5.txt) | It at least attempts the full arc in plain, readable sentences. At roughly 720 words it is a synopsis with an invented statistic and a fully tied-up, unearned ending where Dale catches his bus anyway. |
 

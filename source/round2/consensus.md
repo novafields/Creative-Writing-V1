@@ -1,4 +1,4 @@
-Consensus of the six judges' notes: one sentence on the biggest strength, one on the biggest weakness, per story.
+Consensus of the seven judges' notes: one sentence on the biggest strength, one on the biggest weakness, per story.
 
 QGGU: Judges praised its restraint and razor-sharp observed detail, from the "screen full of green bubbles" texts to the visitor-sheet choice that costs Dale his ride. The middle loops on the phone-checking beat and the ending lands a touch abruptly, leaving the stakes muted.
 CQT8: The $60 cab gift is priced against Dale's own overdue bills, so the sacrifice has a real cost. Timeline contradictions such as the 9:42 dashboard clock and heavy-handed telling of feelings undercut its coherence.
@@ -10,7 +10,7 @@ KFEB: The "I can see your location" text and Theo's dinosaur banter generate rea
 CSOR: A wry, lived-in voice, the wet-seat print "the shape of Australia," and the costly choice to stay in the vestibule and watch his westbound pass. The ending stops abruptly on the vending-machine quarter with Ana's pickup left offstage.
 KYQJ: The $112 "CAR" envelope and Theo's "doctor who fixes only elbows" give the motel-room sacrifice concrete stakes. The one-night confession to his daughter resolves his central secret a shade too tidily.
 CSCE: The most assured vernacular voice in the set, with the quietly devastating "It wasn't for him" about the hospital visit. It makes the daughter seventeen and still lets Dale catch his bus, blunting the required risk to his ride home.
-3CKN: Rich sensory control of the refreeze and a genuinely costly sacrifice in the $120 tire money. It is the longest story in the batch at roughly 3,670 words and meanders long before the garage choice arrives.
+3CKN: Rich sensory control of the refreeze and a genuinely costly sacrifice of seven twenties in tire money. It is the longest story in the batch at roughly 3,670 words and meanders long before the garage choice arrives.
 5864: The most procedurally believable resolution, with light banter and small gestures like the power bank. The prose is plain, the imagery thin, and the arriving van tidies Ana's problem more than the situation earned.
 JKSZ: Clean, unadorned prose and a properly unresolved final image of Dale waiting in the cold to learn if his bus is late. Characters and stakes stay thin, so the garage choice carries little demonstrated cost.
 3C0G: Quiet, natural dialogue and showing rather than telling carry the $55 cab sacrifice to a wordless seat-belt click. Emotional pressure never fully builds and the "Got it" close feels like a scene stopping rather than an earned ending.
@@ -28,4 +28,4 @@ D4DR: Everything is observed, never announced, the brake-test cover story and th
 7GRG: Exemplary restraint, the Corolla key still on the ring and the ambiguous "Can't read it yet" close. It falls just under the word floor and Dale's choice is passive, building jeopardy by drift rather than decision.
 ERZS: It sustains a cold, stalled garage atmosphere and resists inventing a sister's rescue. It breaks the brief's frame, wrong shift window, implausible milk cartons in the bus, and no real risk to Dale's ride.
 3HGA: It at least attempts the full arc in plain, readable sentences. At roughly 720 words it is a synopsis with an invented statistic and a fully tied-up, unearned ending where Dale catches his bus anyway.
-OC3L: A bold, hypnotic repetition device and a cleanly staged forfeit of the 10:37 bus. The loop degenerates into near-verbatim self-parody and the text cuts off mid-sentence before any choice resolves.
+OC3L: A bold, hypnotic repetition device and a cleanly staged choice to stay with Ana and Theo, leaving his ride home in doubt. The loop degenerates into near-verbatim self-parody and the text cuts off mid-sentence before any choice resolves.
