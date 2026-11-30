@@ -76,7 +76,7 @@ Each category is the average of the judges' scores for that story, out of 20. Hi
 
 ## Consensus
 
-One sentence on each story's biggest strength and one on its biggest weakness, synthesized from the judges' notes ([source](../../source/round2/consensus.md)). The same table appears in the [leaderboard](../README.md#consensus).
+One sentence on each story's biggest strength and one on its biggest weakness, synthesized from the judges' notes ([source](../source/round2/consensus.md)). The same table appears in the [leaderboard](../README.md#consensus).
 
 | Rank | Model | Consensus (strength · weakness) |
 |--:|---|---|

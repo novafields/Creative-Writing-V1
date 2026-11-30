@@ -1,6 +1,6 @@
 # The rubric
 
-The traits are adapted from the rubric used in [EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html). The text below is copied from the [round-two judge prompt](../source/round2/judge_prompt.txt):
+The traits are adapted from the rubric used in [EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html). The text below is copied from the [round-two judge prompt](source/round2/judge_prompt.txt):
 
 Each trait is scored out of 20, and 20 is always best.
 

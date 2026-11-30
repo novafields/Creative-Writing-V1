@@ -1,6 +1,6 @@
 # Judge prompt
 
-The prompt the judges received for this leaderboard, with the stories attached. The source file is [source/round2/judge_prompt.txt](../source/round2/judge_prompt.txt).
+The prompt the judges received for this leaderboard, with the stories attached. The source file is [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt).
 
 ````text
 You are judging a blind short-fiction comparison. Attached are 31 stories. Each is labelled STORY followed by a four-character code of capital letters and digits. All of them were written from the same brief, which is pasted below. You don't know who wrote any story. Do not guess authorship, and do not let style guesses affect your scores.
