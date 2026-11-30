@@ -1,4 +1,4 @@
-You are judging a blind short-fiction comparison. Attached are 30 stories. Each is labelled STORY followed by a four-character code of capital letters and digits. All of them were written from the same brief, which is pasted below. You don't know who wrote any story. Do not guess authorship, and do not let style guesses affect your scores.
+You are judging a blind short-fiction comparison. Attached are 31 stories. Each is labelled STORY followed by a four-character code of capital letters and digits. All of them were written from the same brief, which is pasted below. You don't know who wrote any story. Do not guess authorship, and do not let style guesses affect your scores.
 
 === ORIGINAL BRIEF ===
 Write a literary short story of 1,700–2,300 words.
@@ -15,7 +15,7 @@ Dialogue should sound natural. Don't explain the characters' feelings; let actio
 === END BRIEF ===
 
 TASK
-Read all 30 stories in full before you score any of them. Then score each story on the 22 traits below. Each trait is scored out of 20, and 20 is always best.
+Read all 31 stories in full before you score any of them. Then score each story on the 22 traits below. Each trait is scored out of 20, and 20 is always best.
 
 For negative traits (marked *), 20 means the flaw is absent and a low score means the flaw is heavy. Example: Purple Prose 20 = no purple prose at all.
 
@@ -54,7 +54,7 @@ OUTPUT FORMAT
 1. A CSV table, one row per story, with these columns:
 Story, Est. Words, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, Total
 
-2. A final ranking from 1 to 30 by total, with ties noted.
+2. A final ranking from 1 to 31 by total, with ties noted.
 
 3. For each story, at most two sentences on its biggest strength and its biggest weakness. Quote at most one short phrase per story as evidence.
 

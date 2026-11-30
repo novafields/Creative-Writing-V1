@@ -98,9 +98,10 @@ One sentence on each story's biggest strength and one on its biggest weakness, s
 ## Caveats
 
 - **Grok 4.2 (GR42) is pending.** It is in the stories file and key, but no judge has scored it yet, so it is left out of every table until then.
+- **GPT-4o (2024-11-20 build) (G4O1) is pending.** It is in the stories file and key, but no judge has scored it yet, so it is left out of every table until then.
 - **Qwen 3.8 27B Trained (fiction craft skill) was added later.** Each judge scored it on its own, not alongside the other 28 stories. Its text ends mid-sentence, exactly as received.
-- **Qwen 4 Max wrote one of the stories.** Its score and notes for its own story are not included.
 - **The judges disagreed.** The widest spread is Mistral Large 4: its totals run from 206 to 374.
+- **Qwen 4 Max wrote one of the stories.** Its score and notes for its own story are not included.
 - **Luna 6 Thinking is the same model as Luna 6, which wrote the Luna 6 story.** Its score and notes for that story are not included.
 - **GLM 5.3 wrote one of the stories.** Its score and notes for its own story are not included.
 - **Opus 5.5 wrote one of the stories.** Its score and notes for its own story are not included.

@@ -53,7 +53,7 @@ SAME_MODEL_AS = {"Luna 6 Thinking": "Luna 6"}
 # Stories added after the others were judged; each judge scored them on their own.
 # A LATE story with no judge rows yet is pending: kept in the stories file and key,
 # left out of every generated output until scored.
-LATE = {"OC3L", "GR42"}
+LATE = {"OC3L", "GR42", "G4O1"}
 
 # Consensus of the judges' notes: one strength sentence and one weakness
 # sentence per story, shown in its own table after the leaderboard.
@@ -241,7 +241,7 @@ def main():
           + "\n\n[Back to the leaderboard](README.md)\n")
 
     write(ROOT / "judge_prompt.md",
-          "# Judge prompt\n\nThe judge prompt, with the stories attached. The judges scored the first 28 stories with this prompt when it said 28; the story count now says 30 to include the stories added later (OC3L, GR42). "
+          "# Judge prompt\n\nThe judge prompt, with the stories attached. The judges scored the first 28 stories with this prompt when it said 28; the story count now says 31 to include the stories added later (OC3L, GR42, G4O1). "
           "The source file is [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt).\n\n"
           "````text\n" + prompt["text"].rstrip("\n") + "\n````\n\n[Back to the leaderboard](README.md)\n")
 
