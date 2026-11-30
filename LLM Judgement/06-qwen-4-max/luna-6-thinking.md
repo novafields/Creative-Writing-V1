@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The connection between Dale's daughter and Ana's predicament gives the story a coherent emotional structure. The choice to take the bus directly to the sister's house feels too convenient, and the characters could use more development.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/06-qwen-4-max.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

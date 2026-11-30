@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Biggest strength: a few functional images, notably the heater "clicking like a metronome," and a clear attempt at a withholding Ana. Biggest weakness: it is short, incoherent and unfinished — it opens at 2:17 a.m. with three hours still to go, makes Ana a regular Dale already knows, gives Carla no routine schedule business, and ends abruptly.
 
-Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
+Other judges on this story: [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/28-mistral-small-4.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

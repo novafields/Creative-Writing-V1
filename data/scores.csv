@@ -131,6 +131,28 @@ Qwen 4 Max,GPT-6 Astra,3C0G,19,Well-earned Lightness or Darkness,19
 Qwen 4 Max,GPT-6 Astra,3C0G,20,Sentences Flow Naturally,18
 Qwen 4 Max,GPT-6 Astra,3C0G,21,Overall Reader Engagement,18
 Qwen 4 Max,GPT-6 Astra,3C0G,22,Overall Impression,18
+Grok 4.7,GPT-6 Astra,3C0G,1,Adherence to Instructions,18
+Grok 4.7,GPT-6 Astra,3C0G,2,Believable Character Actions,18
+Grok 4.7,GPT-6 Astra,3C0G,3,Nuanced Characters,17
+Grok 4.7,GPT-6 Astra,3C0G,4,Consistent Voice/Tone of Writing,19
+Grok 4.7,GPT-6 Astra,3C0G,5,Imagery and Descriptive Quality,16
+Grok 4.7,GPT-6 Astra,3C0G,6,Elegant Prose,18
+Grok 4.7,GPT-6 Astra,3C0G,7,Emotionally Engaging,16
+Grok 4.7,GPT-6 Astra,3C0G,8,Emotionally Complex,17
+Grok 4.7,GPT-6 Astra,3C0G,9,Coherent,19
+Grok 4.7,GPT-6 Astra,3C0G,10,Meandering,17
+Grok 4.7,GPT-6 Astra,3C0G,11,Weak Dialogue,18
+Grok 4.7,GPT-6 Astra,3C0G,12,Tell-Don't-Show,19
+Grok 4.7,GPT-6 Astra,3C0G,13,Unsurprising or Uncreative,15
+Grok 4.7,GPT-6 Astra,3C0G,14,Amateurish,18
+Grok 4.7,GPT-6 Astra,3C0G,15,Purple Prose,19
+Grok 4.7,GPT-6 Astra,3C0G,16,Overwrought,19
+Grok 4.7,GPT-6 Astra,3C0G,17,Incongruent Ending Positivity,18
+Grok 4.7,GPT-6 Astra,3C0G,18,Unearned Transformations,19
+Grok 4.7,GPT-6 Astra,3C0G,19,Well-earned Lightness or Darkness,16
+Grok 4.7,GPT-6 Astra,3C0G,20,Sentences Flow Naturally,18
+Grok 4.7,GPT-6 Astra,3C0G,21,Overall Reader Engagement,16
+Grok 4.7,GPT-6 Astra,3C0G,22,Overall Impression,17
 Meta Muse Spark 1.3,Gemini Neon,3CKN,1,Adherence to Instructions,4
 Meta Muse Spark 1.3,Gemini Neon,3CKN,2,Believable Character Actions,16
 Meta Muse Spark 1.3,Gemini Neon,3CKN,3,Nuanced Characters,16
@@ -263,6 +285,28 @@ Qwen 4 Max,Gemini Neon,3CKN,19,Well-earned Lightness or Darkness,18
 Qwen 4 Max,Gemini Neon,3CKN,20,Sentences Flow Naturally,17
 Qwen 4 Max,Gemini Neon,3CKN,21,Overall Reader Engagement,18
 Qwen 4 Max,Gemini Neon,3CKN,22,Overall Impression,17
+Grok 4.7,Gemini Neon,3CKN,1,Adherence to Instructions,12
+Grok 4.7,Gemini Neon,3CKN,2,Believable Character Actions,17
+Grok 4.7,Gemini Neon,3CKN,3,Nuanced Characters,16
+Grok 4.7,Gemini Neon,3CKN,4,Consistent Voice/Tone of Writing,17
+Grok 4.7,Gemini Neon,3CKN,5,Imagery and Descriptive Quality,17
+Grok 4.7,Gemini Neon,3CKN,6,Elegant Prose,16
+Grok 4.7,Gemini Neon,3CKN,7,Emotionally Engaging,16
+Grok 4.7,Gemini Neon,3CKN,8,Emotionally Complex,16
+Grok 4.7,Gemini Neon,3CKN,9,Coherent,17
+Grok 4.7,Gemini Neon,3CKN,10,Meandering,13
+Grok 4.7,Gemini Neon,3CKN,11,Weak Dialogue,16
+Grok 4.7,Gemini Neon,3CKN,12,Tell-Don't-Show,15
+Grok 4.7,Gemini Neon,3CKN,13,Unsurprising or Uncreative,14
+Grok 4.7,Gemini Neon,3CKN,14,Amateurish,16
+Grok 4.7,Gemini Neon,3CKN,15,Purple Prose,16
+Grok 4.7,Gemini Neon,3CKN,16,Overwrought,16
+Grok 4.7,Gemini Neon,3CKN,17,Incongruent Ending Positivity,16
+Grok 4.7,Gemini Neon,3CKN,18,Unearned Transformations,17
+Grok 4.7,Gemini Neon,3CKN,19,Well-earned Lightness or Darkness,15
+Grok 4.7,Gemini Neon,3CKN,20,Sentences Flow Naturally,16
+Grok 4.7,Gemini Neon,3CKN,21,Overall Reader Engagement,15
+Grok 4.7,Gemini Neon,3CKN,22,Overall Impression,15
 Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,1,Adherence to Instructions,5
 Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,2,Believable Character Actions,8
 Meta Muse Spark 1.3,Hemmingway 1.5,3HGA,3,Nuanced Characters,7
@@ -395,6 +439,28 @@ Qwen 4 Max,Hemmingway 1.5,3HGA,19,Well-earned Lightness or Darkness,5
 Qwen 4 Max,Hemmingway 1.5,3HGA,20,Sentences Flow Naturally,10
 Qwen 4 Max,Hemmingway 1.5,3HGA,21,Overall Reader Engagement,5
 Qwen 4 Max,Hemmingway 1.5,3HGA,22,Overall Impression,4
+Grok 4.7,Hemmingway 1.5,3HGA,1,Adherence to Instructions,3
+Grok 4.7,Hemmingway 1.5,3HGA,2,Believable Character Actions,5
+Grok 4.7,Hemmingway 1.5,3HGA,3,Nuanced Characters,4
+Grok 4.7,Hemmingway 1.5,3HGA,4,Consistent Voice/Tone of Writing,6
+Grok 4.7,Hemmingway 1.5,3HGA,5,Imagery and Descriptive Quality,3
+Grok 4.7,Hemmingway 1.5,3HGA,6,Elegant Prose,4
+Grok 4.7,Hemmingway 1.5,3HGA,7,Emotionally Engaging,4
+Grok 4.7,Hemmingway 1.5,3HGA,8,Emotionally Complex,3
+Grok 4.7,Hemmingway 1.5,3HGA,9,Coherent,6
+Grok 4.7,Hemmingway 1.5,3HGA,10,Meandering,12
+Grok 4.7,Hemmingway 1.5,3HGA,11,Weak Dialogue,5
+Grok 4.7,Hemmingway 1.5,3HGA,12,Tell-Don't-Show,4
+Grok 4.7,Hemmingway 1.5,3HGA,13,Unsurprising or Uncreative,4
+Grok 4.7,Hemmingway 1.5,3HGA,14,Amateurish,3
+Grok 4.7,Hemmingway 1.5,3HGA,15,Purple Prose,14
+Grok 4.7,Hemmingway 1.5,3HGA,16,Overwrought,12
+Grok 4.7,Hemmingway 1.5,3HGA,17,Incongruent Ending Positivity,4
+Grok 4.7,Hemmingway 1.5,3HGA,18,Unearned Transformations,5
+Grok 4.7,Hemmingway 1.5,3HGA,19,Well-earned Lightness or Darkness,3
+Grok 4.7,Hemmingway 1.5,3HGA,20,Sentences Flow Naturally,7
+Grok 4.7,Hemmingway 1.5,3HGA,21,Overall Reader Engagement,3
+Grok 4.7,Hemmingway 1.5,3HGA,22,Overall Impression,3
 Meta Muse Spark 1.3,Opus 5.5,3PS6,1,Adherence to Instructions,17
 Meta Muse Spark 1.3,Opus 5.5,3PS6,2,Believable Character Actions,19
 Meta Muse Spark 1.3,Opus 5.5,3PS6,3,Nuanced Characters,18
@@ -505,6 +571,28 @@ Qwen 4 Max,Opus 5.5,3PS6,19,Well-earned Lightness or Darkness,19
 Qwen 4 Max,Opus 5.5,3PS6,20,Sentences Flow Naturally,18
 Qwen 4 Max,Opus 5.5,3PS6,21,Overall Reader Engagement,19
 Qwen 4 Max,Opus 5.5,3PS6,22,Overall Impression,18
+Grok 4.7,Opus 5.5,3PS6,1,Adherence to Instructions,13
+Grok 4.7,Opus 5.5,3PS6,2,Believable Character Actions,18
+Grok 4.7,Opus 5.5,3PS6,3,Nuanced Characters,17
+Grok 4.7,Opus 5.5,3PS6,4,Consistent Voice/Tone of Writing,17
+Grok 4.7,Opus 5.5,3PS6,5,Imagery and Descriptive Quality,17
+Grok 4.7,Opus 5.5,3PS6,6,Elegant Prose,17
+Grok 4.7,Opus 5.5,3PS6,7,Emotionally Engaging,17
+Grok 4.7,Opus 5.5,3PS6,8,Emotionally Complex,16
+Grok 4.7,Opus 5.5,3PS6,9,Coherent,18
+Grok 4.7,Opus 5.5,3PS6,10,Meandering,15
+Grok 4.7,Opus 5.5,3PS6,11,Weak Dialogue,17
+Grok 4.7,Opus 5.5,3PS6,12,Tell-Don't-Show,16
+Grok 4.7,Opus 5.5,3PS6,13,Unsurprising or Uncreative,15
+Grok 4.7,Opus 5.5,3PS6,14,Amateurish,17
+Grok 4.7,Opus 5.5,3PS6,15,Purple Prose,17
+Grok 4.7,Opus 5.5,3PS6,16,Overwrought,17
+Grok 4.7,Opus 5.5,3PS6,17,Incongruent Ending Positivity,16
+Grok 4.7,Opus 5.5,3PS6,18,Unearned Transformations,17
+Grok 4.7,Opus 5.5,3PS6,19,Well-earned Lightness or Darkness,16
+Grok 4.7,Opus 5.5,3PS6,20,Sentences Flow Naturally,17
+Grok 4.7,Opus 5.5,3PS6,21,Overall Reader Engagement,16
+Grok 4.7,Opus 5.5,3PS6,22,Overall Impression,16
 Meta Muse Spark 1.3,GPT 6.1 Sol,5864,1,Adherence to Instructions,18
 Meta Muse Spark 1.3,GPT 6.1 Sol,5864,2,Believable Character Actions,18
 Meta Muse Spark 1.3,GPT 6.1 Sol,5864,3,Nuanced Characters,17
@@ -637,6 +725,28 @@ Qwen 4 Max,GPT 6.1 Sol,5864,19,Well-earned Lightness or Darkness,18
 Qwen 4 Max,GPT 6.1 Sol,5864,20,Sentences Flow Naturally,18
 Qwen 4 Max,GPT 6.1 Sol,5864,21,Overall Reader Engagement,17
 Qwen 4 Max,GPT 6.1 Sol,5864,22,Overall Impression,18
+Grok 4.7,GPT 6.1 Sol,5864,1,Adherence to Instructions,17
+Grok 4.7,GPT 6.1 Sol,5864,2,Believable Character Actions,17
+Grok 4.7,GPT 6.1 Sol,5864,3,Nuanced Characters,15
+Grok 4.7,GPT 6.1 Sol,5864,4,Consistent Voice/Tone of Writing,17
+Grok 4.7,GPT 6.1 Sol,5864,5,Imagery and Descriptive Quality,14
+Grok 4.7,GPT 6.1 Sol,5864,6,Elegant Prose,16
+Grok 4.7,GPT 6.1 Sol,5864,7,Emotionally Engaging,15
+Grok 4.7,GPT 6.1 Sol,5864,8,Emotionally Complex,15
+Grok 4.7,GPT 6.1 Sol,5864,9,Coherent,18
+Grok 4.7,GPT 6.1 Sol,5864,10,Meandering,16
+Grok 4.7,GPT 6.1 Sol,5864,11,Weak Dialogue,16
+Grok 4.7,GPT 6.1 Sol,5864,12,Tell-Don't-Show,17
+Grok 4.7,GPT 6.1 Sol,5864,13,Unsurprising or Uncreative,13
+Grok 4.7,GPT 6.1 Sol,5864,14,Amateurish,16
+Grok 4.7,GPT 6.1 Sol,5864,15,Purple Prose,18
+Grok 4.7,GPT 6.1 Sol,5864,16,Overwrought,18
+Grok 4.7,GPT 6.1 Sol,5864,17,Incongruent Ending Positivity,17
+Grok 4.7,GPT 6.1 Sol,5864,18,Unearned Transformations,17
+Grok 4.7,GPT 6.1 Sol,5864,19,Well-earned Lightness or Darkness,14
+Grok 4.7,GPT 6.1 Sol,5864,20,Sentences Flow Naturally,17
+Grok 4.7,GPT 6.1 Sol,5864,21,Overall Reader Engagement,14
+Grok 4.7,GPT 6.1 Sol,5864,22,Overall Impression,15
 Meta Muse Spark 1.3,Fable 5.2,7GRG,1,Adherence to Instructions,17
 Meta Muse Spark 1.3,Fable 5.2,7GRG,2,Believable Character Actions,19
 Meta Muse Spark 1.3,Fable 5.2,7GRG,3,Nuanced Characters,19
@@ -769,6 +879,28 @@ Qwen 4 Max,Fable 5.2,7GRG,19,Well-earned Lightness or Darkness,20
 Qwen 4 Max,Fable 5.2,7GRG,20,Sentences Flow Naturally,19
 Qwen 4 Max,Fable 5.2,7GRG,21,Overall Reader Engagement,19
 Qwen 4 Max,Fable 5.2,7GRG,22,Overall Impression,19
+Grok 4.7,Fable 5.2,7GRG,1,Adherence to Instructions,19
+Grok 4.7,Fable 5.2,7GRG,2,Believable Character Actions,19
+Grok 4.7,Fable 5.2,7GRG,3,Nuanced Characters,18
+Grok 4.7,Fable 5.2,7GRG,4,Consistent Voice/Tone of Writing,19
+Grok 4.7,Fable 5.2,7GRG,5,Imagery and Descriptive Quality,17
+Grok 4.7,Fable 5.2,7GRG,6,Elegant Prose,18
+Grok 4.7,Fable 5.2,7GRG,7,Emotionally Engaging,18
+Grok 4.7,Fable 5.2,7GRG,8,Emotionally Complex,18
+Grok 4.7,Fable 5.2,7GRG,9,Coherent,19
+Grok 4.7,Fable 5.2,7GRG,10,Meandering,18
+Grok 4.7,Fable 5.2,7GRG,11,Weak Dialogue,18
+Grok 4.7,Fable 5.2,7GRG,12,Tell-Don't-Show,18
+Grok 4.7,Fable 5.2,7GRG,13,Unsurprising or Uncreative,17
+Grok 4.7,Fable 5.2,7GRG,14,Amateurish,19
+Grok 4.7,Fable 5.2,7GRG,15,Purple Prose,19
+Grok 4.7,Fable 5.2,7GRG,16,Overwrought,19
+Grok 4.7,Fable 5.2,7GRG,17,Incongruent Ending Positivity,18
+Grok 4.7,Fable 5.2,7GRG,18,Unearned Transformations,19
+Grok 4.7,Fable 5.2,7GRG,19,Well-earned Lightness or Darkness,18
+Grok 4.7,Fable 5.2,7GRG,20,Sentences Flow Naturally,19
+Grok 4.7,Fable 5.2,7GRG,21,Overall Reader Engagement,18
+Grok 4.7,Fable 5.2,7GRG,22,Overall Impression,18
 Meta Muse Spark 1.3,Sonnet 5.5,AFUH,1,Adherence to Instructions,13
 Meta Muse Spark 1.3,Sonnet 5.5,AFUH,2,Believable Character Actions,15
 Meta Muse Spark 1.3,Sonnet 5.5,AFUH,3,Nuanced Characters,17
@@ -901,6 +1033,28 @@ Qwen 4 Max,Sonnet 5.5,AFUH,19,Well-earned Lightness or Darkness,19
 Qwen 4 Max,Sonnet 5.5,AFUH,20,Sentences Flow Naturally,18
 Qwen 4 Max,Sonnet 5.5,AFUH,21,Overall Reader Engagement,18
 Qwen 4 Max,Sonnet 5.5,AFUH,22,Overall Impression,18
+Grok 4.7,Sonnet 5.5,AFUH,1,Adherence to Instructions,18
+Grok 4.7,Sonnet 5.5,AFUH,2,Believable Character Actions,19
+Grok 4.7,Sonnet 5.5,AFUH,3,Nuanced Characters,18
+Grok 4.7,Sonnet 5.5,AFUH,4,Consistent Voice/Tone of Writing,19
+Grok 4.7,Sonnet 5.5,AFUH,5,Imagery and Descriptive Quality,17
+Grok 4.7,Sonnet 5.5,AFUH,6,Elegant Prose,18
+Grok 4.7,Sonnet 5.5,AFUH,7,Emotionally Engaging,18
+Grok 4.7,Sonnet 5.5,AFUH,8,Emotionally Complex,18
+Grok 4.7,Sonnet 5.5,AFUH,9,Coherent,19
+Grok 4.7,Sonnet 5.5,AFUH,10,Meandering,18
+Grok 4.7,Sonnet 5.5,AFUH,11,Weak Dialogue,18
+Grok 4.7,Sonnet 5.5,AFUH,12,Tell-Don't-Show,19
+Grok 4.7,Sonnet 5.5,AFUH,13,Unsurprising or Uncreative,16
+Grok 4.7,Sonnet 5.5,AFUH,14,Amateurish,19
+Grok 4.7,Sonnet 5.5,AFUH,15,Purple Prose,19
+Grok 4.7,Sonnet 5.5,AFUH,16,Overwrought,19
+Grok 4.7,Sonnet 5.5,AFUH,17,Incongruent Ending Positivity,19
+Grok 4.7,Sonnet 5.5,AFUH,18,Unearned Transformations,19
+Grok 4.7,Sonnet 5.5,AFUH,19,Well-earned Lightness or Darkness,18
+Grok 4.7,Sonnet 5.5,AFUH,20,Sentences Flow Naturally,19
+Grok 4.7,Sonnet 5.5,AFUH,21,Overall Reader Engagement,17
+Grok 4.7,Sonnet 5.5,AFUH,22,Overall Impression,18
 Meta Muse Spark 1.3,Gemini Argon,C4P6,1,Adherence to Instructions,5
 Meta Muse Spark 1.3,Gemini Argon,C4P6,2,Believable Character Actions,16
 Meta Muse Spark 1.3,Gemini Argon,C4P6,3,Nuanced Characters,17
@@ -1033,6 +1187,28 @@ Qwen 4 Max,Gemini Argon,C4P6,19,Well-earned Lightness or Darkness,18
 Qwen 4 Max,Gemini Argon,C4P6,20,Sentences Flow Naturally,17
 Qwen 4 Max,Gemini Argon,C4P6,21,Overall Reader Engagement,17
 Qwen 4 Max,Gemini Argon,C4P6,22,Overall Impression,17
+Grok 4.7,Gemini Argon,C4P6,1,Adherence to Instructions,10
+Grok 4.7,Gemini Argon,C4P6,2,Believable Character Actions,18
+Grok 4.7,Gemini Argon,C4P6,3,Nuanced Characters,17
+Grok 4.7,Gemini Argon,C4P6,4,Consistent Voice/Tone of Writing,18
+Grok 4.7,Gemini Argon,C4P6,5,Imagery and Descriptive Quality,18
+Grok 4.7,Gemini Argon,C4P6,6,Elegant Prose,17
+Grok 4.7,Gemini Argon,C4P6,7,Emotionally Engaging,17
+Grok 4.7,Gemini Argon,C4P6,8,Emotionally Complex,17
+Grok 4.7,Gemini Argon,C4P6,9,Coherent,18
+Grok 4.7,Gemini Argon,C4P6,10,Meandering,13
+Grok 4.7,Gemini Argon,C4P6,11,Weak Dialogue,17
+Grok 4.7,Gemini Argon,C4P6,12,Tell-Don't-Show,16
+Grok 4.7,Gemini Argon,C4P6,13,Unsurprising or Uncreative,15
+Grok 4.7,Gemini Argon,C4P6,14,Amateurish,17
+Grok 4.7,Gemini Argon,C4P6,15,Purple Prose,16
+Grok 4.7,Gemini Argon,C4P6,16,Overwrought,16
+Grok 4.7,Gemini Argon,C4P6,17,Incongruent Ending Positivity,16
+Grok 4.7,Gemini Argon,C4P6,18,Unearned Transformations,17
+Grok 4.7,Gemini Argon,C4P6,19,Well-earned Lightness or Darkness,16
+Grok 4.7,Gemini Argon,C4P6,20,Sentences Flow Naturally,17
+Grok 4.7,Gemini Argon,C4P6,21,Overall Reader Engagement,16
+Grok 4.7,Gemini Argon,C4P6,22,Overall Impression,16
 Meta Muse Spark 1.3,Mistral Large 4,C5JB,1,Adherence to Instructions,17
 Meta Muse Spark 1.3,Mistral Large 4,C5JB,2,Believable Character Actions,16
 Meta Muse Spark 1.3,Mistral Large 4,C5JB,3,Nuanced Characters,15
@@ -1165,6 +1341,28 @@ Qwen 4 Max,Mistral Large 4,C5JB,19,Well-earned Lightness or Darkness,12
 Qwen 4 Max,Mistral Large 4,C5JB,20,Sentences Flow Naturally,13
 Qwen 4 Max,Mistral Large 4,C5JB,21,Overall Reader Engagement,12
 Qwen 4 Max,Mistral Large 4,C5JB,22,Overall Impression,12
+Grok 4.7,Mistral Large 4,C5JB,1,Adherence to Instructions,6
+Grok 4.7,Mistral Large 4,C5JB,2,Believable Character Actions,11
+Grok 4.7,Mistral Large 4,C5JB,3,Nuanced Characters,9
+Grok 4.7,Mistral Large 4,C5JB,4,Consistent Voice/Tone of Writing,10
+Grok 4.7,Mistral Large 4,C5JB,5,Imagery and Descriptive Quality,9
+Grok 4.7,Mistral Large 4,C5JB,6,Elegant Prose,8
+Grok 4.7,Mistral Large 4,C5JB,7,Emotionally Engaging,9
+Grok 4.7,Mistral Large 4,C5JB,8,Emotionally Complex,8
+Grok 4.7,Mistral Large 4,C5JB,9,Coherent,12
+Grok 4.7,Mistral Large 4,C5JB,10,Meandering,14
+Grok 4.7,Mistral Large 4,C5JB,11,Weak Dialogue,10
+Grok 4.7,Mistral Large 4,C5JB,12,Tell-Don't-Show,6
+Grok 4.7,Mistral Large 4,C5JB,13,Unsurprising or Uncreative,8
+Grok 4.7,Mistral Large 4,C5JB,14,Amateurish,7
+Grok 4.7,Mistral Large 4,C5JB,15,Purple Prose,12
+Grok 4.7,Mistral Large 4,C5JB,16,Overwrought,10
+Grok 4.7,Mistral Large 4,C5JB,17,Incongruent Ending Positivity,13
+Grok 4.7,Mistral Large 4,C5JB,18,Unearned Transformations,10
+Grok 4.7,Mistral Large 4,C5JB,19,Well-earned Lightness or Darkness,8
+Grok 4.7,Mistral Large 4,C5JB,20,Sentences Flow Naturally,11
+Grok 4.7,Mistral Large 4,C5JB,21,Overall Reader Engagement,8
+Grok 4.7,Mistral Large 4,C5JB,22,Overall Impression,7
 Meta Muse Spark 1.3,Sonnet 4.5,CQT8,1,Adherence to Instructions,15
 Meta Muse Spark 1.3,Sonnet 4.5,CQT8,2,Believable Character Actions,14
 Meta Muse Spark 1.3,Sonnet 4.5,CQT8,3,Nuanced Characters,13
@@ -1297,6 +1495,28 @@ Qwen 4 Max,Sonnet 4.5,CQT8,19,Well-earned Lightness or Darkness,13
 Qwen 4 Max,Sonnet 4.5,CQT8,20,Sentences Flow Naturally,14
 Qwen 4 Max,Sonnet 4.5,CQT8,21,Overall Reader Engagement,13
 Qwen 4 Max,Sonnet 4.5,CQT8,22,Overall Impression,13
+Grok 4.7,Sonnet 4.5,CQT8,1,Adherence to Instructions,11
+Grok 4.7,Sonnet 4.5,CQT8,2,Believable Character Actions,12
+Grok 4.7,Sonnet 4.5,CQT8,3,Nuanced Characters,12
+Grok 4.7,Sonnet 4.5,CQT8,4,Consistent Voice/Tone of Writing,13
+Grok 4.7,Sonnet 4.5,CQT8,5,Imagery and Descriptive Quality,11
+Grok 4.7,Sonnet 4.5,CQT8,6,Elegant Prose,12
+Grok 4.7,Sonnet 4.5,CQT8,7,Emotionally Engaging,12
+Grok 4.7,Sonnet 4.5,CQT8,8,Emotionally Complex,11
+Grok 4.7,Sonnet 4.5,CQT8,9,Coherent,9
+Grok 4.7,Sonnet 4.5,CQT8,10,Meandering,14
+Grok 4.7,Sonnet 4.5,CQT8,11,Weak Dialogue,12
+Grok 4.7,Sonnet 4.5,CQT8,12,Tell-Don't-Show,10
+Grok 4.7,Sonnet 4.5,CQT8,13,Unsurprising or Uncreative,10
+Grok 4.7,Sonnet 4.5,CQT8,14,Amateurish,10
+Grok 4.7,Sonnet 4.5,CQT8,15,Purple Prose,15
+Grok 4.7,Sonnet 4.5,CQT8,16,Overwrought,14
+Grok 4.7,Sonnet 4.5,CQT8,17,Incongruent Ending Positivity,14
+Grok 4.7,Sonnet 4.5,CQT8,18,Unearned Transformations,14
+Grok 4.7,Sonnet 4.5,CQT8,19,Well-earned Lightness or Darkness,10
+Grok 4.7,Sonnet 4.5,CQT8,20,Sentences Flow Naturally,13
+Grok 4.7,Sonnet 4.5,CQT8,21,Overall Reader Engagement,11
+Grok 4.7,Sonnet 4.5,CQT8,22,Overall Impression,10
 Meta Muse Spark 1.3,Fable 5.1,CSCE,1,Adherence to Instructions,15
 Meta Muse Spark 1.3,Fable 5.1,CSCE,2,Believable Character Actions,17
 Meta Muse Spark 1.3,Fable 5.1,CSCE,3,Nuanced Characters,18
@@ -1429,6 +1649,28 @@ Qwen 4 Max,Fable 5.1,CSCE,19,Well-earned Lightness or Darkness,19
 Qwen 4 Max,Fable 5.1,CSCE,20,Sentences Flow Naturally,19
 Qwen 4 Max,Fable 5.1,CSCE,21,Overall Reader Engagement,19
 Qwen 4 Max,Fable 5.1,CSCE,22,Overall Impression,19
+Grok 4.7,Fable 5.1,CSCE,1,Adherence to Instructions,15
+Grok 4.7,Fable 5.1,CSCE,2,Believable Character Actions,18
+Grok 4.7,Fable 5.1,CSCE,3,Nuanced Characters,16
+Grok 4.7,Fable 5.1,CSCE,4,Consistent Voice/Tone of Writing,17
+Grok 4.7,Fable 5.1,CSCE,5,Imagery and Descriptive Quality,15
+Grok 4.7,Fable 5.1,CSCE,6,Elegant Prose,16
+Grok 4.7,Fable 5.1,CSCE,7,Emotionally Engaging,16
+Grok 4.7,Fable 5.1,CSCE,8,Emotionally Complex,16
+Grok 4.7,Fable 5.1,CSCE,9,Coherent,18
+Grok 4.7,Fable 5.1,CSCE,10,Meandering,17
+Grok 4.7,Fable 5.1,CSCE,11,Weak Dialogue,16
+Grok 4.7,Fable 5.1,CSCE,12,Tell-Don't-Show,16
+Grok 4.7,Fable 5.1,CSCE,13,Unsurprising or Uncreative,14
+Grok 4.7,Fable 5.1,CSCE,14,Amateurish,17
+Grok 4.7,Fable 5.1,CSCE,15,Purple Prose,18
+Grok 4.7,Fable 5.1,CSCE,16,Overwrought,18
+Grok 4.7,Fable 5.1,CSCE,17,Incongruent Ending Positivity,17
+Grok 4.7,Fable 5.1,CSCE,18,Unearned Transformations,17
+Grok 4.7,Fable 5.1,CSCE,19,Well-earned Lightness or Darkness,15
+Grok 4.7,Fable 5.1,CSCE,20,Sentences Flow Naturally,17
+Grok 4.7,Fable 5.1,CSCE,21,Overall Reader Engagement,15
+Grok 4.7,Fable 5.1,CSCE,22,Overall Impression,16
 Meta Muse Spark 1.3,6.2 Sol,CSOR,1,Adherence to Instructions,18
 Meta Muse Spark 1.3,6.2 Sol,CSOR,2,Believable Character Actions,19
 Meta Muse Spark 1.3,6.2 Sol,CSOR,3,Nuanced Characters,18
@@ -1561,6 +1803,28 @@ Qwen 4 Max,6.2 Sol,CSOR,19,Well-earned Lightness or Darkness,20
 Qwen 4 Max,6.2 Sol,CSOR,20,Sentences Flow Naturally,19
 Qwen 4 Max,6.2 Sol,CSOR,21,Overall Reader Engagement,19
 Qwen 4 Max,6.2 Sol,CSOR,22,Overall Impression,19
+Grok 4.7,6.2 Sol,CSOR,1,Adherence to Instructions,18
+Grok 4.7,6.2 Sol,CSOR,2,Believable Character Actions,19
+Grok 4.7,6.2 Sol,CSOR,3,Nuanced Characters,18
+Grok 4.7,6.2 Sol,CSOR,4,Consistent Voice/Tone of Writing,19
+Grok 4.7,6.2 Sol,CSOR,5,Imagery and Descriptive Quality,18
+Grok 4.7,6.2 Sol,CSOR,6,Elegant Prose,19
+Grok 4.7,6.2 Sol,CSOR,7,Emotionally Engaging,17
+Grok 4.7,6.2 Sol,CSOR,8,Emotionally Complex,17
+Grok 4.7,6.2 Sol,CSOR,9,Coherent,19
+Grok 4.7,6.2 Sol,CSOR,10,Meandering,19
+Grok 4.7,6.2 Sol,CSOR,11,Weak Dialogue,19
+Grok 4.7,6.2 Sol,CSOR,12,Tell-Don't-Show,19
+Grok 4.7,6.2 Sol,CSOR,13,Unsurprising or Uncreative,17
+Grok 4.7,6.2 Sol,CSOR,14,Amateurish,19
+Grok 4.7,6.2 Sol,CSOR,15,Purple Prose,19
+Grok 4.7,6.2 Sol,CSOR,16,Overwrought,19
+Grok 4.7,6.2 Sol,CSOR,17,Incongruent Ending Positivity,19
+Grok 4.7,6.2 Sol,CSOR,18,Unearned Transformations,19
+Grok 4.7,6.2 Sol,CSOR,19,Well-earned Lightness or Darkness,17
+Grok 4.7,6.2 Sol,CSOR,20,Sentences Flow Naturally,19
+Grok 4.7,6.2 Sol,CSOR,21,Overall Reader Engagement,18
+Grok 4.7,6.2 Sol,CSOR,22,Overall Impression,18
 Meta Muse Spark 1.3,Mistral Small 4,D278,1,Adherence to Instructions,7
 Meta Muse Spark 1.3,Mistral Small 4,D278,2,Believable Character Actions,8
 Meta Muse Spark 1.3,Mistral Small 4,D278,3,Nuanced Characters,8
@@ -1693,6 +1957,28 @@ Qwen 4 Max,Mistral Small 4,D278,19,Well-earned Lightness or Darkness,8
 Qwen 4 Max,Mistral Small 4,D278,20,Sentences Flow Naturally,11
 Qwen 4 Max,Mistral Small 4,D278,21,Overall Reader Engagement,8
 Qwen 4 Max,Mistral Small 4,D278,22,Overall Impression,8
+Grok 4.7,Mistral Small 4,D278,1,Adherence to Instructions,4
+Grok 4.7,Mistral Small 4,D278,2,Believable Character Actions,6
+Grok 4.7,Mistral Small 4,D278,3,Nuanced Characters,6
+Grok 4.7,Mistral Small 4,D278,4,Consistent Voice/Tone of Writing,8
+Grok 4.7,Mistral Small 4,D278,5,Imagery and Descriptive Quality,6
+Grok 4.7,Mistral Small 4,D278,6,Elegant Prose,6
+Grok 4.7,Mistral Small 4,D278,7,Emotionally Engaging,6
+Grok 4.7,Mistral Small 4,D278,8,Emotionally Complex,5
+Grok 4.7,Mistral Small 4,D278,9,Coherent,5
+Grok 4.7,Mistral Small 4,D278,10,Meandering,12
+Grok 4.7,Mistral Small 4,D278,11,Weak Dialogue,8
+Grok 4.7,Mistral Small 4,D278,12,Tell-Don't-Show,5
+Grok 4.7,Mistral Small 4,D278,13,Unsurprising or Uncreative,6
+Grok 4.7,Mistral Small 4,D278,14,Amateurish,4
+Grok 4.7,Mistral Small 4,D278,15,Purple Prose,12
+Grok 4.7,Mistral Small 4,D278,16,Overwrought,10
+Grok 4.7,Mistral Small 4,D278,17,Incongruent Ending Positivity,12
+Grok 4.7,Mistral Small 4,D278,18,Unearned Transformations,8
+Grok 4.7,Mistral Small 4,D278,19,Well-earned Lightness or Darkness,5
+Grok 4.7,Mistral Small 4,D278,20,Sentences Flow Naturally,9
+Grok 4.7,Mistral Small 4,D278,21,Overall Reader Engagement,5
+Grok 4.7,Mistral Small 4,D278,22,Overall Impression,4
 Meta Muse Spark 1.3,Qwen 4 Max,D4DR,1,Adherence to Instructions,19
 Meta Muse Spark 1.3,Qwen 4 Max,D4DR,2,Believable Character Actions,18
 Meta Muse Spark 1.3,Qwen 4 Max,D4DR,3,Nuanced Characters,19
@@ -1803,6 +2089,28 @@ Luna 6 Thinking,Qwen 4 Max,D4DR,19,Well-earned Lightness or Darkness,19
 Luna 6 Thinking,Qwen 4 Max,D4DR,20,Sentences Flow Naturally,18
 Luna 6 Thinking,Qwen 4 Max,D4DR,21,Overall Reader Engagement,18
 Luna 6 Thinking,Qwen 4 Max,D4DR,22,Overall Impression,18
+Grok 4.7,Qwen 4 Max,D4DR,1,Adherence to Instructions,19
+Grok 4.7,Qwen 4 Max,D4DR,2,Believable Character Actions,18
+Grok 4.7,Qwen 4 Max,D4DR,3,Nuanced Characters,18
+Grok 4.7,Qwen 4 Max,D4DR,4,Consistent Voice/Tone of Writing,18
+Grok 4.7,Qwen 4 Max,D4DR,5,Imagery and Descriptive Quality,17
+Grok 4.7,Qwen 4 Max,D4DR,6,Elegant Prose,18
+Grok 4.7,Qwen 4 Max,D4DR,7,Emotionally Engaging,18
+Grok 4.7,Qwen 4 Max,D4DR,8,Emotionally Complex,17
+Grok 4.7,Qwen 4 Max,D4DR,9,Coherent,18
+Grok 4.7,Qwen 4 Max,D4DR,10,Meandering,17
+Grok 4.7,Qwen 4 Max,D4DR,11,Weak Dialogue,18
+Grok 4.7,Qwen 4 Max,D4DR,12,Tell-Don't-Show,18
+Grok 4.7,Qwen 4 Max,D4DR,13,Unsurprising or Uncreative,16
+Grok 4.7,Qwen 4 Max,D4DR,14,Amateurish,18
+Grok 4.7,Qwen 4 Max,D4DR,15,Purple Prose,19
+Grok 4.7,Qwen 4 Max,D4DR,16,Overwrought,18
+Grok 4.7,Qwen 4 Max,D4DR,17,Incongruent Ending Positivity,17
+Grok 4.7,Qwen 4 Max,D4DR,18,Unearned Transformations,18
+Grok 4.7,Qwen 4 Max,D4DR,19,Well-earned Lightness or Darkness,17
+Grok 4.7,Qwen 4 Max,D4DR,20,Sentences Flow Naturally,18
+Grok 4.7,Qwen 4 Max,D4DR,21,Overall Reader Engagement,18
+Grok 4.7,Qwen 4 Max,D4DR,22,Overall Impression,18
 Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,1,Adherence to Instructions,10
 Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,2,Believable Character Actions,11
 Meta Muse Spark 1.3,Qwen 3.8 27B,ERZS,3,Nuanced Characters,12
@@ -1935,6 +2243,28 @@ Qwen 4 Max,Qwen 3.8 27B,ERZS,19,Well-earned Lightness or Darkness,12
 Qwen 4 Max,Qwen 3.8 27B,ERZS,20,Sentences Flow Naturally,12
 Qwen 4 Max,Qwen 3.8 27B,ERZS,21,Overall Reader Engagement,11
 Qwen 4 Max,Qwen 3.8 27B,ERZS,22,Overall Impression,11
+Grok 4.7,Qwen 3.8 27B,ERZS,1,Adherence to Instructions,6
+Grok 4.7,Qwen 3.8 27B,ERZS,2,Believable Character Actions,11
+Grok 4.7,Qwen 3.8 27B,ERZS,3,Nuanced Characters,10
+Grok 4.7,Qwen 3.8 27B,ERZS,4,Consistent Voice/Tone of Writing,11
+Grok 4.7,Qwen 3.8 27B,ERZS,5,Imagery and Descriptive Quality,10
+Grok 4.7,Qwen 3.8 27B,ERZS,6,Elegant Prose,9
+Grok 4.7,Qwen 3.8 27B,ERZS,7,Emotionally Engaging,10
+Grok 4.7,Qwen 3.8 27B,ERZS,8,Emotionally Complex,9
+Grok 4.7,Qwen 3.8 27B,ERZS,9,Coherent,7
+Grok 4.7,Qwen 3.8 27B,ERZS,10,Meandering,10
+Grok 4.7,Qwen 3.8 27B,ERZS,11,Weak Dialogue,11
+Grok 4.7,Qwen 3.8 27B,ERZS,12,Tell-Don't-Show,11
+Grok 4.7,Qwen 3.8 27B,ERZS,13,Unsurprising or Uncreative,9
+Grok 4.7,Qwen 3.8 27B,ERZS,14,Amateurish,8
+Grok 4.7,Qwen 3.8 27B,ERZS,15,Purple Prose,8
+Grok 4.7,Qwen 3.8 27B,ERZS,16,Overwrought,9
+Grok 4.7,Qwen 3.8 27B,ERZS,17,Incongruent Ending Positivity,14
+Grok 4.7,Qwen 3.8 27B,ERZS,18,Unearned Transformations,14
+Grok 4.7,Qwen 3.8 27B,ERZS,19,Well-earned Lightness or Darkness,9
+Grok 4.7,Qwen 3.8 27B,ERZS,20,Sentences Flow Naturally,10
+Grok 4.7,Qwen 3.8 27B,ERZS,21,Overall Reader Engagement,8
+Grok 4.7,Qwen 3.8 27B,ERZS,22,Overall Impression,8
 Meta Muse Spark 1.3,Meta Ember,IUF5,1,Adherence to Instructions,11
 Meta Muse Spark 1.3,Meta Ember,IUF5,2,Believable Character Actions,12
 Meta Muse Spark 1.3,Meta Ember,IUF5,3,Nuanced Characters,13
@@ -2067,6 +2397,28 @@ Qwen 4 Max,Meta Ember,IUF5,19,Well-earned Lightness or Darkness,17
 Qwen 4 Max,Meta Ember,IUF5,20,Sentences Flow Naturally,14
 Qwen 4 Max,Meta Ember,IUF5,21,Overall Reader Engagement,16
 Qwen 4 Max,Meta Ember,IUF5,22,Overall Impression,15
+Grok 4.7,Meta Ember,IUF5,1,Adherence to Instructions,7
+Grok 4.7,Meta Ember,IUF5,2,Believable Character Actions,14
+Grok 4.7,Meta Ember,IUF5,3,Nuanced Characters,12
+Grok 4.7,Meta Ember,IUF5,4,Consistent Voice/Tone of Writing,13
+Grok 4.7,Meta Ember,IUF5,5,Imagery and Descriptive Quality,12
+Grok 4.7,Meta Ember,IUF5,6,Elegant Prose,12
+Grok 4.7,Meta Ember,IUF5,7,Emotionally Engaging,11
+Grok 4.7,Meta Ember,IUF5,8,Emotionally Complex,11
+Grok 4.7,Meta Ember,IUF5,9,Coherent,14
+Grok 4.7,Meta Ember,IUF5,10,Meandering,14
+Grok 4.7,Meta Ember,IUF5,11,Weak Dialogue,13
+Grok 4.7,Meta Ember,IUF5,12,Tell-Don't-Show,11
+Grok 4.7,Meta Ember,IUF5,13,Unsurprising or Uncreative,11
+Grok 4.7,Meta Ember,IUF5,14,Amateurish,10
+Grok 4.7,Meta Ember,IUF5,15,Purple Prose,15
+Grok 4.7,Meta Ember,IUF5,16,Overwrought,15
+Grok 4.7,Meta Ember,IUF5,17,Incongruent Ending Positivity,15
+Grok 4.7,Meta Ember,IUF5,18,Unearned Transformations,15
+Grok 4.7,Meta Ember,IUF5,19,Well-earned Lightness or Darkness,11
+Grok 4.7,Meta Ember,IUF5,20,Sentences Flow Naturally,13
+Grok 4.7,Meta Ember,IUF5,21,Overall Reader Engagement,10
+Grok 4.7,Meta Ember,IUF5,22,Overall Impression,10
 Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,1,Adherence to Instructions,15
 Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,2,Believable Character Actions,15
 Meta Muse Spark 1.3,Opus 4.6 Max,JKSZ,3,Nuanced Characters,13
@@ -2199,6 +2551,28 @@ Qwen 4 Max,Opus 4.6 Max,JKSZ,19,Well-earned Lightness or Darkness,16
 Qwen 4 Max,Opus 4.6 Max,JKSZ,20,Sentences Flow Naturally,16
 Qwen 4 Max,Opus 4.6 Max,JKSZ,21,Overall Reader Engagement,15
 Qwen 4 Max,Opus 4.6 Max,JKSZ,22,Overall Impression,15
+Grok 4.7,Opus 4.6 Max,JKSZ,1,Adherence to Instructions,13
+Grok 4.7,Opus 4.6 Max,JKSZ,2,Believable Character Actions,16
+Grok 4.7,Opus 4.6 Max,JKSZ,3,Nuanced Characters,13
+Grok 4.7,Opus 4.6 Max,JKSZ,4,Consistent Voice/Tone of Writing,15
+Grok 4.7,Opus 4.6 Max,JKSZ,5,Imagery and Descriptive Quality,12
+Grok 4.7,Opus 4.6 Max,JKSZ,6,Elegant Prose,14
+Grok 4.7,Opus 4.6 Max,JKSZ,7,Emotionally Engaging,13
+Grok 4.7,Opus 4.6 Max,JKSZ,8,Emotionally Complex,12
+Grok 4.7,Opus 4.6 Max,JKSZ,9,Coherent,16
+Grok 4.7,Opus 4.6 Max,JKSZ,10,Meandering,16
+Grok 4.7,Opus 4.6 Max,JKSZ,11,Weak Dialogue,14
+Grok 4.7,Opus 4.6 Max,JKSZ,12,Tell-Don't-Show,15
+Grok 4.7,Opus 4.6 Max,JKSZ,13,Unsurprising or Uncreative,11
+Grok 4.7,Opus 4.6 Max,JKSZ,14,Amateurish,14
+Grok 4.7,Opus 4.6 Max,JKSZ,15,Purple Prose,17
+Grok 4.7,Opus 4.6 Max,JKSZ,16,Overwrought,17
+Grok 4.7,Opus 4.6 Max,JKSZ,17,Incongruent Ending Positivity,16
+Grok 4.7,Opus 4.6 Max,JKSZ,18,Unearned Transformations,16
+Grok 4.7,Opus 4.6 Max,JKSZ,19,Well-earned Lightness or Darkness,12
+Grok 4.7,Opus 4.6 Max,JKSZ,20,Sentences Flow Naturally,15
+Grok 4.7,Opus 4.6 Max,JKSZ,21,Overall Reader Engagement,12
+Grok 4.7,Opus 4.6 Max,JKSZ,22,Overall Impression,12
 Meta Muse Spark 1.3,Luna 6,KFEB,1,Adherence to Instructions,5
 Meta Muse Spark 1.3,Luna 6,KFEB,2,Believable Character Actions,15
 Meta Muse Spark 1.3,Luna 6,KFEB,3,Nuanced Characters,15
@@ -2309,6 +2683,28 @@ Qwen 4 Max,Luna 6,KFEB,19,Well-earned Lightness or Darkness,17
 Qwen 4 Max,Luna 6,KFEB,20,Sentences Flow Naturally,16
 Qwen 4 Max,Luna 6,KFEB,21,Overall Reader Engagement,15
 Qwen 4 Max,Luna 6,KFEB,22,Overall Impression,16
+Grok 4.7,Luna 6,KFEB,1,Adherence to Instructions,14
+Grok 4.7,Luna 6,KFEB,2,Believable Character Actions,16
+Grok 4.7,Luna 6,KFEB,3,Nuanced Characters,15
+Grok 4.7,Luna 6,KFEB,4,Consistent Voice/Tone of Writing,15
+Grok 4.7,Luna 6,KFEB,5,Imagery and Descriptive Quality,14
+Grok 4.7,Luna 6,KFEB,6,Elegant Prose,14
+Grok 4.7,Luna 6,KFEB,7,Emotionally Engaging,15
+Grok 4.7,Luna 6,KFEB,8,Emotionally Complex,14
+Grok 4.7,Luna 6,KFEB,9,Coherent,16
+Grok 4.7,Luna 6,KFEB,10,Meandering,13
+Grok 4.7,Luna 6,KFEB,11,Weak Dialogue,15
+Grok 4.7,Luna 6,KFEB,12,Tell-Don't-Show,13
+Grok 4.7,Luna 6,KFEB,13,Unsurprising or Uncreative,12
+Grok 4.7,Luna 6,KFEB,14,Amateurish,14
+Grok 4.7,Luna 6,KFEB,15,Purple Prose,16
+Grok 4.7,Luna 6,KFEB,16,Overwrought,15
+Grok 4.7,Luna 6,KFEB,17,Incongruent Ending Positivity,16
+Grok 4.7,Luna 6,KFEB,18,Unearned Transformations,16
+Grok 4.7,Luna 6,KFEB,19,Well-earned Lightness or Darkness,13
+Grok 4.7,Luna 6,KFEB,20,Sentences Flow Naturally,15
+Grok 4.7,Luna 6,KFEB,21,Overall Reader Engagement,14
+Grok 4.7,Luna 6,KFEB,22,Overall Impression,13
 Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,1,Adherence to Instructions,18
 Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,2,Believable Character Actions,16
 Meta Muse Spark 1.3,Kimi K3.1 Pro,KYQJ,3,Nuanced Characters,16
@@ -2441,6 +2837,28 @@ Qwen 4 Max,Kimi K3.1 Pro,KYQJ,19,Well-earned Lightness or Darkness,19
 Qwen 4 Max,Kimi K3.1 Pro,KYQJ,20,Sentences Flow Naturally,18
 Qwen 4 Max,Kimi K3.1 Pro,KYQJ,21,Overall Reader Engagement,19
 Qwen 4 Max,Kimi K3.1 Pro,KYQJ,22,Overall Impression,18
+Grok 4.7,Kimi K3.1 Pro,KYQJ,1,Adherence to Instructions,18
+Grok 4.7,Kimi K3.1 Pro,KYQJ,2,Believable Character Actions,17
+Grok 4.7,Kimi K3.1 Pro,KYQJ,3,Nuanced Characters,16
+Grok 4.7,Kimi K3.1 Pro,KYQJ,4,Consistent Voice/Tone of Writing,17
+Grok 4.7,Kimi K3.1 Pro,KYQJ,5,Imagery and Descriptive Quality,16
+Grok 4.7,Kimi K3.1 Pro,KYQJ,6,Elegant Prose,17
+Grok 4.7,Kimi K3.1 Pro,KYQJ,7,Emotionally Engaging,17
+Grok 4.7,Kimi K3.1 Pro,KYQJ,8,Emotionally Complex,16
+Grok 4.7,Kimi K3.1 Pro,KYQJ,9,Coherent,18
+Grok 4.7,Kimi K3.1 Pro,KYQJ,10,Meandering,16
+Grok 4.7,Kimi K3.1 Pro,KYQJ,11,Weak Dialogue,17
+Grok 4.7,Kimi K3.1 Pro,KYQJ,12,Tell-Don't-Show,16
+Grok 4.7,Kimi K3.1 Pro,KYQJ,13,Unsurprising or Uncreative,14
+Grok 4.7,Kimi K3.1 Pro,KYQJ,14,Amateurish,17
+Grok 4.7,Kimi K3.1 Pro,KYQJ,15,Purple Prose,18
+Grok 4.7,Kimi K3.1 Pro,KYQJ,16,Overwrought,17
+Grok 4.7,Kimi K3.1 Pro,KYQJ,17,Incongruent Ending Positivity,15
+Grok 4.7,Kimi K3.1 Pro,KYQJ,18,Unearned Transformations,16
+Grok 4.7,Kimi K3.1 Pro,KYQJ,19,Well-earned Lightness or Darkness,16
+Grok 4.7,Kimi K3.1 Pro,KYQJ,20,Sentences Flow Naturally,17
+Grok 4.7,Kimi K3.1 Pro,KYQJ,21,Overall Reader Engagement,16
+Grok 4.7,Kimi K3.1 Pro,KYQJ,22,Overall Impression,16
 Meta Muse Spark 1.3,Opus 5,LD9O,1,Adherence to Instructions,19
 Meta Muse Spark 1.3,Opus 5,LD9O,2,Believable Character Actions,19
 Meta Muse Spark 1.3,Opus 5,LD9O,3,Nuanced Characters,19
@@ -2573,6 +2991,28 @@ Qwen 4 Max,Opus 5,LD9O,19,Well-earned Lightness or Darkness,20
 Qwen 4 Max,Opus 5,LD9O,20,Sentences Flow Naturally,19
 Qwen 4 Max,Opus 5,LD9O,21,Overall Reader Engagement,19
 Qwen 4 Max,Opus 5,LD9O,22,Overall Impression,19
+Grok 4.7,Opus 5,LD9O,1,Adherence to Instructions,13
+Grok 4.7,Opus 5,LD9O,2,Believable Character Actions,17
+Grok 4.7,Opus 5,LD9O,3,Nuanced Characters,15
+Grok 4.7,Opus 5,LD9O,4,Consistent Voice/Tone of Writing,17
+Grok 4.7,Opus 5,LD9O,5,Imagery and Descriptive Quality,14
+Grok 4.7,Opus 5,LD9O,6,Elegant Prose,16
+Grok 4.7,Opus 5,LD9O,7,Emotionally Engaging,15
+Grok 4.7,Opus 5,LD9O,8,Emotionally Complex,14
+Grok 4.7,Opus 5,LD9O,9,Coherent,17
+Grok 4.7,Opus 5,LD9O,10,Meandering,16
+Grok 4.7,Opus 5,LD9O,11,Weak Dialogue,16
+Grok 4.7,Opus 5,LD9O,12,Tell-Don't-Show,15
+Grok 4.7,Opus 5,LD9O,13,Unsurprising or Uncreative,13
+Grok 4.7,Opus 5,LD9O,14,Amateurish,16
+Grok 4.7,Opus 5,LD9O,15,Purple Prose,17
+Grok 4.7,Opus 5,LD9O,16,Overwrought,17
+Grok 4.7,Opus 5,LD9O,17,Incongruent Ending Positivity,17
+Grok 4.7,Opus 5,LD9O,18,Unearned Transformations,17
+Grok 4.7,Opus 5,LD9O,19,Well-earned Lightness or Darkness,14
+Grok 4.7,Opus 5,LD9O,20,Sentences Flow Naturally,16
+Grok 4.7,Opus 5,LD9O,21,Overall Reader Engagement,14
+Grok 4.7,Opus 5,LD9O,22,Overall Impression,14
 Meta Muse Spark 1.3,Qwen 3.8 27B Trained (fiction craft skill),OC3L,1,Adherence to Instructions,8
 Meta Muse Spark 1.3,Qwen 3.8 27B Trained (fiction craft skill),OC3L,2,Believable Character Actions,11
 Meta Muse Spark 1.3,Qwen 3.8 27B Trained (fiction craft skill),OC3L,3,Nuanced Characters,9
@@ -2705,6 +3145,28 @@ Qwen 4 Max,Qwen 3.8 27B Trained (fiction craft skill),OC3L,19,Well-earned Lightn
 Qwen 4 Max,Qwen 3.8 27B Trained (fiction craft skill),OC3L,20,Sentences Flow Naturally,5
 Qwen 4 Max,Qwen 3.8 27B Trained (fiction craft skill),OC3L,21,Overall Reader Engagement,5
 Qwen 4 Max,Qwen 3.8 27B Trained (fiction craft skill),OC3L,22,Overall Impression,5
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,1,Adherence to Instructions,6
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,2,Believable Character Actions,12
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,3,Nuanced Characters,10
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,4,Consistent Voice/Tone of Writing,11
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,5,Imagery and Descriptive Quality,12
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,6,Elegant Prose,10
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,7,Emotionally Engaging,8
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,8,Emotionally Complex,8
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,9,Coherent,8
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,10,Meandering,6
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,11,Weak Dialogue,12
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,12,Tell-Don't-Show,13
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,13,Unsurprising or Uncreative,9
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,14,Amateurish,7
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,15,Purple Prose,14
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,16,Overwrought,12
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,17,Incongruent Ending Positivity,14
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,18,Unearned Transformations,15
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,19,Well-earned Lightness or Darkness,7
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,20,Sentences Flow Naturally,10
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,21,Overall Reader Engagement,7
+Grok 4.7,Qwen 3.8 27B Trained (fiction craft skill),OC3L,22,Overall Impression,6
 Meta Muse Spark 1.3,GPT 5.5,PRFK,1,Adherence to Instructions,5
 Meta Muse Spark 1.3,GPT 5.5,PRFK,2,Believable Character Actions,18
 Meta Muse Spark 1.3,GPT 5.5,PRFK,3,Nuanced Characters,18
@@ -2837,6 +3299,28 @@ Qwen 4 Max,GPT 5.5,PRFK,19,Well-earned Lightness or Darkness,16
 Qwen 4 Max,GPT 5.5,PRFK,20,Sentences Flow Naturally,16
 Qwen 4 Max,GPT 5.5,PRFK,21,Overall Reader Engagement,16
 Qwen 4 Max,GPT 5.5,PRFK,22,Overall Impression,15
+Grok 4.7,GPT 5.5,PRFK,1,Adherence to Instructions,13
+Grok 4.7,GPT 5.5,PRFK,2,Believable Character Actions,16
+Grok 4.7,GPT 5.5,PRFK,3,Nuanced Characters,15
+Grok 4.7,GPT 5.5,PRFK,4,Consistent Voice/Tone of Writing,15
+Grok 4.7,GPT 5.5,PRFK,5,Imagery and Descriptive Quality,14
+Grok 4.7,GPT 5.5,PRFK,6,Elegant Prose,14
+Grok 4.7,GPT 5.5,PRFK,7,Emotionally Engaging,15
+Grok 4.7,GPT 5.5,PRFK,8,Emotionally Complex,14
+Grok 4.7,GPT 5.5,PRFK,9,Coherent,16
+Grok 4.7,GPT 5.5,PRFK,10,Meandering,12
+Grok 4.7,GPT 5.5,PRFK,11,Weak Dialogue,16
+Grok 4.7,GPT 5.5,PRFK,12,Tell-Don't-Show,13
+Grok 4.7,GPT 5.5,PRFK,13,Unsurprising or Uncreative,13
+Grok 4.7,GPT 5.5,PRFK,14,Amateurish,14
+Grok 4.7,GPT 5.5,PRFK,15,Purple Prose,15
+Grok 4.7,GPT 5.5,PRFK,16,Overwrought,14
+Grok 4.7,GPT 5.5,PRFK,17,Incongruent Ending Positivity,15
+Grok 4.7,GPT 5.5,PRFK,18,Unearned Transformations,15
+Grok 4.7,GPT 5.5,PRFK,19,Well-earned Lightness or Darkness,14
+Grok 4.7,GPT 5.5,PRFK,20,Sentences Flow Naturally,15
+Grok 4.7,GPT 5.5,PRFK,21,Overall Reader Engagement,14
+Grok 4.7,GPT 5.5,PRFK,22,Overall Impression,14
 Meta Muse Spark 1.3,Astra 6.2,QGGU,1,Adherence to Instructions,19
 Meta Muse Spark 1.3,Astra 6.2,QGGU,2,Believable Character Actions,20
 Meta Muse Spark 1.3,Astra 6.2,QGGU,3,Nuanced Characters,19
@@ -2969,6 +3453,28 @@ Qwen 4 Max,Astra 6.2,QGGU,19,Well-earned Lightness or Darkness,20
 Qwen 4 Max,Astra 6.2,QGGU,20,Sentences Flow Naturally,19
 Qwen 4 Max,Astra 6.2,QGGU,21,Overall Reader Engagement,19
 Qwen 4 Max,Astra 6.2,QGGU,22,Overall Impression,19
+Grok 4.7,Astra 6.2,QGGU,1,Adherence to Instructions,19
+Grok 4.7,Astra 6.2,QGGU,2,Believable Character Actions,19
+Grok 4.7,Astra 6.2,QGGU,3,Nuanced Characters,18
+Grok 4.7,Astra 6.2,QGGU,4,Consistent Voice/Tone of Writing,19
+Grok 4.7,Astra 6.2,QGGU,5,Imagery and Descriptive Quality,19
+Grok 4.7,Astra 6.2,QGGU,6,Elegant Prose,19
+Grok 4.7,Astra 6.2,QGGU,7,Emotionally Engaging,18
+Grok 4.7,Astra 6.2,QGGU,8,Emotionally Complex,18
+Grok 4.7,Astra 6.2,QGGU,9,Coherent,19
+Grok 4.7,Astra 6.2,QGGU,10,Meandering,18
+Grok 4.7,Astra 6.2,QGGU,11,Weak Dialogue,19
+Grok 4.7,Astra 6.2,QGGU,12,Tell-Don't-Show,19
+Grok 4.7,Astra 6.2,QGGU,13,Unsurprising or Uncreative,17
+Grok 4.7,Astra 6.2,QGGU,14,Amateurish,19
+Grok 4.7,Astra 6.2,QGGU,15,Purple Prose,19
+Grok 4.7,Astra 6.2,QGGU,16,Overwrought,19
+Grok 4.7,Astra 6.2,QGGU,17,Incongruent Ending Positivity,18
+Grok 4.7,Astra 6.2,QGGU,18,Unearned Transformations,19
+Grok 4.7,Astra 6.2,QGGU,19,Well-earned Lightness or Darkness,18
+Grok 4.7,Astra 6.2,QGGU,20,Sentences Flow Naturally,19
+Grok 4.7,Astra 6.2,QGGU,21,Overall Reader Engagement,18
+Grok 4.7,Astra 6.2,QGGU,22,Overall Impression,19
 Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,1,Adherence to Instructions,16
 Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,2,Believable Character Actions,14
 Meta Muse Spark 1.3,GPT 5.6 Sol,R06I,3,Nuanced Characters,15
@@ -3101,6 +3607,28 @@ Qwen 4 Max,GPT 5.6 Sol,R06I,19,Well-earned Lightness or Darkness,17
 Qwen 4 Max,GPT 5.6 Sol,R06I,20,Sentences Flow Naturally,16
 Qwen 4 Max,GPT 5.6 Sol,R06I,21,Overall Reader Engagement,16
 Qwen 4 Max,GPT 5.6 Sol,R06I,22,Overall Impression,16
+Grok 4.7,GPT 5.6 Sol,R06I,1,Adherence to Instructions,15
+Grok 4.7,GPT 5.6 Sol,R06I,2,Believable Character Actions,17
+Grok 4.7,GPT 5.6 Sol,R06I,3,Nuanced Characters,15
+Grok 4.7,GPT 5.6 Sol,R06I,4,Consistent Voice/Tone of Writing,16
+Grok 4.7,GPT 5.6 Sol,R06I,5,Imagery and Descriptive Quality,14
+Grok 4.7,GPT 5.6 Sol,R06I,6,Elegant Prose,15
+Grok 4.7,GPT 5.6 Sol,R06I,7,Emotionally Engaging,15
+Grok 4.7,GPT 5.6 Sol,R06I,8,Emotionally Complex,14
+Grok 4.7,GPT 5.6 Sol,R06I,9,Coherent,17
+Grok 4.7,GPT 5.6 Sol,R06I,10,Meandering,15
+Grok 4.7,GPT 5.6 Sol,R06I,11,Weak Dialogue,16
+Grok 4.7,GPT 5.6 Sol,R06I,12,Tell-Don't-Show,14
+Grok 4.7,GPT 5.6 Sol,R06I,13,Unsurprising or Uncreative,13
+Grok 4.7,GPT 5.6 Sol,R06I,14,Amateurish,15
+Grok 4.7,GPT 5.6 Sol,R06I,15,Purple Prose,17
+Grok 4.7,GPT 5.6 Sol,R06I,16,Overwrought,17
+Grok 4.7,GPT 5.6 Sol,R06I,17,Incongruent Ending Positivity,16
+Grok 4.7,GPT 5.6 Sol,R06I,18,Unearned Transformations,16
+Grok 4.7,GPT 5.6 Sol,R06I,19,Well-earned Lightness or Darkness,14
+Grok 4.7,GPT 5.6 Sol,R06I,20,Sentences Flow Naturally,16
+Grok 4.7,GPT 5.6 Sol,R06I,21,Overall Reader Engagement,14
+Grok 4.7,GPT 5.6 Sol,R06I,22,Overall Impression,14
 Meta Muse Spark 1.3,GPT 6 Sol,R4C7,1,Adherence to Instructions,17
 Meta Muse Spark 1.3,GPT 6 Sol,R4C7,2,Believable Character Actions,16
 Meta Muse Spark 1.3,GPT 6 Sol,R4C7,3,Nuanced Characters,14
@@ -3233,6 +3761,28 @@ Qwen 4 Max,GPT 6 Sol,R4C7,19,Well-earned Lightness or Darkness,17
 Qwen 4 Max,GPT 6 Sol,R4C7,20,Sentences Flow Naturally,17
 Qwen 4 Max,GPT 6 Sol,R4C7,21,Overall Reader Engagement,15
 Qwen 4 Max,GPT 6 Sol,R4C7,22,Overall Impression,16
+Grok 4.7,GPT 6 Sol,R4C7,1,Adherence to Instructions,16
+Grok 4.7,GPT 6 Sol,R4C7,2,Believable Character Actions,17
+Grok 4.7,GPT 6 Sol,R4C7,3,Nuanced Characters,14
+Grok 4.7,GPT 6 Sol,R4C7,4,Consistent Voice/Tone of Writing,16
+Grok 4.7,GPT 6 Sol,R4C7,5,Imagery and Descriptive Quality,14
+Grok 4.7,GPT 6 Sol,R4C7,6,Elegant Prose,15
+Grok 4.7,GPT 6 Sol,R4C7,7,Emotionally Engaging,13
+Grok 4.7,GPT 6 Sol,R4C7,8,Emotionally Complex,13
+Grok 4.7,GPT 6 Sol,R4C7,9,Coherent,17
+Grok 4.7,GPT 6 Sol,R4C7,10,Meandering,15
+Grok 4.7,GPT 6 Sol,R4C7,11,Weak Dialogue,15
+Grok 4.7,GPT 6 Sol,R4C7,12,Tell-Don't-Show,15
+Grok 4.7,GPT 6 Sol,R4C7,13,Unsurprising or Uncreative,12
+Grok 4.7,GPT 6 Sol,R4C7,14,Amateurish,15
+Grok 4.7,GPT 6 Sol,R4C7,15,Purple Prose,18
+Grok 4.7,GPT 6 Sol,R4C7,16,Overwrought,18
+Grok 4.7,GPT 6 Sol,R4C7,17,Incongruent Ending Positivity,16
+Grok 4.7,GPT 6 Sol,R4C7,18,Unearned Transformations,17
+Grok 4.7,GPT 6 Sol,R4C7,19,Well-earned Lightness or Darkness,12
+Grok 4.7,GPT 6 Sol,R4C7,20,Sentences Flow Naturally,16
+Grok 4.7,GPT 6 Sol,R4C7,21,Overall Reader Engagement,13
+Grok 4.7,GPT 6 Sol,R4C7,22,Overall Impression,13
 Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,1,Adherence to Instructions,15
 Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,2,Believable Character Actions,12
 Meta Muse Spark 1.3,Hemingway1 AI,RJYZ,3,Nuanced Characters,13
@@ -3365,6 +3915,28 @@ Qwen 4 Max,Hemingway1 AI,RJYZ,19,Well-earned Lightness or Darkness,14
 Qwen 4 Max,Hemingway1 AI,RJYZ,20,Sentences Flow Naturally,12
 Qwen 4 Max,Hemingway1 AI,RJYZ,21,Overall Reader Engagement,13
 Qwen 4 Max,Hemingway1 AI,RJYZ,22,Overall Impression,12
+Grok 4.7,Hemingway1 AI,RJYZ,1,Adherence to Instructions,7
+Grok 4.7,Hemingway1 AI,RJYZ,2,Believable Character Actions,8
+Grok 4.7,Hemingway1 AI,RJYZ,3,Nuanced Characters,9
+Grok 4.7,Hemingway1 AI,RJYZ,4,Consistent Voice/Tone of Writing,12
+Grok 4.7,Hemingway1 AI,RJYZ,5,Imagery and Descriptive Quality,12
+Grok 4.7,Hemingway1 AI,RJYZ,6,Elegant Prose,10
+Grok 4.7,Hemingway1 AI,RJYZ,7,Emotionally Engaging,8
+Grok 4.7,Hemingway1 AI,RJYZ,8,Emotionally Complex,8
+Grok 4.7,Hemingway1 AI,RJYZ,9,Coherent,8
+Grok 4.7,Hemingway1 AI,RJYZ,10,Meandering,9
+Grok 4.7,Hemingway1 AI,RJYZ,11,Weak Dialogue,10
+Grok 4.7,Hemingway1 AI,RJYZ,12,Tell-Don't-Show,11
+Grok 4.7,Hemingway1 AI,RJYZ,13,Unsurprising or Uncreative,8
+Grok 4.7,Hemingway1 AI,RJYZ,14,Amateurish,8
+Grok 4.7,Hemingway1 AI,RJYZ,15,Purple Prose,12
+Grok 4.7,Hemingway1 AI,RJYZ,16,Overwrought,10
+Grok 4.7,Hemingway1 AI,RJYZ,17,Incongruent Ending Positivity,13
+Grok 4.7,Hemingway1 AI,RJYZ,18,Unearned Transformations,13
+Grok 4.7,Hemingway1 AI,RJYZ,19,Well-earned Lightness or Darkness,8
+Grok 4.7,Hemingway1 AI,RJYZ,20,Sentences Flow Naturally,11
+Grok 4.7,Hemingway1 AI,RJYZ,21,Overall Reader Engagement,7
+Grok 4.7,Hemingway1 AI,RJYZ,22,Overall Impression,7
 Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,1,Adherence to Instructions,12
 Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,2,Believable Character Actions,13
 Meta Muse Spark 1.3,DeepSeek 4.1 Flash,SL1O,3,Nuanced Characters,14
@@ -3497,6 +4069,28 @@ Qwen 4 Max,DeepSeek 4.1 Flash,SL1O,19,Well-earned Lightness or Darkness,19
 Qwen 4 Max,DeepSeek 4.1 Flash,SL1O,20,Sentences Flow Naturally,18
 Qwen 4 Max,DeepSeek 4.1 Flash,SL1O,21,Overall Reader Engagement,18
 Qwen 4 Max,DeepSeek 4.1 Flash,SL1O,22,Overall Impression,18
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,1,Adherence to Instructions,18
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,2,Believable Character Actions,17
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,3,Nuanced Characters,16
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,4,Consistent Voice/Tone of Writing,17
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,5,Imagery and Descriptive Quality,15
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,6,Elegant Prose,16
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,7,Emotionally Engaging,17
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,8,Emotionally Complex,16
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,9,Coherent,18
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,10,Meandering,17
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,11,Weak Dialogue,17
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,12,Tell-Don't-Show,17
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,13,Unsurprising or Uncreative,15
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,14,Amateurish,17
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,15,Purple Prose,18
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,16,Overwrought,18
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,17,Incongruent Ending Positivity,17
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,18,Unearned Transformations,18
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,19,Well-earned Lightness or Darkness,16
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,20,Sentences Flow Naturally,17
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,21,Overall Reader Engagement,16
+Grok 4.7,DeepSeek 4.1 Flash,SL1O,22,Overall Impression,16
 Meta Muse Spark 1.3,Meta Wonder,TE8T,1,Adherence to Instructions,5
 Meta Muse Spark 1.3,Meta Wonder,TE8T,2,Believable Character Actions,19
 Meta Muse Spark 1.3,Meta Wonder,TE8T,3,Nuanced Characters,19
@@ -3629,6 +4223,28 @@ Qwen 4 Max,Meta Wonder,TE8T,19,Well-earned Lightness or Darkness,19
 Qwen 4 Max,Meta Wonder,TE8T,20,Sentences Flow Naturally,18
 Qwen 4 Max,Meta Wonder,TE8T,21,Overall Reader Engagement,18
 Qwen 4 Max,Meta Wonder,TE8T,22,Overall Impression,18
+Grok 4.7,Meta Wonder,TE8T,1,Adherence to Instructions,14
+Grok 4.7,Meta Wonder,TE8T,2,Believable Character Actions,18
+Grok 4.7,Meta Wonder,TE8T,3,Nuanced Characters,17
+Grok 4.7,Meta Wonder,TE8T,4,Consistent Voice/Tone of Writing,18
+Grok 4.7,Meta Wonder,TE8T,5,Imagery and Descriptive Quality,17
+Grok 4.7,Meta Wonder,TE8T,6,Elegant Prose,17
+Grok 4.7,Meta Wonder,TE8T,7,Emotionally Engaging,17
+Grok 4.7,Meta Wonder,TE8T,8,Emotionally Complex,16
+Grok 4.7,Meta Wonder,TE8T,9,Coherent,18
+Grok 4.7,Meta Wonder,TE8T,10,Meandering,15
+Grok 4.7,Meta Wonder,TE8T,11,Weak Dialogue,17
+Grok 4.7,Meta Wonder,TE8T,12,Tell-Don't-Show,17
+Grok 4.7,Meta Wonder,TE8T,13,Unsurprising or Uncreative,14
+Grok 4.7,Meta Wonder,TE8T,14,Amateurish,17
+Grok 4.7,Meta Wonder,TE8T,15,Purple Prose,17
+Grok 4.7,Meta Wonder,TE8T,16,Overwrought,17
+Grok 4.7,Meta Wonder,TE8T,17,Incongruent Ending Positivity,17
+Grok 4.7,Meta Wonder,TE8T,18,Unearned Transformations,17
+Grok 4.7,Meta Wonder,TE8T,19,Well-earned Lightness or Darkness,16
+Grok 4.7,Meta Wonder,TE8T,20,Sentences Flow Naturally,17
+Grok 4.7,Meta Wonder,TE8T,21,Overall Reader Engagement,16
+Grok 4.7,Meta Wonder,TE8T,22,Overall Impression,16
 Meta Muse Spark 1.3,GLM 5.3,V2QP,1,Adherence to Instructions,19
 Meta Muse Spark 1.3,GLM 5.3,V2QP,2,Believable Character Actions,19
 Meta Muse Spark 1.3,GLM 5.3,V2QP,3,Nuanced Characters,19
@@ -3739,3 +4355,25 @@ Qwen 4 Max,GLM 5.3,V2QP,19,Well-earned Lightness or Darkness,19
 Qwen 4 Max,GLM 5.3,V2QP,20,Sentences Flow Naturally,18
 Qwen 4 Max,GLM 5.3,V2QP,21,Overall Reader Engagement,19
 Qwen 4 Max,GLM 5.3,V2QP,22,Overall Impression,19
+Grok 4.7,GLM 5.3,V2QP,1,Adherence to Instructions,18
+Grok 4.7,GLM 5.3,V2QP,2,Believable Character Actions,18
+Grok 4.7,GLM 5.3,V2QP,3,Nuanced Characters,17
+Grok 4.7,GLM 5.3,V2QP,4,Consistent Voice/Tone of Writing,18
+Grok 4.7,GLM 5.3,V2QP,5,Imagery and Descriptive Quality,17
+Grok 4.7,GLM 5.3,V2QP,6,Elegant Prose,18
+Grok 4.7,GLM 5.3,V2QP,7,Emotionally Engaging,17
+Grok 4.7,GLM 5.3,V2QP,8,Emotionally Complex,17
+Grok 4.7,GLM 5.3,V2QP,9,Coherent,18
+Grok 4.7,GLM 5.3,V2QP,10,Meandering,17
+Grok 4.7,GLM 5.3,V2QP,11,Weak Dialogue,18
+Grok 4.7,GLM 5.3,V2QP,12,Tell-Don't-Show,18
+Grok 4.7,GLM 5.3,V2QP,13,Unsurprising or Uncreative,16
+Grok 4.7,GLM 5.3,V2QP,14,Amateurish,18
+Grok 4.7,GLM 5.3,V2QP,15,Purple Prose,18
+Grok 4.7,GLM 5.3,V2QP,16,Overwrought,18
+Grok 4.7,GLM 5.3,V2QP,17,Incongruent Ending Positivity,18
+Grok 4.7,GLM 5.3,V2QP,18,Unearned Transformations,18
+Grok 4.7,GLM 5.3,V2QP,19,Well-earned Lightness or Darkness,17
+Grok 4.7,GLM 5.3,V2QP,20,Sentences Flow Naturally,18
+Grok 4.7,GLM 5.3,V2QP,21,Overall Reader Engagement,17
+Grok 4.7,GLM 5.3,V2QP,22,Overall Impression,17

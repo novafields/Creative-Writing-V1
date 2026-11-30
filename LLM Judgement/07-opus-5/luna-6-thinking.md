@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Taking Ana and Theo to the sister's house gives the story a clear, tangible resolution, while Dale's daughter adds a useful second emotional thread. The decision to take the bus so far off route and Carla's cooperation stretch plausibility.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/07-opus-5.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Pete's rec-room chatter and the gloves handed to the boy are strong. It copies the brief verbatim ("The bus reached the garage with Ana and Theo still aboard"), and the suspension feels forced.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/12-deepseek-4-1-flash.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

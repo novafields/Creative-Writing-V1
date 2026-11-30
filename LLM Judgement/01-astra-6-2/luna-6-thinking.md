@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Its restraint, precise observations and natural dialogue make the characters feel quietly real. The ending with the biscuits and visitor sheet is effective, though the story's emotional stakes remain deliberately understated.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/01-astra-6-2.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

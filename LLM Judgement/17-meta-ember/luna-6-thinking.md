@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The subdued tone and small domestic details make the story feel authentic, and Dale's decision is consistent with his circumstances. The discreet exit does not fully establish that Ana and Theo will reach somewhere safe.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Qwen 4 Max](qwen-4-max.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/17-meta-ember.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

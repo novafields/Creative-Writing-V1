@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The unanswered texts arrive as "a screen full of green bubbles" and the BADGE/age mix-up does the exposition without a word of explanation. Slightly over length, and the reflection in the Mazda's door is the one detail that doesn't quite resolve.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/01-astra-6-2.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

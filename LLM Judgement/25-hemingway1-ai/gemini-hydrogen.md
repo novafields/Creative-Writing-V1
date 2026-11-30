@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Its spare, incantatory cadence ("Thursdays are for running behind.") creates a distinct mood. Multiple brief errors—an early-evening 4:40–7:32 shift, wrong Hamilton street geography, failing to identify Megan as his daughter, and dropping a four-year-old on an unverified dark street—weaken the story substantially.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/25-hemingway1-ai.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > "As if a truck sounded harder to repossess" and Carla's offer to mark a boost twist the lie beautifully. Well over length, with the fuelling sequence stretched thin.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/14-meta-wonder.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

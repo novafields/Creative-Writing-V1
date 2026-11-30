@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Choosing to quietly open the maintenance side door rather than call security—paired with grounded domestic touches like the lentil soup ("In February the whole house smelled like it.")—offers an unsentimental, anti-heroic resolution. Forgetting to name either Ana or Theo leaves both characters slightly distant and misses basic brief details.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/17-meta-ember.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

@@ -32,8 +32,8 @@ JUDGE_URL = quote(JUDGE_DIR)
 AVERAGES_FILE = "average-scores.md"
 N_TRAITS = 22
 MAX_TOTAL = 20 * N_TRAITS
-WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
-ORDINALS = {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth"}
+WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven"}
+ORDINALS = {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth", 7: "seventh"}
 
 # (display name, scores CSV, notes file, used in this build)
 JUDGES = [
@@ -43,6 +43,7 @@ JUDGES = [
     ("Gemini Hydrogen", "gemini_hydrogen.csv", "gemini_hydrogen_notes.md", True),
     ("Luna 6 Thinking", "luna_6_thinking.csv", "luna_6_thinking_notes.md", True),
     ("Qwen 4 Max", "qwen_4_max.csv", "qwen_4_max_notes.md", True),
+    ("Grok 4.7", "grok_4_7.csv", "grok_4_7_notes.md", True),
 ]
 
 # Judges that are the same model as a contestant. That judge's score for the

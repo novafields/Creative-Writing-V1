@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The missed 12:04 glimpsed half a block away and the Honda key still on the ring are excellent concrete costs. Over length, with explicit pride/rulebook exposition and Ana named before Dale learns it.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/21-gemini-neon.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

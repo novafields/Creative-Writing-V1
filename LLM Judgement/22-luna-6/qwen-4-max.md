@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > "I can see your location" and the unanswered Sunday text land hard. The long procedural passage through incident support flattens the tension it built.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/22-luna-6.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

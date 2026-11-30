@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The opening has a real sense of place, with weather you can feel through the wheel ("the melt turning to glass under the tires"). After that, the garage scene collapses into the same clauses repeated word for word until it breaks off mid-sentence. It's also short of the length target, never introduces Ana or Theo by name, and only hints at Dale's choice at the garage.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Qwen 4 Max](qwen-4-max.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/27-qwen-3-8-27b-trained-fiction-craft-skill.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

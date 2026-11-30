@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > Ana's fear of intake ("they take him somewhere and I have to go get him") gives her vagueness a real engine. The density of yard names and side characters occasionally crowds the foreground.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/03-glm-5-3.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

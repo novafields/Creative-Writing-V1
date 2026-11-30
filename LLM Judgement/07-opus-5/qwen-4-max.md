@@ -41,6 +41,6 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 > The chain from puffer to pamphlets to a bag packed before the cough is masterful inference. Occasional aphorism ("That landed somewhere in him and sat there") nudges toward naming the feeling.
 
-Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
+Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [Opus 5.5](opus-5-5.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md) · [Grok 4.7](grok-4-7.md)
 
 [Back to the story](../../Stories/07-opus-5.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)
