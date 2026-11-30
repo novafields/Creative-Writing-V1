@@ -1,0 +1,14 @@
+# Judgments removed because the judge wrote the story it scored.
+# Raw judge outputs in this folder are unchanged; these pairs are skipped when combining.
+#
+# judge            story   model
+Muse Spark 1.3     -       no self-judgment found (its contestants are TE8T Meta Wonder and IUF5 Meta Ember)
+Opus 5.5           3PS6    Opus 5.5 (its own story)              - received, excluded
+GLM 5.3            V2QP    GLM 5.3 (its own story)               - received, excluded
+Fable 5.2          7GRG    Fable 5.2 (its own story)             - pending
+Qwen 4 Max         D4DR    Qwen 4 Max (its own story)            - pending
+#
+# Family questions, not removed (confirm whether these are the same model):
+# Opus 5.5 judged LD9O (Opus 5) and JKSZ (Opus 4.6 Max)
+# Muse Spark 1.3 judged TE8T (Meta Wonder) and IUF5 (Meta Ember)
+# Gemini Hydrogen (pending) vs Gemini Argon C4P6 and Gemini Neon 3CKN
