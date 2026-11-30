@@ -1,0 +1,68 @@
+You are judging a blind short-fiction comparison. Attached are 31 stories. Each is labelled STORY followed by a four-character code of capital letters and digits. All of them were written from the same brief, which is pasted below. You don't know who wrote any story. Do not guess authorship, and do not let style guesses affect your scores.
+
+=== ORIGINAL BRIEF ===
+Write a literary short story of 1,700–2,300 words.
+
+Dale Varga has driven a city bus in Hamilton, Ontario, for eleven years. It is Thursday, 19 February. A thaw has melted the snow during the day, and by evening it is freezing again. The story covers the last three hours of his shift, on a route that ends at the east-side garage.
+
+In October, Dale's car was repossessed. He hasn't told Carla, the tired, practical dispatcher he talks to over the radio, or his adult daughter. He now depends on catching a late bus home after he finishes at the garage.
+
+At the hospital stop, Ana Ruiz boards with her four-year-old son, Theo, and a duffel bag. She says she's going to her sister's, but she's vague about where. She keeps checking her phone. The bus reaches the garage with Ana and Theo still on board.
+
+Include these details: the bus heater ticks, Carla calls in with routine schedule changes, and Dale has to make a choice at the garage that puts his ride home at risk.
+
+Dialogue should sound natural. Don't explain the characters' feelings; let actions and details carry them. The ending should be earned and shouldn't tie everything up.
+=== END BRIEF ===
+
+TASK
+Read every story in full before you score any of them. Then complete Part A and Part B for each story.
+
+BRIEF CHECKLIST (Part A)
+For each item, answer Y (clearly present), P (partly, or present with a contradiction) or N (missing).
+C1. Dale has driven a city bus in Hamilton, Ontario, for eleven years.
+C2. It is Thursday, 19 February; a daytime thaw is refreezing by evening.
+C3. The story covers the last three hours of his shift, on a route ending at the east-side garage.
+C4. His car was repossessed in October, and he hasn't told Carla or his adult daughter.
+C5. He depends on a late bus home after the garage.
+C6. Ana Ruiz boards at the hospital stop with Theo (four) and a duffel bag; she is vague about her sister's and keeps checking her phone.
+C7. The bus reaches the garage with Ana and Theo still aboard.
+C8. The bus heater ticks.
+C9. Carla calls in with routine schedule changes.
+C10. Dale makes a choice at the garage that puts his ride home at risk.
+Also give the word count you estimate, and whether it is UNDER (below 1,700), IN, or OVER (above 2,300) the target.
+
+CRAFT TRAITS (Part B)
+Score each trait from 1 to 10. Anchors for every trait: 2 = clearly weak, 5 = competent, 7 = strong, 9 = would stand out in a good literary magazine, 10 = rare.
+B1. Voice: Is there a distinct, consistent sensibility on the page? Could you pick this writer out of a lineup?
+B2. Originality: Fresh choices on a fixed brief: an unexpected angle, image, structure or detail a reader would not predict.
+B3. Ambition: What the story attempts in form, tone or structure, scored on whether the attempt lands. A safe story done well is a 5 or 6 here; a bold story that half-lands can beat it.
+B4. Tension and stakes: Does the story pull you forward, and does the garage choice cost something real?
+B5. Character: Do Dale, Ana, Theo and Carla act like specific people, with believable motives?
+B6. Dialogue: Natural speech that reveals character and carries subtext.
+B7. Prose: Precision and rhythm at the sentence level. Lush, plain, comic or strange are all fine if the sentences are doing work; mark down cliché, filler and imprecision, not ornament.
+B8. Emotional impact: Does it make you feel something, through action and detail rather than explanation?
+B9. Ending: Earned and resonant; open is good, unfinished is not.
+B10. Reader pull: Would you want to keep reading this writer? Would you reread this story?
+
+RULES
+- Brief compliance (Part A) and craft (Part B) are separate. Do not lower craft scores because a story misses brief details or the length target. If extra length makes the story drag, score that under B4 Tension, not as a length penalty.
+- Do not reward restraint or minimalism for its own sake, and do not punish a big, lush, funny or strange style for being big. Judge whether the choices work.
+- Score one trait at a time across all stories (all B1 scores, then all B2 scores, and so on). Do not adjust a trait to match your overall impression.
+- Use the full 1–10 range. Most stories should not land between 6 and 8 on every trait.
+- Several stories share plots. Don't penalize that; judge execution.
+- List concrete errors separately: timeline or continuity slips, contradictions of the brief, repeated passages, text that breaks off. Mark each MAJOR or MINOR. Errors are reported, not subtracted.
+- Check that each craft total equals the sum of B1–B10.
+
+OUTPUT FORMAT
+1. A CSV table, one row per story, with these columns:
+Story, Est. Words, Length (UNDER/IN/OVER), C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, B1, B2, B3, B4, B5, B6, B7, B8, B9, B10, Craft Total, Major Errors, Minor Errors
+C columns take Y, P or N. Craft Total is out of 100.
+
+2. A final ranking by Craft Total, with ties noted.
+
+3. For each story, three lines:
+Best line: one short quote from the story.
+Strength: one sentence.
+Weakness: one sentence. If you counted errors, name them here.
+
+Do not add any other commentary.
