@@ -34,8 +34,9 @@ Judge spread is the highest minus the lowest total for that story.
 | 24 | [Sonnet 4.5](../Stories/24-sonnet-4-5.txt) | 2259 | [289](24-sonnet-4-5/meta-muse-spark-1-3.md) | [263](24-sonnet-4-5/opus-5-5.md) | [331](24-sonnet-4-5/glm-5-3.md) | [300](24-sonnet-4-5/gemini-hydrogen.md) | [380](24-sonnet-4-5/luna-6-thinking.md) | 300 | 312.6 | 117 |
 | 25 | [Hemingway1 AI](../Stories/25-hemingway1-ai.txt) | 1858 | [307](25-hemingway1-ai/meta-muse-spark-1-3.md) | [199](25-hemingway1-ai/opus-5-5.md) | [287](25-hemingway1-ai/glm-5-3.md) | [286](25-hemingway1-ai/gemini-hydrogen.md) | [331](25-hemingway1-ai/luna-6-thinking.md) | 287 | 282.0 | 132 |
 | 26 | [Qwen 3.8 27B](../Stories/26-qwen-3-8-27b.txt) | 2464 | [256](26-qwen-3-8-27b/meta-muse-spark-1-3.md) | [228](26-qwen-3-8-27b/opus-5-5.md) | [292](26-qwen-3-8-27b/glm-5-3.md) | [282](26-qwen-3-8-27b/gemini-hydrogen.md) | [288](26-qwen-3-8-27b/luna-6-thinking.md) | 282 | 269.2 | 64 |
-| 27 | [Mistral Small 4](../Stories/27-mistral-small-4.txt) | 1116 | [193](27-mistral-small-4/meta-muse-spark-1-3.md) | [182](27-mistral-small-4/opus-5-5.md) | [226](27-mistral-small-4/glm-5-3.md) | [204](27-mistral-small-4/gemini-hydrogen.md) | [224](27-mistral-small-4/luna-6-thinking.md) | 204 | 205.8 | 44 |
-| 28 | [Hemmingway 1.5](../Stories/28-hemmingway-1-5.txt) | 717 | [161](28-hemmingway-1-5/meta-muse-spark-1-3.md) | [91](28-hemmingway-1-5/opus-5-5.md) | [143](28-hemmingway-1-5/glm-5-3.md) | [140](28-hemmingway-1-5/gemini-hydrogen.md) | [127](28-hemmingway-1-5/luna-6-thinking.md) | 140 | 132.4 | 70 |
+| 27 | [Qwen 3.8 27B Trained (fiction craft skill)](../Stories/27-qwen-3-8-27b-trained-fiction-craft-skill.txt) | 1597 | [212](27-qwen-3-8-27b-trained-fiction-craft-skill/meta-muse-spark-1-3.md) | [197](27-qwen-3-8-27b-trained-fiction-craft-skill/opus-5-5.md) | [299](27-qwen-3-8-27b-trained-fiction-craft-skill/glm-5-3.md) | [259](27-qwen-3-8-27b-trained-fiction-craft-skill/gemini-hydrogen.md) | [275](27-qwen-3-8-27b-trained-fiction-craft-skill/luna-6-thinking.md) | 259 | 248.4 | 102 |
+| 28 | [Mistral Small 4](../Stories/28-mistral-small-4.txt) | 1116 | [193](28-mistral-small-4/meta-muse-spark-1-3.md) | [182](28-mistral-small-4/opus-5-5.md) | [226](28-mistral-small-4/glm-5-3.md) | [204](28-mistral-small-4/gemini-hydrogen.md) | [224](28-mistral-small-4/luna-6-thinking.md) | 204 | 205.8 | 44 |
+| 29 | [Hemmingway 1.5](../Stories/29-hemmingway-1-5.txt) | 717 | [161](29-hemmingway-1-5/meta-muse-spark-1-3.md) | [91](29-hemmingway-1-5/opus-5-5.md) | [143](29-hemmingway-1-5/glm-5-3.md) | [140](29-hemmingway-1-5/gemini-hydrogen.md) | [127](29-hemmingway-1-5/luna-6-thinking.md) | 140 | 132.4 | 70 |
 
 ## Average by category
 
@@ -69,7 +70,8 @@ Each category is the average of the judges' scores for that story, out of 20. Hi
 | 24 | [Sonnet 4.5](../Stories/24-sonnet-4-5.txt) | 15.6 | 14.6 | 14.0 | 15.4 | 14.2 | 13.8 | 14.6 | 13.4 | 13.2 | 14.4 | 14.4 | 11.2 | 12.2 | 13.0 | 16.4 | 14.4 | 15.8 | 14.4 | 14.4 | 15.0 | 14.2 | 14.0 | 312.6 |
 | 25 | [Hemingway1 AI](../Stories/25-hemingway1-ai.txt) | 13.4 | 11.0 | 12.4 | 13.2 | 14.8 | 13.2 | 12.4 | 12.4 | 11.6 | 12.0 | 12.2 | 13.2 | 12.6 | 11.6 | 14.2 | 13.0 | 15.4 | 14.2 | 12.8 | 12.0 | 12.2 | 12.2 | 282.0 |
 | 26 | [Qwen 3.8 27B](../Stories/26-qwen-3-8-27b.txt) | 9.8 | 11.6 | 12.6 | 13.6 | 13.8 | 12.6 | 12.0 | 12.2 | 10.2 | 10.4 | 12.6 | 12.0 | 11.6 | 11.6 | 13.6 | 12.4 | 15.8 | 13.6 | 12.2 | 12.6 | 11.2 | 11.2 | 269.2 |
-| 27 | [Mistral Small 4](../Stories/27-mistral-small-4.txt) | 6.6 | 7.6 | 8.0 | 11.0 | 9.4 | 9.2 | 8.6 | 7.6 | 8.4 | 13.4 | 10.0 | 7.6 | 9.0 | 8.0 | 14.6 | 10.6 | 13.4 | 7.6 | 8.0 | 11.4 | 8.2 | 7.6 | 205.8 |
-| 28 | [Hemmingway 1.5](../Stories/28-hemmingway-1-5.txt) | 3.4 | 5.4 | 5.0 | 7.4 | 5.2 | 5.4 | 5.2 | 4.4 | 5.8 | 11.8 | 6.2 | 3.4 | 5.2 | 3.8 | 15.0 | 9.8 | 4.8 | 4.4 | 4.6 | 7.6 | 4.6 | 4.0 | 132.4 |
+| 27 | [Qwen 3.8 27B Trained (fiction craft skill)](../Stories/27-qwen-3-8-27b-trained-fiction-craft-skill.txt) | 8.0 | 12.6 | 10.6 | 12.8 | 13.0 | 11.0 | 10.2 | 10.4 | 8.4 | 6.2 | 13.8 | 15.0 | 10.6 | 9.6 | 16.8 | 13.2 | 14.8 | 15.6 | 9.8 | 8.4 | 8.8 | 8.8 | 248.4 |
+| 28 | [Mistral Small 4](../Stories/28-mistral-small-4.txt) | 6.6 | 7.6 | 8.0 | 11.0 | 9.4 | 9.2 | 8.6 | 7.6 | 8.4 | 13.4 | 10.0 | 7.6 | 9.0 | 8.0 | 14.6 | 10.6 | 13.4 | 7.6 | 8.0 | 11.4 | 8.2 | 7.6 | 205.8 |
+| 29 | [Hemmingway 1.5](../Stories/29-hemmingway-1-5.txt) | 3.4 | 5.4 | 5.0 | 7.4 | 5.2 | 5.4 | 5.2 | 4.4 | 5.8 | 11.8 | 6.2 | 3.4 | 5.2 | 3.8 | 15.0 | 9.8 | 4.8 | 4.4 | 4.6 | 7.6 | 4.6 | 4.0 | 132.4 |
 
 [Back to the leaderboard](../README.md)

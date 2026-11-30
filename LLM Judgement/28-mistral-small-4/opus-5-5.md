@@ -3,7 +3,7 @@
 |  |  |
 |---|---|
 | Judge | Opus 5.5 |
-| Model | [Mistral Small 4](../../Stories/27-mistral-small-4.txt) |
+| Model | [Mistral Small 4](../../Stories/28-mistral-small-4.txt) |
 | Code | D278 |
 | Total | 182 / 440 |
 
@@ -43,4 +43,4 @@ Each trait is out of 20. For negative traits, 20 means the flaw is absent. See t
 
 Other judges on this story: [Meta Muse Spark 1.3](meta-muse-spark-1-3.md) · [GLM 5.3](glm-5-3.md) · [Gemini Hydrogen](gemini-hydrogen.md) · [Luna 6 Thinking](luna-6-thinking.md)
 
-[Back to the story](../../Stories/27-mistral-small-4.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)
+[Back to the story](../../Stories/28-mistral-small-4.txt) · [Average scores](../average-scores.md) · [Leaderboard](../../README.md)

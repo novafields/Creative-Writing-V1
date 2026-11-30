@@ -46,6 +46,9 @@ JUDGES = [
 # contestant's story is excluded, as with a judge's own story.
 SAME_MODEL_AS = {"Luna 6 Thinking": "Luna 6"}
 
+# Stories added after the others were judged; each judge scored them on their own.
+LATE = {"OC3L"}
+
 
 class DataError(Exception):
     pass
@@ -139,7 +142,7 @@ def parse_scores(filename, codes):
             raise DataError(f"{filename} {code}: a trait score is outside 0-20")
         if sum(traits) != total:
             raise DataError(f"{filename} {code}: traits sum to {sum(traits)}, stated total {total}")
-        out[code] = {"traits": traits, "total": total, "est_words": int(r[1])}
+        out[code] = {"traits": traits, "total": total, "est_words": int(re.sub(r"[^0-9]", "", r[1]))}
     if set(out) != set(codes):
         raise DataError(f"{filename}: codes do not match the story key "
                         f"(missing {sorted(set(codes) - set(out))}, extra {sorted(set(out) - set(codes))})")
@@ -318,6 +321,9 @@ def main():
     for name, _, _, use in JUDGES:
         if not use:
             caveats.insert(0, f"- **{name} is not in this version.** Its scores need correcting before they can be used.")
+    for c in sorted(LATE & set(codes)):
+        caveats.insert(0, f"- **{key[c]} was added later.** Each judge scored it on its own, not alongside the other "
+                          f"{len(codes) - 1} stories. Its text ends mid-sentence, exactly as received.")
     big = max(codes, key=lambda c: per[c]["spread"])
     caveats.insert(3, f"- **The judges disagreed.** The widest spread is {key[big]}: its totals run from "
                       f"{min(per[big]['totals'].values())} to {max(per[big]['totals'].values())}.")

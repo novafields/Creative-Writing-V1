@@ -1,1 +1,0 @@
-OC3L: The opening has a real sense of place, with weather you can feel through the wheel ("the melt turning to glass under the tires"). After that, the garage scene collapses into the same clauses repeated word for word until it breaks off mid-sentence. It's also short of the length target, never introduces Ana or Theo by name, and only hints at Dale's choice at the garage.

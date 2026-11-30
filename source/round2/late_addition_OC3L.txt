@@ -1,0 +1,11 @@
+OC3L (Qwen 3.8 27B Trained, fiction craft skill) was added after the other 28 stories were judged.
+Each judge scored it on its own, not alongside the others, using the same 22 traits.
+The judges labelled it differently; each label was changed to OC3L. Scores and notes are otherwise unchanged.
+
+Opus 5.5: UNLABELLED
+Meta Muse Spark 1.3: UNCODED (Est. Words given as ~1150)
+Gemini Hydrogen: NEW
+Luna 6 Thinking: Untitled (10:37)
+GLM 5.3: NEW
+
+The story text ends mid-sentence ("and the tick"), exactly as received.

@@ -1,1 +1,0 @@
-OC3L: The strongest feature is the repetitive, almost hypnotic treatment of the waiting — the heater ticking, the dark garage, the 10:37 bus that Dale increasingly risks missing. The biggest weakness is that the repetition eventually overwhelms the narrative, while the story is substantially underlength and ends before its central decision or emotional resolution becomes clear.

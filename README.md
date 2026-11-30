@@ -1,6 +1,6 @@
-# One brief, 28 models: a blind short-fiction comparison
+# One brief, 29 models: a blind short-fiction comparison
 
-Each of 28 language models wrote one short story from the same literary brief, in one shot, with no edits. Five judges then scored the stories blind. Each story has a random code, and no judge knew which model wrote which story.
+Each of 29 language models wrote one short story from the same literary brief, in one shot, with no edits. Five judges then scored the stories blind. Each story has a random code, and no judge knew which model wrote which story.
 
 ## The brief
 
@@ -54,15 +54,17 @@ Click a model to read its story. Higher is better in every column, including the
 | 24 | [Sonnet 4.5](Stories/24-sonnet-4-5.txt) | 15 | 14 | 14 | 15 | 14 | 14 | 14 | 13 | 11 | 14 | 14 | 11 | 12 | 13 | 16 | 14 | 15 | 14 | 14 | 15 | 13 | 13 | **300** |
 | 25 | [Hemingway1 AI](Stories/25-hemingway1-ai.txt) | 15 | 12 | 13 | 15 | 14 | 13 | 13 | 13 | 12 | 13 | 13 | 14 | 13 | 12 | 14 | 12 | 14 | 14 | 13 | 12 | 13 | 13 | **287** |
 | 26 | [Qwen 3.8 27B](Stories/26-qwen-3-8-27b.txt) | 10 | 12 | 13 | 14 | 14 | 13 | 12 | 12 | 10 | 11 | 13 | 12 | 12 | 12 | 14 | 12 | 15 | 15 | 13 | 13 | 12 | 12 | **282** |
-| 27 | [Mistral Small 4](Stories/27-mistral-small-4.txt) | 6 | 8 | 8 | 11 | 10 | 9 | 9 | 7 | 9 | 13 | 10 | 8 | 8 | 8 | 14 | 10 | 13 | 8 | 8 | 11 | 8 | 7 | **204** |
-| 28 | [Hemmingway 1.5](Stories/28-hemmingway-1-5.txt) | 4 | 5 | 5 | 8 | 6 | 6 | 5 | 5 | 6 | 10 | 7 | 4 | 5 | 4 | 14 | 10 | 5 | 4 | 5 | 8 | 5 | 5 | **140** |
+| 27 | [Qwen 3.8 27B Trained (fiction craft skill)](Stories/27-qwen-3-8-27b-trained-fiction-craft-skill.txt) | 8 | 13 | 10 | 13 | 13 | 11 | 11 | 10 | 8 | 6 | 15 | 16 | 10 | 8 | 18 | 14 | 15 | 17 | 9 | 8 | 9 | 9 | **259** |
+| 28 | [Mistral Small 4](Stories/28-mistral-small-4.txt) | 6 | 8 | 8 | 11 | 10 | 9 | 9 | 7 | 9 | 13 | 10 | 8 | 8 | 8 | 14 | 10 | 13 | 8 | 8 | 11 | 8 | 7 | **204** |
+| 29 | [Hemmingway 1.5](Stories/29-hemmingway-1-5.txt) | 4 | 5 | 5 | 8 | 6 | 6 | 5 | 5 | 6 | 10 | 7 | 4 | 5 | 4 | 14 | 10 | 5 | 4 | 5 | 8 | 5 | 5 | **140** |
 
 ## Caveats
 
+- **Qwen 3.8 27B Trained (fiction craft skill) was added later.** Each judge scored it on its own, not alongside the other 28 stories. Its text ends mid-sentence, exactly as received.
 - **Luna 6 Thinking is the same model as Luna 6, which wrote the Luna 6 story.** Its score and notes for that story are not included.
 - **GLM 5.3 wrote one of the stories.** Its score and notes for its own story are not included.
-- **Opus 5.5 wrote one of the stories.** Its score and notes for its own story are not included.
 - **The judges disagreed.** The widest spread is Mistral Large 4: its totals run from 207 to 374.
+- **Opus 5.5 wrote one of the stories.** Its score and notes for its own story are not included.
 - **The judges are AI.** They followed the rubric, but they can't tell you whether a story moved a person. Treat the scores as one reference point.
 - **One run per model.** A second run could reorder the table.
 - **One brief.** Literary realism with fixed details. Other genres or looser prompts might come out differently.

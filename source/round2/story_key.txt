@@ -28,3 +28,4 @@ RJYZ  Hemingway1 AI
 SL1O  DeepSeek 4.1 Flash
 TE8T  Meta Wonder
 V2QP  GLM 5.3
+OC3L  Qwen 3.8 27B Trained (fiction craft skill)

@@ -55,3 +55,4 @@ D4DR: Terse and strong, with an excellent sister scene ("You said Sunday") and a
 7GRG: He confesses to Ana and the ending stays ambiguous ("Can't read it yet"), which feels well earned. Little to fault beyond a quiet middle.
 ERZS: It is occasionally atmospheric. The timeline is wrong (5:47 PM), it is repetitive, and it includes implausible details like milk kept in a bus cabinet.
 3HGA: It at least names every brief element. At about 600 words, it includes a fabricated statistic and a sugary ending ("Thank you, thank you, thank you").
+OC3L: The opening has a real sense of place, with weather you can feel through the wheel ("the melt turning to glass under the tires"). After that, the garage scene collapses into the same clauses repeated word for word until it breaks off mid-sentence. It's also short of the length target, never introduces Ana or Theo by name, and only hints at Dale's choice at the garage.
