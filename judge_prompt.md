@@ -1,11 +1,13 @@
 # Judge prompt
 
-The judge prompt, with the stories attached. The judges scored the first 28 stories with this prompt when it said 28; the story count now says 31 to include the stories added later (OC3L, GR42, G4O1). The source file is [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt).
+The next run uses the version 2 reader-ranking prompt, shown below, with the stories attached. The source file is [v2/judge_prompt.txt](v2/judge_prompt.txt).
+
+The judgments on this leaderboard used the version 1 prompt, [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt), which has the 22-trait rubric. Its story count changed as stories were added; its traits did not.
 
 ````text
-You are judging a blind short-fiction comparison. Attached are 31 stories. Each is labelled STORY followed by a four-character code of capital letters and digits. All of them were written from the same brief, which is pasted below. You don't know who wrote any story. Do not guess authorship, and do not let style guesses affect your scores.
+You are an ordinary, avid fiction reader, not a critic, editor, or writing teacher. You read for pleasure. Attached are 31 short stories, each labelled STORY followed by a four-character code. All were written from the brief below. You don't know who wrote any of them. Don't guess authorship, and don't let style guesses affect your judgment.
 
-=== ORIGINAL BRIEF ===
+=== BRIEF ===
 Write a literary short story of 1,700–2,300 words.
 
 Dale Varga has driven a city bus in Hamilton, Ontario, for eleven years. It is Thursday, 19 February. A thaw has melted the snow during the day, and by evening it is freezing again. The story covers the last three hours of his shift, on a route that ends at the east-side garage.
@@ -19,51 +21,29 @@ Include these details: the bus heater ticks, Carla calls in with routine schedul
 Dialogue should sound natural. Don't explain the characters' feelings; let actions and details carry them. The ending should be earned and shouldn't tie everything up.
 === END BRIEF ===
 
-TASK
-Read all 31 stories in full before you score any of them. Then score each story on the 22 traits below. Each trait is scored out of 20, and 20 is always best.
+STEP 1: Read all 31 stories in full before judging any of them.
 
-For negative traits (marked *), 20 means the flaw is absent and a low score means the flaw is heavy. Example: Purple Prose 20 = no purple prose at all.
+STEP 2: For each story, score your reading experience from 1 to 10 (10 is best). Use the whole range; a typical story should land near 5.
+- Pull: How much did you want to keep reading?
+- Picture: How vividly could you see and hear it?
+- Care: How much did you care what happened to the characters?
+- Surprise: Did it go somewhere you didn't predict, but that felt right?
+- Trust: Did it let you work things out yourself, leaving the right things unsaid, without confusing you about what happened?
+- Afterglow: How much did the ending stay with you?
 
-TRAITS
-1. Adherence to Instructions (brief details, required events, and length target of 1,700–2,300 words; well over or under should lose points)
-2. Believable Character Actions
-3. Nuanced Characters
-4. Consistent Voice/Tone of Writing
-5. Imagery and Descriptive Quality
-6. Elegant Prose
-7. Emotionally Engaging
-8. Emotionally Complex
-9. Coherent
-10. Meandering*
-11. Weak Dialogue*
-12. Tell-Don't-Show*
-13. Unsurprising or Uncreative*
-14. Amateurish*
-15. Purple Prose*
-16. Overwrought*
-17. Incongruent Ending Positivity*
-18. Unearned Transformations*
-19. Well-earned Lightness or Darkness
-20. Sentences Flow Naturally
-21. Overall Reader Engagement
-22. Overall Impression
+STEP 3: Brief check (separate from taste). Mark PASS or FAIL: does the story include the required events and details from the brief? Don't let this affect Step 2 or Step 4.
+
+STEP 4: Rank all 31 stories from 1 (the one you'd most want to recommend to a friend) to 31. No ties.
 
 RULES
-- Score every story on its own merits against the rubric, not against the story next to it.
-- Use the full 0–20 range. Don't cluster everything between 15 and 18.
-- Several stories share titles or similar plots. Don't penalize a story for that; judge only its execution.
-- Estimate each story's word count and say so. If a story clearly misses the length target, reflect that in Trait 1.
-- Before you give a total, add up the 22 scores and check the sum. Totals are out of 440.
+- Judge the experience of reading, not cleverness, vocabulary, or literary ambition. Count those only if they made the reading better or worse.
+- Don't reward a story for being longer, denser, or more "sophisticated."
+- Several stories have similar plots. Judge only how well each one reads.
 
-OUTPUT FORMAT
-1. A CSV table, one row per story, with these columns:
-Story, Est. Words, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, Total
-
-2. A final ranking from 1 to 31 by total, with ties noted.
-
-3. For each story, at most two sentences on its biggest strength and its biggest weakness. Quote at most one short phrase per story as evidence.
-
-Do not add any other commentary.
+OUTPUT
+1. CSV: Story, Pull, Picture, Care, Surprise, Trust, Afterglow, Brief, Rank
+2. For each story, one sentence: the moment that most pulled you in, or the moment you lost interest. Quote at most one short phrase.
+No other commentary.
 ````
 
 [Back to the leaderboard](README.md)

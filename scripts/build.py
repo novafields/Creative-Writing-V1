@@ -233,17 +233,21 @@ def main():
     write(ROOT / "rubric.md",
           "# The rubric\n\nThe traits are adapted from the rubric used in "
           "[EQ-Bench Creative Writing v3](https://eqbench.com/creative_writing.html). "
-          "The text below is copied from the [judge prompt](judge_prompt.md):\n\n"
+          "The text below is copied from the [round-two judge prompt](source/round2/judge_prompt.txt):\n\n"
           + prompt["scale"] + "\n\n" + prompt["neg_note"].replace("*", "\\*", 1) + "\n\n"
           + "\n".join(f"{t['n']}. {t['raw'].replace('*', chr(92) + '*')}" for t in traits)
           + "\n\n## At a glance\n\nTraits 10 to 18 are negative traits: a high score means the flaw is absent.\n\n"
           + md_table(["#", "Trait", "Type"], trait_rows, ["--:", "---", "---"])
           + "\n\n[Back to the leaderboard](README.md)\n")
 
+    v2_prompt = read(ROOT / "v2" / "judge_prompt.txt")
     write(ROOT / "judge_prompt.md",
-          "# Judge prompt\n\nThe judge prompt, with the stories attached. The judges scored the first 28 stories with this prompt when it said 28; the story count now says 31 to include the stories added later (OC3L, GR42, G4O1). "
-          "The source file is [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt).\n\n"
-          "````text\n" + prompt["text"].rstrip("\n") + "\n````\n\n[Back to the leaderboard](README.md)\n")
+          "# Judge prompt\n\n"
+          "The next run uses the version 2 reader-ranking prompt, shown below, with the stories attached. "
+          "The source file is [v2/judge_prompt.txt](v2/judge_prompt.txt).\n\n"
+          "The judgments on this leaderboard used the version 1 prompt, [source/round2/judge_prompt.txt](source/round2/judge_prompt.txt), "
+          "which has the 22-trait rubric. Its story count changed as stories were added; its traits did not.\n\n"
+          "````text\n" + v2_prompt.rstrip("\n") + "\n````\n\n[Back to the leaderboard](README.md)\n")
 
     for c in order:
         write(ROOT / STORY_DIR / f"{stem[c]}.txt", stories[c]["full"] + "\n")
